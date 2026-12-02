@@ -1,285 +1,214 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Cursos na Udemy | Doutor Gestão</title>
-<meta name="description" content="Cursos do Prof. Ronaldo Veloso na Udemy — ISO 9001, ISO 45001, ISO 14001, ISO/IEC 27001, ISO 37001, ESG, ferramentas da qualidade e desenvolvimento pessoal.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursos do Prof. Ronaldo na Udemy | Doutor Gestão</title>
+<meta name="description" content="Cursos do Prof. Ronaldo na Udemy: ISO 9001, 14001, 45001, 27001, 37001, ESG, 8D, MASP e mais. Comece pelos fundamentos e avance com as formações da Doutor Gestão.">
+<link rel="canonical" href="https://doutorgestao.com.br/cursos-udemy/">
+<meta property="og:title" content="Cursos do Prof. Ronaldo na Udemy | Doutor Gestão">
+<meta property="og:description" content="Comece na Udemy. Domine com a Doutor Gestão.">
+<meta property="og:image" content="https://doutorgestao.com.br/assets/doutor-gestao-banner.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&amp;family=Open+Sans:wght@400;600&amp;family=Fraunces:ital,wght@1,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#385BCE}a:hover{color:#273044}
+h1,h2,h3{font-family:'Montserrat',sans-serif}
+@keyframes spin{from{transform:rotateX(-16deg) rotateY(0)}to{transform:rotateX(-16deg) rotateY(360deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotateZ(var(--r,0deg))}50%{transform:translateY(-14px) rotateZ(var(--r,0deg))}}
+@keyframes glow{0%,100%{opacity:.5}50%{opacity:1}}
+.cube{animation:spin 20s linear infinite;transform-style:preserve-3d}
+.fl{animation:floaty 6s ease-in-out infinite}
+.gl{animation:glow 5s ease-in-out infinite}
+.t3d{transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s;transform-style:preserve-3d;will-change:transform}
+.t3d:hover{transform:perspective(900px) rotateX(7deg) rotateY(-9deg) translateY(-6px);box-shadow:0 28px 56px -20px rgba(39,48,68,.4)}
+.btn{transition:transform .2s,box-shadow .2s}.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px -10px rgba(56,91,206,.55)}
+.nav a{color:#273044;text-decoration:none;font-weight:600}.nav a:hover{color:#385BCE}
+.whatsapp-float{position:fixed;bottom:24px;right:24px;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(37,211,102,.45);z-index:200;transition:transform .15s ease}
+.whatsapp-float:hover{transform:scale(1.08)}
+@media (prefers-reduced-motion:reduce){.cube,.fl,.gl{animation:none}.t3d:hover,.btn:hover,.whatsapp-float:hover{transform:none}}
+</style>
+<style>html{scroll-behavior:smooth}@media (max-width:640px){h1{font-size:36px!important}h2{font-size:28px!important}#contato>div{padding:36px 24px!important}}</style>
 </head>
 <body>
+<div style="font-family:'Open Sans',sans-serif;color:#273044;width:100%;overflow:hidden;font-size:16px">
 
-<header class="site-header">
-  <div class="container">
-    <a href="../index.html" class="logo">
-      <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
-    </a>
-    <nav class="main-nav" id="main-nav">
-      <ul>
-        <li><a href="../index.html">Home</a></li>
-        <li><a href="../cursos/">Cursos</a></li>
-        <li><a href="../resultados/">Resultados</a></li>
-        <li><a href="../artigos/">Artigos</a></li>
-        <li><a href="../quem-somos/">Quem Somos</a></li>
-      </ul>
+<!-- CABEÇALHO (padrão do site) -->
+<header style="position:sticky;top:0;z-index:5;background:rgba(255,255,255,.78);backdrop-filter:blur(12px);border-bottom:1px solid #E8EDFB;padding:12px 24px">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
+    <a href="../index.html" aria-label="Doutor Gestão - página inicial"><img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão" style="height:46px;width:auto;display:block"></a>
+    <nav class="nav" style="display:flex;flex-wrap:wrap;gap:26px;align-items:center;font-size:14px">
+      <a href="../index.html">Home</a>
+      <a href="../cursos/">Cursos</a>
+      <a href="../resultados/">Resultados</a>
+      <a href="../artigos/">Artigos</a>
+      <a href="../quem-somos/">Quem Somos</a>
     </nav>
-    <div class="header-actions">
-      <a class="btn btn-primary" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener">Acessar área de membros</a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu">☰</button>
-    </div>
+    <a class="btn" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener" style="background:#273044;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:15px;padding:13px 26px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Acessar área de membros</a>
   </div>
 </header>
 
-<section class="hero">
-  <div class="container">
-    <div class="hero-copy">
-      <span class="hero-eyebrow">Prof. Ronaldo Veloso</span>
-      <h1>Cursos do Prof. Ronaldo na <span>Udemy</span></h1>
-      <p class="hero-sub">Além das formações da Doutor Gestão, o Prof. Ronaldo também leciona na Udemy, com cursos avulsos sobre normas ISO, ferramentas da qualidade e desenvolvimento pessoal.</p>
+<!-- HERO -->
+<section style="position:relative;background:radial-gradient(900px 520px at 85% 30%,#E8EDFB 0%,rgba(232,237,251,0) 70%),linear-gradient(135deg,#F4F6FB 0%,#FFFFFF 60%);padding:72px 24px 120px">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:56px">
+    <div style="flex:1 1 520px;min-width:0;display:flex;flex-direction:column;gap:24px">
+      <span style="align-self:flex-start;background:#E8EDFB;color:#385BCE;font-size:12px;font-weight:600;letter-spacing:.08em;padding:8px 16px;border-radius:999px">CURSOS DO PROF. RONALDO NA UDEMY</span>
+      <h1 style="margin:0;font-size:52px;line-height:1.1;font-weight:700;letter-spacing:-.01em;color:#273044">Comece na Udemy.<br><span style="color:#385BCE">Domine</span> com a <span style="font-family:'Fraunces',serif;font-style:italic;font-weight:600;color:#385BCE">Doutor Gestão.</span></h1>
+      <p style="margin:0;font-size:18px;line-height:1.65;color:#495168;max-width:560px">Os cursos da Udemy são a sua porta de entrada: fundamentos e interpretação das normas, no seu ritmo. Quando quiser ir além, as formações da Doutor Gestão levam você ao nível avançado, com material de aplicação e contato direto com o professor.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:14px">
+        <a class="btn" href="#cursos" style="background:#273044;color:#FFFFFF;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px">Ver os cursos na Udemy
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+        <a class="btn" href="#caminhos" style="background:transparent;color:#385BCE;border:1.6px solid #385BCE;text-decoration:none;font-weight:600;padding:14px 28px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Quero o nível avançado</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:22px;padding-top:6px">
+        <div style="display:flex;flex-direction:column"><span style="font-family:'Montserrat',sans-serif;font-size:24px;font-weight:700">6.000+</span><span style="font-size:13px;color:#495168">alunos na Udemy</span></div>
+        <div style="width:1px;height:36px;background:#D5DCEC"></div>
+        <div style="display:flex;flex-direction:column"><span style="font-family:'Montserrat',sans-serif;font-size:24px;font-weight:700;display:flex;align-items:center;gap:6px">2.700+ <span style="color:#FF9B19;font-size:16px;letter-spacing:1px">★★★★★</span></span><span style="font-size:13px;color:#495168">avaliações de alunos</span></div>
+      </div>
+    </div>
+
+    <div style="flex:1 1 380px;min-width:0;height:440px;position:relative;perspective:1100px;display:flex;align-items:center;justify-content:center" aria-hidden="true">
+      <div class="gl" style="position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle,rgba(56,91,206,.28),rgba(56,91,206,0) 70%)"></div>
+      <div style="position:absolute;width:400px;height:400px;border-radius:50%;border:1.5px solid rgba(56,91,206,.3);transform:rotateX(72deg)"></div>
+      <div style="position:absolute;width:320px;height:320px;border-radius:50%;border:1.5px dashed rgba(39,48,68,.2);transform:rotateX(72deg) rotateY(16deg)"></div>
+      <div class="cube" style="position:relative;width:190px;height:190px">
+        <div style="position:absolute;inset:0;transform:translateZ(95px);background:linear-gradient(145deg,#4C6FE0,#385BCE);color:#FFFFFF;border:1px solid rgba(255,255,255,.4);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:'Montserrat',sans-serif"><span style="font-size:13px;letter-spacing:.2em">ISO</span><span style="font-size:44px;font-weight:800">9001</span><span style="font-size:12px;font-family:'Open Sans',sans-serif">Qualidade</span></div>
+        <div style="position:absolute;inset:0;transform:rotateY(90deg) translateZ(95px);background:linear-gradient(145deg,#3A4766,#273044);color:#FFFFFF;border:1px solid rgba(255,255,255,.3);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:'Montserrat',sans-serif"><span style="font-size:13px;letter-spacing:.2em">ISO</span><span style="font-size:44px;font-weight:800">14001</span><span style="font-size:12px;font-family:'Open Sans',sans-serif">Meio Ambiente</span></div>
+        <div style="position:absolute;inset:0;transform:rotateY(180deg) translateZ(95px);background:linear-gradient(145deg,#4C6FE0,#385BCE);color:#FFFFFF;border:1px solid rgba(255,255,255,.4);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:'Montserrat',sans-serif"><span style="font-size:13px;letter-spacing:.2em">ISO</span><span style="font-size:44px;font-weight:800">45001</span><span style="font-size:12px;font-family:'Open Sans',sans-serif">SST</span></div>
+        <div style="position:absolute;inset:0;transform:rotateY(-90deg) translateZ(95px);background:linear-gradient(145deg,#3A4766,#273044);color:#FFFFFF;border:1px solid rgba(255,255,255,.3);border-radius:14px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-family:'Montserrat',sans-serif"><span style="font-size:13px;letter-spacing:.2em">ISO/IEC</span><span style="font-size:44px;font-weight:800">27001</span><span style="font-size:12px;font-family:'Open Sans',sans-serif">Seg. da Informação</span></div>
+        <div style="position:absolute;inset:0;transform:rotateX(90deg) translateZ(95px);background:#E8EDFB;color:#385BCE;border:1px solid #C9D4F5;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:40px;font-weight:800">ESG</div>
+        <div style="position:absolute;inset:0;transform:rotateX(-90deg) translateZ(95px);background:#273044;color:#FFFFFF;border-radius:14px;display:flex;align-items:center;justify-content:center;font-family:'Montserrat',sans-serif;font-size:40px;font-weight:800">37001</div>
+      </div>
+      <div class="fl" style="--r:-6deg;position:absolute;left:0;top:44px;background:rgba(255,255,255,.85);backdrop-filter:blur(8px);border:1px solid #E8EDFB;box-shadow:0 8px 24px rgba(39,48,68,.08);border-radius:10px;padding:12px 16px;font-size:13px;font-weight:600;color:#273044">8D · MASP · SWOT</div>
+      <div class="fl" style="--r:5deg;position:absolute;right:0;bottom:56px;background:#273044;border-radius:10px;padding:12px 16px;font-size:13px;font-weight:600;color:#FFFFFF;animation-delay:-3s">Auditoria interna</div>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Qualidade — ISO 9001</span>
-      <h2>ISO 9001</h2>
-    </div>
-    <div class="pb-grid pb-grid-2">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-9001-2015-interpretacao-implementacao.jpg" alt="ISO 9001:2015 - Interpretação com foco em implementação">
-        <div class="pb-card-body">
-          <h3>ISO 9001:2015 - Interpretação com foco em implementação</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-90012015-interpretacao-e-implantacao-basico/?referralCode=023FCA8C975FF3F8E373" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-9001-2015-formacao-auditores-internos.jpg" alt="ISO 9001:2015 - Formação de Auditores Internos da Qualidade">
-        <div class="pb-card-body">
-          <h3>ISO 9001:2015 - Formação de Auditores Internos da Qualidade</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-90012015-formacao-de-auditores-internos-da-qualidade/?referralCode=9924D26FC20940035633" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-    </div>
+<!-- PROVA -->
+<section style="padding:0 24px;margin-top:-64px;position:relative">
+  <div style="max-width:1160px;margin:0 auto;background:#FFFFFF;border:1px solid #E8EDFB;border-radius:10px;box-shadow:0 8px 24px rgba(39,48,68,.08);display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+    <div style="padding:28px;display:flex;flex-direction:column;gap:6px;border-right:1px solid #E8EDFB"><span style="font-family:'Montserrat',sans-serif;font-size:36px;font-weight:700;color:#385BCE">30+</span><span style="font-size:14px;color:#495168">anos em consultoria e auditoria de sistemas de gestão</span></div>
+    <div style="padding:28px;display:flex;flex-direction:column;gap:6px;border-right:1px solid #E8EDFB"><span style="font-family:'Montserrat',sans-serif;font-size:36px;font-weight:700;color:#385BCE">400 mil+</span><span style="font-size:14px;color:#495168">pessoas treinadas, auditadas ou atendidas em consultoria</span></div>
+    <div style="padding:28px;display:flex;flex-direction:column;gap:6px;border-right:1px solid #E8EDFB"><span style="font-family:'Montserrat',sans-serif;font-size:36px;font-weight:700;color:#385BCE">450+</span><span style="font-size:14px;color:#495168">empresas atendidas desde 1990</span></div>
+    <div style="padding:28px;display:flex;flex-direction:column;gap:6px"><span style="font-family:'Montserrat',sans-serif;font-size:36px;font-weight:700;color:#385BCE">16</span><span style="font-size:14px;color:#495168">cursos na Udemy em 8 áreas de gestão</span></div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Saúde e Segurança do Trabalho — ISO 45001</span>
-      <h2>ISO 45001</h2>
+<!-- CAMINHOS -->
+<section id="caminhos" style="padding:100px 24px 90px">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:44px">
+    <div style="display:flex;flex-direction:column;gap:12px;max-width:720px">
+      <span style="font-size:12px;font-weight:600;letter-spacing:.12em;color:#385BCE">ESCOLHA SEU PONTO DE PARTIDA</span>
+      <h2 style="margin:0;font-size:36px;line-height:1.2;font-weight:700">Dois caminhos, um mesmo professor</h2>
+      <p style="margin:0;font-size:17px;line-height:1.65;color:#495168">Na Udemy você aprende o essencial de cada norma. Na Doutor Gestão você aprofunda, aplica na empresa e conta com o professor por perto.</p>
     </div>
-    <div class="pb-grid pb-grid-2">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-45001-2024-interpretacao-implementacao.jpg" alt="NBR ISO 45001:2024 — Interpretação e Implementação">
-        <div class="pb-card-body">
-          <h3>NBR ISO 45001:2024 — Interpretação e Implementação</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-45001-interpretacao-e-implantacao/?referralCode=4C27EA2B9A85309AE137" target="_blank" rel="noopener">Ver curso na Udemy</a>
+    <div style="display:flex;flex-wrap:wrap;gap:28px;perspective:1400px">
+      <div class="t3d" style="flex:1 1 440px;min-width:0;background:rgba(255,255,255,.9);border:1px solid #E8EDFB;box-shadow:0 8px 24px rgba(39,48,68,.08);border-radius:10px;padding:36px;display:flex;flex-direction:column;gap:20px">
+        <div style="display:flex;align-items:center;gap:14px">
+          <div style="width:52px;height:52px;border-radius:10px;background:#E8EDFB;display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2.5zM8 7h6"/></svg></div>
+          <div style="display:flex;flex-direction:column"><span style="font-size:12px;font-weight:600;color:#385BCE;letter-spacing:.08em">NÍVEL 1 · UDEMY</span><span style="font-family:'Montserrat',sans-serif;font-size:22px;font-weight:700">Fundamentos</span></div>
         </div>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#495168">Para quem está começando, quer entender uma norma do zero ou precisa de uma base rápida e acessível.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;font-size:15px">
+          <div style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Interpretação dos requisitos em linguagem simples</div>
+          <div style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Estude no seu ritmo, pelo app ou computador</div>
+          <div style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Certificado de conclusão emitido pela Udemy</div>
+        </div>
+        <a class="btn" href="#cursos" style="margin-top:auto;align-self:flex-start;background:transparent;color:#385BCE;border:1.6px solid #385BCE;text-decoration:none;font-weight:600;padding:13px 26px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center">Ver cursos na Udemy</a>
       </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-45001-2018-formacao-auditores-sst.jpg" alt="ISO 45001:2018: Formação de auditores Internos de SST">
-        <div class="pb-card-body">
-          <h3>ISO 45001:2018: Formação de auditores Internos de SST</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-450012018-formacao-de-auditores-internos-de-sst/?referralCode=6AF4A1A2636FBC763350" target="_blank" rel="noopener">Ver curso na Udemy</a>
+      <div class="t3d" style="flex:1 1 440px;min-width:0;background:linear-gradient(135deg,#273044 0%,#1C2438 100%);color:#FFFFFF;border-radius:10px;padding:36px;display:flex;flex-direction:column;gap:20px;position:relative;overflow:hidden">
+        <div style="position:absolute;top:-60px;right:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(56,91,206,.55),rgba(56,91,206,0) 70%)" aria-hidden="true"></div>
+        <span style="position:absolute;top:20px;right:20px;background:#385BCE;color:#FFFFFF;font-size:11px;font-weight:700;letter-spacing:.08em;padding:6px 12px;border-radius:999px">AVANÇADO</span>
+        <div style="display:flex;align-items:center;gap:14px;position:relative">
+          <div style="width:52px;height:52px;border-radius:10px;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FF9B19" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3 6.5 7 .9-5.2 4.8 1.4 7L12 17.8 5.8 21.2l1.4-7L2 9.4l7-.9z"/></svg></div>
+          <div style="display:flex;flex-direction:column"><span style="font-size:12px;font-weight:600;color:#B9C7F2;letter-spacing:.08em">NÍVEL 2 · DOUTOR GESTÃO</span><span style="font-family:'Montserrat',sans-serif;font-size:22px;font-weight:700">Formação completa</span></div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Meio Ambiente — ISO 14001</span>
-      <h2>ISO 14001</h2>
-    </div>
-    <div class="pb-grid pb-grid-2">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-14001-2026-transicao-interpretacao.jpg" alt="ISO 14001:2026 — Transição e Interpretação na Prática">
-        <div class="pb-card-body">
-          <h3>ISO 14001:2026 — Transição e Interpretação na Prática</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-140012026-interpretacao-e-transicao-da-norma/?referralCode=212197FBF733C6F96D9A" target="_blank" rel="noopener">Ver curso na Udemy</a>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#D3D9E8;position:relative">Para quem precisa implementar, auditar ou liderar um sistema de gestão de verdade, com a profundidade de quem faz isso há mais de 30 anos.</p>
+        <div style="display:flex;flex-direction:column;gap:12px;font-size:15px;color:#FFFFFF;position:relative">
+          <div style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF9B19" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Trilhas de cursos por norma, do requisito à implementação</div>
+          <div style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF9B19" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>E-books, planilhas e modelos prontos para usar na empresa</div>
+          <div style="display:flex;gap:10px"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FF9B19" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Mentorias e contato direto com o Prof. Ronaldo</div>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Segurança da Informação — ISO/IEC 27001</span>
-      <h2>ISO/IEC 27001</h2>
-    </div>
-    <div class="pb-grid">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/introducao-iso-iec-27001-2022.jpg" alt="Introdução à ISO/IEC 27001:2022">
-        <div class="pb-card-body">
-          <h3>Introdução à ISO/IEC 27001:2022</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/introducao-a-norma-iso-iec-270012022/?referralCode=C5EC5E8CFAE3A48BF914" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/transicao-iso-iec-27001-2013-2022.jpg" alt="Transição ISO/IEC 27001:2013 para ISO/IEC 27001:2022">
-        <div class="pb-card-body">
-          <h3>Transição ISO/IEC 27001:2013 para ISO/IEC 27001:2022</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/transicao-isoiec-270012013-para-isoiec-270012022/?referralCode=FBA01A035FA7F8B5E99D" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-27001-2022-93-controles-metodo-a1.jpg" alt="ISO 27001:2022 — 93 Controles na Prática com Método A1">
-        <div class="pb-card-body">
-          <h3>ISO 27001:2022 — 93 Controles na Prática com Método A1</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-270012022-93-controles-na-pratica-com-metodo-a1/?referralCode=0DB2C668C13D5673DCA3" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
+        <a class="btn" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener" style="margin-top:auto;align-self:flex-start;background:#FFFFFF;color:#273044;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;position:relative">Conhecer as formações</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Antissuborno e Compliance — ISO 37001</span>
-      <h2>ISO 37001</h2>
-    </div>
-    <div class="pb-grid pb-grid-2">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-37001-2017-antissuborno-opcao-a.jpg" alt="Introdução à ISO 37001:2017 Sistema de Gestão Antissuborno">
-        <div class="pb-card-body">
-          <h3>Introdução à ISO 37001:2017 Sistema de Gestão Antissuborno</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/introducao-a-iso-370012017-sistema-de-gestao-antissuborno/?referralCode=49133430A3362C26B018" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
+<!-- CATÁLOGO -->
+<section id="cursos" style="padding:90px 24px 100px;background:#F4F6FB">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px">
+      <div style="display:flex;flex-direction:column;gap:12px;max-width:640px">
+        <span style="font-size:12px;font-weight:600;letter-spacing:.12em;color:#385BCE">CURSOS NA UDEMY</span>
+        <h2 style="margin:0;font-size:36px;line-height:1.2;font-weight:700">Encontre o curso certo para começar</h2>
+        <p style="margin:0;font-size:16px;line-height:1.65;color:#495168">Conteúdo, preço e avaliações sempre atualizados na página de cada curso na Udemy.</p>
       </div>
+      <span id="contagem" style="font-size:14px;font-weight:600;color:#495168"></span>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px" role="group" aria-label="Filtrar por área" id="filtros">
+
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:24px;perspective:1600px" id="grade">
     </div>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">ESG</span>
-      <h2>ESG</h2>
+<!-- PONTE / CONTATO -->
+<section id="contato" style="padding:100px 24px">
+  <div style="max-width:1160px;margin:0 auto;border-radius:10px;background:#E8EDFB;padding:56px 48px;display:flex;flex-wrap:wrap;gap:44px;align-items:center;position:relative;overflow:hidden">
+    <div class="fl" style="--r:12deg;position:absolute;right:36px;top:-34px;width:130px;height:130px;border-radius:24px;border:1.5px solid rgba(56,91,206,.3);background:rgba(255,255,255,.4)" aria-hidden="true"></div>
+    <div style="flex:1 1 500px;min-width:0;display:flex;flex-direction:column;gap:18px;position:relative">
+      <span style="font-size:12px;font-weight:600;letter-spacing:.12em;color:#385BCE">FEZ UM CURSO NA UDEMY?</span>
+      <h2 style="margin:0;font-size:34px;line-height:1.2;font-weight:700">Não pare no básico. Fique perto do professor.</h2>
+      <p style="margin:0;font-size:17px;line-height:1.65;color:#495168;max-width:560px">Conte o que você estudou e qual é o seu objetivo: certificação, auditoria, implementação ou mudança de carreira. O Prof. Ronaldo indica o próximo passo para você.</p>
     </div>
-    <div class="pb-grid pb-grid-2">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/esg-pratica-materialidade-indicadores.jpg" alt="ESG na Prática: Materialidade, Indicadores e Gestão">
-        <div class="pb-card-body">
-          <h3>ESG na Prática: Materialidade, Indicadores e Gestão</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/esg-completo-do-basico-ao-avancado-com-estudo-de-caso/?referralCode=9AA3A55F507BC9888B9C" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/esg-abnt-pr-2030.jpg" alt="Interpretação Teórica da ABNT PR 2030 - Desvendando o ESG">
-        <div class="pb-card-body">
-          <h3>Interpretação Teórica da ABNT PR 2030 - Desvendando o ESG</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/esg-environmental-social-and-governance-excelencia-2030/?referralCode=163FAA8A74ABA4931123" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
+    <div style="flex:1 1 340px;min-width:0;display:flex;flex-direction:column;gap:12px;position:relative">
+      <a class="btn" href="https://wa.me/5531996150785?text=Ol%C3%A1%2C%20Prof.%20Ronaldo!%20Vim%20pela%20p%C3%A1gina%20dos%20cursos%20na%20Udemy%20e%20quero%20saber%20qual%20%C3%A9%20o%20meu%20pr%C3%B3ximo%20passo." target="_blank" rel="noopener" style="background:#1E8E4F;color:#FFFFFF;text-decoration:none;font-weight:700;font-size:16px;padding:16px 24px;border-radius:999px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:12px">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"/></svg>Falar com o professor no WhatsApp</a>
+      <a class="btn" href="https://www.instagram.com/prof.ronaldoveloso/" target="_blank" rel="noopener" style="background:#FFFFFF;color:#273044;text-decoration:none;font-weight:600;font-size:15px;padding:14px 24px;border-radius:999px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:12px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>Seguir no Instagram · @prof.ronaldoveloso</a>
+      <a class="btn" href="https://br.linkedin.com/in/doutorgestao" target="_blank" rel="noopener" style="background:#FFFFFF;color:#273044;text-decoration:none;font-weight:600;font-size:15px;padding:14px 24px;border-radius:999px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;gap:12px">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>Conectar no LinkedIn</a>
+      <a href="mailto:professor.ronaldo@doutorgestao.com.br" style="font-size:14px;padding:8px 6px;font-weight:600">professor.ronaldo@doutorgestao.com.br</a>
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Solução de Problemas e Ferramentas da Qualidade</span>
-      <h2>Ferramentas da Qualidade</h2>
-    </div>
-    <div class="pb-grid">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/problem-solving-8d-global-8d.jpg" alt="Solução de Problemas: 8D e Global 8D Prático">
-        <div class="pb-card-body">
-          <h3>Solução de Problemas: 8D e Global 8D Prático</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/problem-solving-8d/?referralCode=1C04EBA90C218B9B719D" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/metodologia-diagnose-masp.jpg" alt="Metodologia de Diagnose de Solução de Problemas - MASP">
-        <div class="pb-card-body">
-          <h3>Metodologia de Diagnose de Solução de Problemas - MASP</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/metodologia-de-diagnose-masp/?referralCode=A272587FC4561541B56D" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/ferramenta-qualidade-analise-swot.jpg" alt="Ferramenta da Qualidade - Módulo V - Análise SWOT">
-        <div class="pb-card-body">
-          <h3>Ferramenta da Qualidade - Módulo V - Análise SWOT</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/ferramenta-da-qualidade-modulo-v-analise-swot/?referralCode=390812B3560A73ECB694" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-    </div>
+<!-- CTA FINAL (padrão do site) -->
+<section style="background:linear-gradient(135deg,rgba(39,48,68,.95) 0%,#1C2438 100%);color:#FFFFFF;padding:90px 24px;position:relative;overflow:hidden">
+  <div class="gl" style="position:absolute;left:50%;top:-180px;width:560px;height:360px;margin-left:-280px;border-radius:50%;background:radial-gradient(circle,rgba(56,91,206,.5),rgba(56,91,206,0) 70%)" aria-hidden="true"></div>
+  <div style="max-width:820px;margin:0 auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:20px;position:relative">
+    <h2 style="margin:0;font-size:36px;line-height:1.2;font-weight:700">Pronto para o <span style="font-family:'Fraunces',serif;font-style:italic;font-weight:600;color:#B9C7F2">nível avançado?</span></h2>
+    <p style="margin:0;font-size:17px;line-height:1.65;color:#D3D9E8;max-width:620px">Cursos, e-books, planilhas e mentorias em sistemas de gestão ISO, reunidos na área de membros da Doutor Gestão.</p>
+    <a class="btn" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener" style="background:#FFFFFF;color:#273044;text-decoration:none;font-weight:700;font-size:16px;padding:16px 32px;border-radius:999px;min-height:44px;box-sizing:border-box;display:inline-flex;align-items:center;gap:10px">Acessar área de membros
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#385BCE" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 
-<section class="section section-alt">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Pessoas e Desenvolvimento</span>
-      <h2>Pessoas e Desenvolvimento</h2>
+<!-- RODAPÉ (padrão do site) -->
+<footer style="background:#273044;color:rgba(255,255,255,.75);padding:56px 24px 32px">
+  <div style="max-width:1160px;margin:0 auto;display:flex;flex-direction:column;gap:32px">
+    <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px">
+      <div style="flex:1 1 300px;display:flex;flex-direction:column;gap:14px;max-width:380px">
+        <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão" style="height:64px;width:auto;display:block;align-self:flex-start">
+        <span style="font-size:14px;line-height:1.6">Formação e consultoria em sistemas de gestão, ESG e certificações internacionais, em Belo Horizonte – MG.</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:14px"><span style="font-family:'Montserrat',sans-serif;font-weight:700;color:#FFFFFF">Institucional</span>
+        <a href="../resultados/" style="color:rgba(255,255,255,.75);text-decoration:none">Resultados</a>
+        <a href="../quem-somos/" style="color:rgba(255,255,255,.75);text-decoration:none">Quem Somos</a>
+        <a href="../faq/" style="color:rgba(255,255,255,.75);text-decoration:none">FAQ</a>
+        <a href="../artigos/" style="color:rgba(255,255,255,.75);text-decoration:none">Artigos</a></div>
+      <div style="display:flex;flex-direction:column;gap:10px;font-size:14px"><span style="font-family:'Montserrat',sans-serif;font-weight:700;color:#FFFFFF">Legal</span>
+        <a href="/politica-de-cookie/" style="color:rgba(255,255,255,.75);text-decoration:none">Política de Cookies</a>
+        <a href="/politica-de-privacidade/" style="color:rgba(255,255,255,.75);text-decoration:none">Política de Privacidade</a>
+        <a href="/termos-e-condicoes/" style="color:rgba(255,255,255,.75);text-decoration:none">Termos e Condições</a></div>
     </div>
-    <div class="pb-grid pb-grid-2">
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/iso-10015-essencial-gestao-talentos.jpg" alt="ISO 10015 Essencial: Gestão de Talentos - Com Estudo de Caso">
-        <div class="pb-card-body">
-          <h3>ISO 10015 Essencial: Gestão de Talentos - Com Estudo de Caso</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/iso-10015-essencial-gestao-de-talentos-com-estudo-de-caso/?referralCode=9E68D104D13186DC2D9B" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-      <div class="pb-card pb-card-cover">
-        <img src="../assets/capas-cursos-udemy/soft-skills-autoconhecimento.jpg" alt="Soft Skills - Autoconhecimento">
-        <div class="pb-card-body">
-          <h3>Soft Skills - Autoconhecimento</h3>
-          <a class="btn btn-secondary" href="https://www.udemy.com/course/soft-skills-abordagem-pratica/?referralCode=252F9911970BBB5E2B2E" target="_blank" rel="noopener">Ver curso na Udemy</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="final-cta">
-  <div class="container">
-    <h2>Prefere a trilha completa da Doutor Gestão?</h2>
-    <p>Cursos, e-books, planilhas e mentorias em sistemas de gestão ISO, tudo reunido na área de membros.</p>
-    <a class="btn btn-primary" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener">Acessar área de membros</a>
-  </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-logo-feature">
-      <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
-    </div>
-    <div class="footer-grid">
-      <div>
-        <p style="font-size:13px;">Formação e consultoria em sistemas de gestão, ESG e certificações internacionais. Belo Horizonte – MG.</p>
-      </div>
-      <div>
-        <h4>Institucional</h4>
-        <ul>
-          <li><a href="../resultados/">Resultados</a></li>
-          <li><a href="../quem-somos/">Quem Somos</a></li>
-          <li><a href="../faq/">FAQ</a></li>
-          <li><a href="../artigos/">Artigos</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="/politica-de-cookie/">Política de Cookies</a></li>
-          <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
-          <li><a href="/termos-e-condicoes/">Termos e Condições</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
+    <div style="border-top:1px solid rgba(255,255,255,.15);padding-top:20px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px">
       <span>© Doutor Gestão. Todos os direitos reservados.</span>
-      <span>professor.ronaldo@doutorgestao.com.br</span>
+      <a href="mailto:professor.ronaldo@doutorgestao.com.br" style="color:rgba(255,255,255,.75)">professor.ronaldo@doutorgestao.com.br</a>
       <span>Site desenvolvido por <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#4F3DE8;font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:10px;color:#fff;vertical-align:middle;line-height:1;">V</span> Vanessa Sousa · (31) 99472-5779</span>
     </div>
   </div>
@@ -288,29 +217,62 @@
 <a class="whatsapp-float" href="https://wa.me/5531996150785?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20os%20cursos%20da%20Doutor%20Gest%C3%A3o." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
   <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.83 14.16c-.24.68-1.39 1.3-1.93 1.38-.5.08-1.13.11-1.82-.12-.42-.13-.96-.31-1.65-.6-2.91-1.26-4.81-4.18-4.96-4.38-.15-.2-1.19-1.58-1.19-3.01s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36.2 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.89 2.16.07.15.12.32.02.52-.09.2-.14.32-.28.5-.14.17-.29.38-.42.51-.14.14-.29.29-.12.57.16.29.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.26 1.39.29.14.46.12.63-.07.17-.2.71-.83.9-1.11.19-.29.38-.24.63-.14.26.09 1.63.77 1.91.91.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
 </a>
-
+</div>
 <script>
-  document.getElementById('nav-toggle').addEventListener('click', function () {
-    document.getElementById('main-nav').classList.toggle('open');
-  });
+const A = {
+      q: { label: 'Qualidade · ISO 9001', g: '#4C6FE0,#385BCE' },
+      s: { label: 'SST · ISO 45001', g: '#3A4766,#273044' },
+      m: { label: 'Meio Ambiente · ISO 14001', g: '#4C6FE0,#2E4AAE' },
+      i: { label: 'Segurança da Informação', g: '#3A4766,#1C2438' },
+      c: { label: 'Antissuborno · ISO 37001', g: '#385BCE,#273044' },
+      e: { label: 'ESG', g: '#4C6FE0,#385BCE' },
+      f: { label: 'Solução de Problemas', g: '#3A4766,#273044' },
+      p: { label: 'Pessoas e Desenvolvimento', g: '#385BCE,#273044' }
+    };
+    const U = 'https://www.udemy.com/course/';
+    const IMG = '../assets/capas-cursos-udemy/';
+    const C = [
+      ['q','ISO','9001','ISO 9001:2015 - Interpretação com foco em implementação','iso-90012015-interpretacao-e-implantacao-basico/?referralCode=023FCA8C975FF3F8E373','iso-9001-2015-interpretacao-implementacao.jpg'],
+      ['q','ISO','9001','ISO 9001:2015 - Formação de Auditores Internos da Qualidade','iso-90012015-formacao-de-auditores-internos-da-qualidade/?referralCode=9924D26FC20940035633','iso-9001-2015-formacao-auditores-internos.jpg'],
+      ['s','NBR ISO','45001','NBR ISO 45001:2024 — Interpretação e Implementação','iso-45001-interpretacao-e-implantacao/?referralCode=4C27EA2B9A85309AE137','iso-45001-2024-interpretacao-implementacao.jpg'],
+      ['s','ISO','45001','ISO 45001:2018: Formação de auditores Internos de SST','iso-450012018-formacao-de-auditores-internos-de-sst/?referralCode=6AF4A1A2636FBC763350','iso-45001-2018-formacao-auditores-sst.jpg'],
+      ['m','ISO','14001','ISO 14001:2026 — Transição e Interpretação na Prática','iso-140012026-interpretacao-e-transicao-da-norma/?referralCode=212197FBF733C6F96D9A','iso-14001-2026-transicao-interpretacao.jpg'],
+      ['i','ISO/IEC','27001','Introdução à ISO/IEC 27001:2022','introducao-a-norma-iso-iec-270012022/?referralCode=C5EC5E8CFAE3A48BF914','introducao-iso-iec-27001-2022.jpg'],
+      ['i','ISO/IEC','27001','Transição ISO/IEC 27001:2013 para ISO/IEC 27001:2022','transicao-isoiec-270012013-para-isoiec-270012022/?referralCode=FBA01A035FA7F8B5E99D','transicao-iso-iec-27001-2013-2022.jpg'],
+      ['i','ISO','27001','ISO 27001:2022 — 93 Controles na Prática com Método A1','iso-270012022-93-controles-na-pratica-com-metodo-a1/?referralCode=0DB2C668C13D5673DCA3','iso-27001-2022-93-controles-metodo-a1.jpg'],
+      ['c','ISO','37001','Introdução à ISO 37001:2017 Sistema de Gestão Antissuborno','introducao-a-iso-370012017-sistema-de-gestao-antissuborno/?referralCode=49133430A3362C26B018','iso-37001-2017-antissuborno-opcao-a.jpg'],
+      ['e','NA PRÁTICA','ESG','ESG na Prática: Materialidade, Indicadores e Gestão','esg-completo-do-basico-ao-avancado-com-estudo-de-caso/?referralCode=9AA3A55F507BC9888B9C','esg-pratica-materialidade-indicadores.jpg'],
+      ['e','ABNT PR','2030','Interpretação Teórica da ABNT PR 2030 - Desvendando o ESG','esg-environmental-social-and-governance-excelencia-2030/?referralCode=163FAA8A74ABA4931123','esg-abnt-pr-2030.jpg'],
+      ['f','MÉTODO','8D','Solução de Problemas: 8D e Global 8D Prático','problem-solving-8d/?referralCode=1C04EBA90C218B9B719D','problem-solving-8d-global-8d.jpg'],
+      ['f','MÉTODO','MASP','Metodologia de Diagnose de Solução de Problemas - MASP','metodologia-de-diagnose-masp/?referralCode=A272587FC4561541B56D','metodologia-diagnose-masp.jpg'],
+      ['f','FERRAMENTA','SWOT','Ferramenta da Qualidade - Módulo V - Análise SWOT','ferramenta-da-qualidade-modulo-v-analise-swot/?referralCode=390812B3560A73ECB694','ferramenta-qualidade-analise-swot.jpg'],
+      ['p','ISO','10015','ISO 10015 Essencial: Gestão de Talentos - Com Estudo de Caso','iso-10015-essencial-gestao-de-talentos-com-estudo-de-caso/?referralCode=9E68D104D13186DC2D9B','iso-10015-essencial-gestao-talentos.jpg'],
+      ['p','SOFT','SKILLS','Soft Skills - Autoconhecimento','soft-skills-abordagem-pratica/?referralCode=252F9911970BBB5E2B2E','soft-skills-autoconhecimento.jpg']
+    ];
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+let area='todas';
+function render(){
+  const lista=C.filter(c=>area==='todas'||c[0]===area);
+  document.getElementById('contagem').textContent=lista.length+(lista.length===1?' curso':' cursos');
+  document.getElementById('grade').innerHTML=lista.map(([a,pre,code,name,path,img])=>`
+  <div class="t3d" style="background:#FFFFFF;border:1px solid #E8EDFB;box-shadow:0 8px 24px rgba(39,48,68,.08);border-radius:10px;overflow:hidden;display:flex;flex-direction:column">
+    <div style="position:relative;overflow:hidden;height:150px">
+      <img src="${IMG+img}" alt="${esc(name)}" style="width:100%;height:100%;object-fit:cover;display:block">
+    </div>
+    <div style="padding:20px 22px 22px;display:flex;flex-direction:column;gap:14px;flex-grow:1">
+      <span style="font-size:11px;font-weight:600;color:#385BCE;letter-spacing:.08em">${A[a].label.toUpperCase()}</span>
+      <h3 style="margin:0;font-size:16px;line-height:1.45;font-weight:700;color:#273044">${esc(name)}</h3>
+      <a class="btn" href="${U+path}" target="_blank" rel="noopener" style="margin-top:auto;background:#273044;color:#FFFFFF;text-decoration:none;font-weight:600;font-size:14px;padding:12px 18px;border-radius:999px;min-height:44px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;gap:8px">Ver curso na Udemy
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+    </div>
+  </div>`).join('');
+  const chips=[['todas','Todas as áreas']].concat(Object.keys(A).map(k=>[k,A[k].label]));
+  document.getElementById('filtros').innerHTML=chips.map(([id,label])=>{const on=id===area;
+    return `<button type="button" data-area="${id}" aria-pressed="${on}" style="font-family:inherit;cursor:pointer;font-size:14px;font-weight:600;padding:10px 18px;min-height:44px;border-radius:999px;border:1.6px solid ${on?'#273044':'#C9D4F5'};background:${on?'#273044':'#FFFFFF'};color:${on?'#FFFFFF':'#273044'}">${label}</button>`}).join('');
+}
+document.getElementById('filtros').addEventListener('click',e=>{const b=e.target.closest('button[data-area]');if(b){area=b.dataset.area;render();}});
+render();
 
-  var revealTargets = document.querySelectorAll('.section-head, .pb-card');
-  revealTargets.forEach(function (el) { el.classList.add('fade-up'); });
-
-  if ('IntersectionObserver' in window) {
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.15 });
-    revealTargets.forEach(function (el) { observer.observe(el); });
-  } else {
-    revealTargets.forEach(function (el) { el.classList.add('is-visible'); });
-  }
 </script>
-
 </body>
 </html>
