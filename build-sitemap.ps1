@@ -55,6 +55,7 @@ function Add-Url($loc, $lastmod, $changefreq, $priority) {
 # --- Paginas institucionais ---
 Add-Url "$baseUrl/" "2026-10-30" "weekly" "1.0"
 Add-Url "$baseUrl/cursos/" "2026-10-29" "monthly" "0.9"
+Add-Url "$baseUrl/cursos-udemy/" "2026-12-01" "monthly" "0.6"
 Add-Url "$baseUrl/resultados/" "2026-10-23" "monthly" "0.6"
 Add-Url "$baseUrl/quem-somos/" "2026-10-30" "monthly" "0.5"
 Add-Url "$baseUrl/faq/" "2026-10-23" "monthly" "0.5"
