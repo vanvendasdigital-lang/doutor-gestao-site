@@ -8,6 +8,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
+<style>
+  .tilt-visual, .tilt-card {
+    transition: transform .2s ease-out, box-shadow .2s ease-out;
+    transform-style: preserve-3d;
+    will-change: transform;
+  }
+  .tilt-card { cursor: default; }
+</style>
 </head>
 <body>
 
@@ -50,7 +58,7 @@
     </div>
 
     <div class="hero-visual">
-      <a class="hero-visual-link" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener" aria-label="Acessar área de membros">
+      <a class="hero-visual-link tilt-visual" href="https://doutorgestao.greenn.club/vitrine" target="_blank" rel="noopener" aria-label="Acessar área de membros">
         <img src="../assets/academia-membros.png" alt="Academia Doutor Gestão — área de membros">
       </a>
     </div>
@@ -64,22 +72,22 @@
       <h2>Tudo pra aprender, aplicar e evoluir</h2>
     </div>
     <div class="pb-grid pb-grid-4">
-      <div class="pb-card">
+      <div class="pb-card tilt-card">
         <div class="icon">🎓</div>
         <h3>Cursos</h3>
         <p>Aprenda — formações completas em sistemas de gestão ISO.</p>
       </div>
-      <div class="pb-card">
+      <div class="pb-card tilt-card">
         <div class="icon">📖</div>
         <h3>E-books</h3>
         <p>Aplique — materiais práticos pra levar pro seu trabalho.</p>
       </div>
-      <div class="pb-card">
+      <div class="pb-card tilt-card">
         <div class="icon">📊</div>
         <h3>Planilhas</h3>
         <p>Organize — ferramentas prontas pra usar no dia a dia.</p>
       </div>
-      <div class="pb-card">
+      <div class="pb-card tilt-card">
         <div class="icon">👥</div>
         <h3>Mentorias</h3>
         <p>Evolua — acompanhamento direto com o Prof. Ronaldo.</p>
@@ -155,6 +163,30 @@
     revealTargets.forEach(function (el) { observer.observe(el); });
   } else {
     revealTargets.forEach(function (el) { el.classList.add('is-visible'); });
+  }
+
+  function enableTilt(el, maxTilt, scale) {
+    el.addEventListener('mousemove', function (e) {
+      var rect = el.getBoundingClientRect();
+      var x = (e.clientX - rect.left) / rect.width;
+      var y = (e.clientY - rect.top) / rect.height;
+      var rotateX = (0.5 - y) * maxTilt * 2;
+      var rotateY = (x - 0.5) * maxTilt * 2;
+      var shadowX = (x - 0.5) * 24;
+      var shadowY = (y - 0.5) * 24;
+      el.style.transform = 'perspective(800px) rotateX(' + rotateX.toFixed(2) + 'deg) rotateY(' + rotateY.toFixed(2) + 'deg) scale(' + scale + ')';
+      el.style.boxShadow = shadowX.toFixed(0) + 'px ' + (shadowY + 14).toFixed(0) + 'px 28px rgba(0,0,0,0.18)';
+    });
+    el.addEventListener('mouseleave', function () {
+      el.style.transform = '';
+      el.style.boxShadow = '';
+    });
+  }
+
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    var tiltVisual = document.querySelector('.tilt-visual');
+    if (tiltVisual) enableTilt(tiltVisual, 6, 1.02);
+    document.querySelectorAll('.tilt-card').forEach(function (el) { enableTilt(el, 10, 1.03); });
   }
 </script>
 
