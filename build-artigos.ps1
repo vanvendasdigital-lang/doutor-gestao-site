@@ -190,8 +190,8 @@ function Page-Template($cardsHtml, $paginationHtml, $currentPage, $totalPages, $
     <nav class="main-nav" id="main-nav">
       <ul>
         <li><a href="${rootPrefix}index.html">Home</a></li>
-        <li><a href="${rootPrefix}cursos/">Cursos</a></li>
         <li><a href="${rootPrefix}cursos-udemy/">Cursos na Udemy</a></li>
+        <li><a href="${rootPrefix}cursos/">Formação</a></li>
         <li><a href="${rootPrefix}resultados/">Resultados</a></li>
         <li><a href="$artigosHref" aria-current="page">Artigos</a></li>
         <li><a href="${rootPrefix}quem-somos/">Quem Somos</a></li>
@@ -389,8 +389,8 @@ function Category-Page-Template($cardsHtml, $paginationHtml, $currentPage, $tota
     <nav class="main-nav" id="main-nav">
       <ul>
         <li><a href="${rootPrefix}index.html">Home</a></li>
-        <li><a href="${rootPrefix}cursos/">Cursos</a></li>
         <li><a href="${rootPrefix}cursos-udemy/">Cursos na Udemy</a></li>
+        <li><a href="${rootPrefix}cursos/">Formação</a></li>
         <li><a href="${rootPrefix}resultados/">Resultados</a></li>
         <li><a href="$artigosHref" aria-current="page">Artigos</a></li>
         <li><a href="${rootPrefix}quem-somos/">Quem Somos</a></li>

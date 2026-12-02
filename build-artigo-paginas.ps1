@@ -104,8 +104,8 @@ foreach ($item in $items) {
     <nav class="main-nav" id="main-nav">
       <ul>
         <li><a href="../index.html">Home</a></li>
-        <li><a href="../cursos/">Cursos</a></li>
         <li><a href="../cursos-udemy/">Cursos na Udemy</a></li>
+        <li><a href="../cursos/">Formação</a></li>
         <li><a href="../resultados/">Resultados</a></li>
         <li><a href="../artigos/" aria-current="page">Artigos</a></li>
         <li><a href="../quem-somos/">Quem Somos</a></li>
