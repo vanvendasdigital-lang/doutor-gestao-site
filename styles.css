@@ -393,6 +393,13 @@ img { max-width: 100%; display: block; }
 .pb-card-accent-blue { border-top: 3px solid var(--color-primary); }
 .pb-card-accent-green { border-top: 3px solid #2f9e5c; }
 
+/* Cards de curso com capa (ex: pagina de cursos da Udemy) */
+.pb-card-cover { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.pb-card-cover img { width: 100%; height: auto; display: block; }
+.pb-card-cover .pb-card-body { padding: 20px 24px 24px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.pb-card-cover h3 { margin-bottom: 0; }
+.pb-card-cover .btn { align-self: flex-start; margin-top: auto; }
+
 /* Números institucionais */
 .stats-grid {
   display: grid;
