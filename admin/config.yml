@@ -1,0 +1,86 @@
+backend:
+  name: git-gateway
+  branch: main
+
+publish_mode: simple
+media_folder: "assets/capas-artigos-novos"
+public_folder: "/assets/capas-artigos-novos"
+
+collections:
+  - name: "artigos_novos"
+    label: "Artigos do site"
+    label_singular: "Artigo"
+    folder: "content/artigos-novos"
+    create: true
+    delete: true
+    slug: "{{slug}}"
+    format: "json"
+    extension: "json"
+    summary: "{{title}} — {{category}}"
+    fields:
+      - label: "Título do artigo"
+        name: "title"
+        widget: "string"
+        hint: "Título completo, como vai aparecer na página e no Google."
+
+      - label: "Endereço da página (slug)"
+        name: "slug"
+        widget: "string"
+        pattern: ["^[a-z0-9]+(-[a-z0-9]+)*$", "Use só letras minúsculas, números e hífen, sem espaços, maiúsculas ou acentos. Ex: meu-novo-artigo-2026"]
+        hint: "Vira o endereço do artigo no site: doutorgestao.com.br/ESTE-TEXTO/. Depois de publicado, evite mudar — quem já tiver o link antigo perde o acesso à página."
+
+      - label: "Categoria"
+        name: "category"
+        widget: "select"
+        options:
+          - "Cibersegurança e Informação"
+          - "Conformidade"
+          - "Desenvolvimento Profissional"
+          - "ESG e Sustentabilidade"
+          - "Educação e Treinamentos"
+          - "Engenharia e Inovação"
+          - "Gestão da Qualidade"
+          - "Gestão e Liderança"
+          - "Qualidade e Melhoria"
+          - "Segurança do Trabalho"
+          - "Segurança e Meio Ambiente"
+
+      - label: "Data de publicação"
+        name: "dateSort"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        date_format: "YYYY-MM-DD"
+        time_format: false
+        picker_utc: true
+        hint: "Define a posição do artigo nas listagens (mais novo primeiro)."
+
+      - label: "Resumo"
+        name: "excerpt"
+        widget: "text"
+        hint: "2 ou 3 frases. Aparece no card do artigo nas listagens e na busca do Google."
+
+      - label: "Imagem de capa"
+        name: "image"
+        widget: "image"
+        required: false
+        hint: "Opcional. Se não enviar uma imagem, o artigo usa uma capa padrão com o título."
+
+      - label: "Conteúdo completo do artigo"
+        name: "fullContent"
+        widget: "text"
+        hint: "Escreva o texto do artigo. Deixe uma linha em branco entre parágrafos — cada parágrafo vira um bloco de texto separado na página."
+
+      - label: "Produtos relacionados (opcional)"
+        name: "relatedProducts"
+        widget: "list"
+        required: false
+        hint: "Se este artigo tem relação direta com algum curso ou kit do site, adicione aqui para aparecer um botão no fim do artigo."
+        fields:
+          - label: "Nome do produto"
+            name: "title"
+            widget: "string"
+            hint: "Ex: Kit de Auditoria Interna ISO 9001:2026"
+          - label: "Endereço do produto no site"
+            name: "url"
+            widget: "string"
+            hint: "Ex: kit-auditoria-interna-iso-9001-2026/ (copie da barra de endereço do navegador, sem o doutorgestao.com.br)"
