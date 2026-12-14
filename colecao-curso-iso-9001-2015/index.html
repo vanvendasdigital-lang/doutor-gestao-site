@@ -22,22 +22,12 @@
 </head>
 <body>
 
-  <!--
-  =========================================================
-  CONFIGURAÇÃO RÁPIDA
-  checkoutUrl já está preenchido com o checkout real da Greenn.
-  sampleUrl ainda é um placeholder — o "amostra" aqui seria uma
-  aula gratuita; troque pelo link do vídeo quando o cliente enviar.
-  =========================================================
-  -->
-
   <header class="topbar">
     <div class="wrap topbar-inner">
       <a href="#inicio" class="brand" aria-label="Doutor Gestão">
         <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
       </a>
       <div class="top-actions">
-        <a href="#amostra" class="btn btn-secondary">Ver aula grátis</a>
         <a href="https://payfast.greenn.com.br/195431/offer/FioHXG?ch_id=143014" class="btn btn-primary js-checkout">Quero me matricular</a>
       </div>
     </div>
@@ -56,7 +46,6 @@
 
           <div class="hero-actions">
             <a href="https://payfast.greenn.com.br/195431/offer/FioHXG?ch_id=143014" class="btn btn-primary btn-lg js-checkout">Quero me matricular <span class="arrow">→</span></a>
-            <a href="#amostra" class="btn btn-secondary btn-lg">Ver uma aula grátis</a>
           </div>
 
           <p class="micro">Formação criada para quem quer sair da teoria e conduzir auditorias de verdade.</p>
@@ -422,34 +411,6 @@
       </div>
     </section>
 
-    <section id="amostra" class="section" style="background:#fafbfe">
-      <div class="wrap">
-        <div class="sample-box">
-          <div class="sample-cover">
-            <span class="book-label">Doutor Gestão</span>
-            <strong>ISO 9001:2015<br>Aula de Amostra</strong>
-            <p style="margin-top:18px;color:#d3d9ec">Veja o estilo das aulas e a Metodologia A1 antes de decidir.</p>
-            <small>Prof. Ronaldo Veloso • Aprenda. Audite. Avance.</small>
-          </div>
-          <div>
-            <span class="eyebrow dark">Experimente antes de comprar</span>
-            <h2 style="margin-top:18px">Veja por dentro. Sem depender de promessa.</h2>
-            <p class="section-copy">
-              A aula de amostra foi criada para mostrar de verdade como o curso funciona: explicação do
-              requisito, exemplo prático e a tarefa que você aplicaria no seu trabalho.
-            </p>
-            <div class="checklist">
-              <div class="check"><i>✓</i><div>Uma aula completa da formação</div></div>
-              <div class="check"><i>✓</i><div>A tarefa prática correspondente</div></div>
-              <div class="check"><i>✓</i><div>Um trecho do Kit do Auditor</div></div>
-              <div class="check"><i>✓</i><div>Exemplos suficientes para você avaliar o método</div></div>
-            </div>
-            <a href="#" class="btn btn-outline btn-lg js-sample">Quero ver a aula grátis →</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <section class="section mentor-section">
       <div class="wrap mentor-grid">
         <div class="mentor-photo-wrap">
@@ -581,7 +542,6 @@
               <div class="price">R$ 147,00</div>
               <div class="price-note">Pagamento único, via Pix, cartão de crédito ou boleto.</div>
               <a href="https://payfast.greenn.com.br/195431/offer/FioHXG?ch_id=143014" class="btn btn-primary btn-lg js-checkout">Quero me matricular →</a>
-              <a href="#amostra" class="btn btn-outline js-sample">Ainda quero ver a aula de amostra</a>
               <p class="price-note" style="margin-top:14px">Garantia de 7 dias — reembolso total se não for pra você.</p>
             </div>
           </div>
@@ -625,10 +585,9 @@
     <section class="section final-cta">
       <div class="wrap">
         <span class="eyebrow dark">Escolha o próximo passo</span>
-        <h2 style="margin-top:18px">Você pode ver a aula de amostra primeiro<br>ou se matricular na formação completa agora.</h2>
-        <p class="section-copy">Em ambos os caminhos, você consegue avaliar o método pela prática — e não apenas pela promessa.</p>
+        <h2 style="margin-top:18px">Pronto para se matricular na formação completa?</h2>
+        <p class="section-copy">Metodologia A1, Kit do Auditor e certificado digital — avalie o método pela prática.</p>
         <div class="final-actions">
-          <a href="#" class="btn btn-outline btn-lg js-sample">Ver aula grátis</a>
           <a href="https://payfast.greenn.com.br/195431/offer/FioHXG?ch_id=143014" class="btn btn-purple btn-lg js-checkout">Quero me matricular →</a>
         </div>
       </div>
@@ -653,21 +612,9 @@
       <span>Metodologia A1 + Kit do Auditor + certificado</span>
     </div>
     <div class="sticky-actions">
-      <a href="#" class="btn btn-secondary js-sample">Aula grátis</a>
       <a href="https://payfast.greenn.com.br/195431/offer/FioHXG?ch_id=143014" class="btn btn-primary js-checkout">Matricular-se</a>
     </div>
   </div>
 
-  <script>
-    // ==========================
-    // Os botões de checkout (.js-checkout) já estão com o link real
-    // direto no HTML. Só falta o link da aula de amostra abaixo.
-    // ==========================
-    const sampleUrl = "https://SEU-LINK-DA-AULA-DE-AMOSTRA-AQUI"; // ainda não temos o vídeo de amostra
-
-    document.querySelectorAll(".js-sample").forEach(el => {
-      el.setAttribute("href", sampleUrl);
-    });
-  </script>
 </body>
 </html>
