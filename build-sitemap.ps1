@@ -65,7 +65,7 @@ $products = @(
   @{ path = "amostra-iso-37001/"; date = "2026-10-03" }
   @{ path = "amostra-iso-37301/"; date = "2026-10-02" }
   @{ path = "amostra-sgi-9001-14001-45001/"; date = "2026-10-26" }
-  @{ path = "caixa-ferramentas-qualidade/"; date = "2026-12-14" }
+  @{ path = "caixa-ferramentas-qualidade-masp/"; date = "2026-12-15" }
   @{ path = "colecao-curso-iso-45001/"; date = "2026-10-13" }
   @{ path = "colecao-curso-iso-9001-2015/"; date = "2026-10-30" }
   @{ path = "colecao-iso-14001-2026/"; date = "2026-10-29" }
