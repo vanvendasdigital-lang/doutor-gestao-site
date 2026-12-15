@@ -1,240 +1,369 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Caixa de Ferramentas da Qualidade | 29 + 1 Guias de Bolso | Doutor Gestão</title>
-<meta name="description" content="29 guias de bolso, um para cada ferramenta da qualidade, na ordem das etapas do MASP, mais o guia final que aplica todas juntas. Prático, direto e pronto para usar no dia a dia.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../styles.css">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Product",
-  "name": "Caixa de Ferramentas da Qualidade",
-  "description": "29 guias de bolso, um para cada ferramenta da qualidade, na ordem das etapas do MASP, mais o guia final que aplica todas juntas num caso completo.",
-  "brand": { "@type": "Organization", "name": "Doutor Gestão" },
-  "offers": {
-    "@type": "Offer",
-    "priceCurrency": "BRL",
-    "price": "44.90",
-    "url": "https://doutorgestao.com.br/caixa-ferramentas-qualidade/",
-    "availability": "https://schema.org/InStock"
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Caixa de Ferramentas da Qualidade — 29 guias de bolso, um para cada ferramenta da qualidade, na ordem das etapas do MASP, mais o guia final que aplica todas juntas. Por Prof. Ronaldo." />
+  <title>Caixa de Ferramentas da Qualidade | 29 + 1 Guias de Bolso | Doutor Gestão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&family=Fraunces:ital,wght@1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/colecao.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Caixa de Ferramentas da Qualidade",
+    "description": "29 guias de bolso, um para cada ferramenta da qualidade, na ordem das etapas do MASP, mais o guia final que aplica todas juntas num caso completo.",
+    "brand": { "@type": "Organization", "name": "Doutor Gestão", "sameAs": "https://doutorgestao.com.br/" },
+    "offers": { "@type": "Offer", "price": "44.90", "priceCurrency": "BRL" }
   }
-}
-</script>
+  </script>
+  <style>
+    .stat-mini-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:30px 0 18px}
+    .stat-mini{border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);border-radius:16px;padding:16px 14px}
+    .stat-mini strong{display:block;font-family:'Montserrat',sans-serif;font-weight:800;font-size:1.4rem;color:var(--gold-2)}
+    .stat-mini span{display:block;font-size:.8rem;color:#cfd6ea;margin-top:4px;line-height:1.3}
+    .ex-table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.92rem}
+    .ex-table th,.ex-table td{border:1px solid #e3e8f4;padding:11px 13px;text-align:left;vertical-align:top}
+    .ex-table th{background:var(--purple-800);color:white;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.82rem}
+    @media(max-width:900px){.stat-mini-grid{grid-template-columns:repeat(2,1fr)}}
+  </style>
 </head>
 <body>
 
-<section class="course-hero" style="padding-top:40px;">
-  <div class="container">
-    <div class="hero-grid">
-      <div>
-        <span class="hero-eyebrow">Material de Apoio | Ferramentas da Qualidade</span>
-        <h1>Caixa de Ferramentas da Qualidade — <span style="color:var(--color-primary);">29 + 1 guias de bolso para resolver problemas no dia a dia</span></h1>
-        <p class="hero-sub" style="font-size:18px;">29 guias de bolso, um para cada ferramenta da qualidade, organizados na ordem das etapas do MASP, mais um guia final que aplica todas elas juntas, num caso completo — da reclamação do cliente ao novo padrão. Para consultar no celular, na hora em que o problema aparecer.</p>
-        <div class="hero-cta-row" style="align-items:baseline;">
-          <a class="btn btn-primary" href="#comprar">Quero minha Caixa de Ferramentas</a>
-          <span style="font-family:var(--font-heading); font-weight:800; font-size:22px; color:var(--color-primary-dark);">R$ 44,90</span>
-        </div>
-        <div class="proof-badge" style="margin-top:8px;">
-          <div class="proof-item">
-            <strong>30 guias</strong>
-            <small>em PDF, direto no celular</small>
-          </div>
-          <div class="proof-item">
-            <strong>29 ferramentas + MASP</strong>
-            <small>passo a passo, caso real e formulário</small>
-          </div>
-          <div class="proof-item">
-            <strong>Prof. Ronaldo Veloso</strong>
-            <small>auditor líder ISO 9001</small>
-          </div>
-        </div>
-      </div>
-      <div class="hero-visual">
-        <img src="../assets/caixa-ferramentas-qualidade-infografico.webp" alt="Kit Ferramentas da Qualidade — 29 guias de bolso mais o guia final de MASP, organizados pelas etapas Identificar, Observar, Analisar, Planejar e Padronizar" style="width:100%; height:auto; border-radius:10px; display:block;">
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#inicio" class="brand" aria-label="Doutor Gestão">
+        <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
+      </a>
+      <div class="top-actions">
+        <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-primary js-checkout">Quero minha Caixa de Ferramentas</a>
       </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section class="section">
-  <div class="container">
-    <div class="course-detail-layout">
+  <main id="inicio">
 
-      <div>
-        <div class="detail-block">
-          <p style="font-style:italic; font-size:16px; color:var(--color-text); border-left:3px solid var(--color-primary); padding-left:18px; margin:0 0 10px;">
-            "Para quem está fazendo o curso Ferramentas da Qualidade, preparei um material para complementar o que você está aprendendo e ajudar no dia a dia: o Kit Ferramentas da Qualidade · 29 + 1. São 29 guias de bolso, um por ferramenta, na ordem em que você vai usá-las no MASP. Cada um tem o passo a passo, um caso real e um formulário para aplicar no seu trabalho. O último guia mostra todas juntas num caso completo, da reclamação do cliente ao novo padrão. É para deixar no celular e consultar quando um problema aparecer."
-          </p>
-          <p style="font-family:var(--font-heading); font-weight:700; font-size:14px; color:var(--color-text-muted); margin:0;">— Prof. Ronaldo Veloso</p>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <span class="eyebrow"><span class="dot"></span> Caixa de Ferramentas da Qualidade · 29 + 1</span>
+        <h1 style="max-width:820px">Resolva problemas de qualidade com <span>o método certo, guia por guia</span></h1>
+        <p class="lead" style="max-width:780px">
+          29 guias de bolso, um para cada ferramenta da qualidade, na ordem das etapas do MASP, mais o guia final
+          que aplica todas elas juntas — da reclamação do cliente ao novo padrão.
+        </p>
+        <p class="lead" style="max-width:780px;font-size:1rem">
+          Para deixar no celular e consultar na hora em que o problema aparecer: passo a passo, caso real e
+          formulário pronto em cada guia.
+        </p>
+
+        <div class="stat-mini-grid">
+          <div class="stat-mini"><strong>30</strong><span>guias de bolso em PDF</span></div>
+          <div class="stat-mini"><strong>29</strong><span>ferramentas da qualidade</span></div>
+          <div class="stat-mini"><strong>5</strong><span>etapas do MASP</span></div>
+          <div class="stat-mini"><strong>1</strong><span>caso completo, do início ao fim</span></div>
         </div>
 
-        <div class="detail-block">
-          <h2>O que é a Caixa de Ferramentas da Qualidade</h2>
-          <p>São 30 guias de bolso em PDF: 29 guias individuais, um para cada ferramenta da qualidade, e um guia final que aplica todas elas juntas no Método de Análise e Solução de Problemas (MASP). Os guias seguem a mesma ordem em que as ferramentas são usadas na prática — da identificação do problema até a padronização da solução.</p>
-          <ul class="module-list">
-            <li><span class="num">01</span> Passo a passo de como aplicar cada ferramenta</li>
-            <li><span class="num">02</span> Um caso real de aplicação, para ver a ferramenta em contexto</li>
-            <li><span class="num">03</span> Um formulário pronto para usar no seu próprio trabalho</li>
-            <li><span class="num">04</span> O guia final (30), que aplica as 29 ferramentas num caso completo de MASP, etapa por etapa</li>
-          </ul>
+        <div class="hero-actions">
+          <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-primary btn-lg js-checkout">Quero minha Caixa de Ferramentas <span class="arrow">→</span></a>
         </div>
+        <p class="micro">Acesso imediato · Guias em PDF, direto no celular, sem mensalidade</p>
+      </div>
+    </section>
 
-        <div class="detail-block">
+    <!-- UMA PALAVRA ANTES -->
+    <section class="section">
+      <div class="wrap center">
+        <div class="kicker">Uma palavra antes</div>
+        <h2>Por que eu criei esta Caixa de Ferramentas</h2>
+        <p class="section-copy" style="text-align:left;max-width:780px;margin:30px auto 0">
+          Oi, tudo bem? Aqui é o Prof. Ronaldo. Para quem está fazendo o curso Ferramentas da Qualidade, preparei um
+          material para complementar o que você está aprendendo e ajudar no dia a dia: o Kit Ferramentas da
+          Qualidade · 29 + 1.
+        </p>
+        <p class="section-copy" style="text-align:left;max-width:780px">
+          São 29 guias de bolso, um por ferramenta, na ordem em que você vai usá-las no MASP. Cada um tem o passo a
+          passo, um caso real e um formulário para aplicar no seu trabalho.
+        </p>
+        <p class="section-copy" style="text-align:left;max-width:780px">
+          O último guia mostra <strong style="color:var(--ink)">todas juntas num caso completo, da reclamação do
+          cliente ao novo padrão.</strong> É para deixar no celular e consultar quando um problema aparecer.
+        </p>
+        <p class="muted" style="max-width:780px;margin:0 auto;font-style:italic">— Prof. Ronaldo Veloso</p>
+      </div>
+    </section>
+
+    <!-- SEJA SINCERO -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <h2>Você se reconhece em alguma destas situações?</h2>
+        <div class="checklist" style="max-width:780px;margin:30px auto 0;text-align:left">
+          <div class="check"><i>✖</i><div>Você começa a resolver um problema sem saber qual ferramenta usar primeiro.</div></div>
+          <div class="check"><i>✖</i><div>Usa sempre as mesmas duas ou três ferramentas, mesmo quando não são as mais adequadas.</div></div>
+          <div class="check"><i>✖</i><div>Ishikawa, 5 Porquês e Pareto ficam só na teoria, sem um passo a passo para aplicar de verdade.</div></div>
+          <div class="check"><i>✖</i><div>A causa raiz nunca fica clara, e o problema volta a acontecer.</div></div>
+          <div class="check"><i>✖</i><div>Falta um formulário pronto para registrar a análise e levar para a reunião.</div></div>
+          <div class="check"><i>✖</i><div>Você sabe o nome das ferramentas, mas não sabe exatamente quando usar cada uma.</div></div>
+        </div>
+        <div class="retention-box" style="max-width:780px;margin:24px auto 0;text-align:left">
+          <p class="muted" style="margin:0"><strong style="color:var(--ink)">Se marcou pelo menos uma:</strong> o problema não é falta de conhecimento. É não ter o passo a passo e o formulário na mão, na hora certa. É exatamente isso que a Caixa de Ferramentas resolve.</p>
+        </div>
+        <div style="margin-top:28px">
+          <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-purple btn-lg js-checkout">Quero minha Caixa de Ferramentas →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE VOCÊ RECEBE -->
+    <section class="section dark">
+      <div class="wrap center">
+        <div class="kicker" style="color:var(--gold-2)">O que você recebe</div>
+        <h2>Caixa de Ferramentas da Qualidade</h2>
+        <p class="section-copy" style="margin:0 auto">
+          30 guias de bolso em PDF: 29 guias individuais, um para cada ferramenta da qualidade, e um guia final que
+          aplica todas elas juntas no Método de Análise e Solução de Problemas (MASP).
+        </p>
+        <div class="checklist" style="max-width:780px;margin:34px auto 0;text-align:left">
+          <div class="check"><i>✓</i><div><strong style="color:white">Passo a passo de cada ferramenta</strong><br><span class="muted" style="color:#c6cde2">Como aplicar, sem depender de decorar a teoria.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Um caso real em cada guia</strong><br><span class="muted" style="color:#c6cde2">Para ver a ferramenta em contexto, não só na definição.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Um formulário pronto para usar</strong><br><span class="muted" style="color:#c6cde2">Para aplicar direto no seu trabalho, sem montar do zero.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Guia 30 — o MASP completo</strong><br><span class="muted" style="color:#c6cde2">Todas as ferramentas aplicadas num caso só, da reclamação do cliente ao novo padrão.</span></div></div>
+        </div>
+        <div style="margin-top:28px">
+          <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-primary btn-lg js-checkout">Quero todos os guias →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="section">
+      <div class="wrap">
+        <div class="center"><h2>Um caminho completo, do problema ao novo padrão</h2></div>
+        <table class="ex-table">
+          <tr><th>Etapa do MASP</th><th>O que você recebe</th></tr>
+          <tr><td>1. Identificar <span class="muted">(7 guias)</span></td><td>Veja o problema com clareza antes de sair resolvendo no impulso.</td></tr>
+          <tr><td>2. Observar <span class="muted">(7 guias)</span></td><td>Levante os fatos e os dados reais, no lugar onde o problema acontece.</td></tr>
+          <tr><td>3. Analisar <span class="muted">(7 guias)</span></td><td>Chegue até a causa raiz, não só até o sintoma.</td></tr>
+          <tr><td>4. Planejar <span class="muted">(5 guias)</span></td><td>Organize a ação com prioridade, responsável e prazo.</td></tr>
+          <tr><td>5. Padronizar <span class="muted">(3 guias)</span></td><td>Trave o ganho, para o problema não voltar.</td></tr>
+          <tr><td>Guia 30 — MASP</td><td>Veja o caminho inteiro aplicado num caso real, do início ao fim.</td></tr>
+        </table>
+        <p class="muted">Guias em PDF, para consultar no celular ou no computador, sem senha e sem mensalidade.</p>
+      </div>
+    </section>
+
+    <!-- AS 29 FERRAMENTAS -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap">
+        <div class="center">
           <h2>As 29 ferramentas, na ordem do MASP</h2>
-          <p>Organizadas pelas cinco etapas do método: Identificar, Observar, Analisar, Planejar e Padronizar.</p>
-
-          <h3 style="font-size:15px; margin-top:18px;">Identificar</h3>
-          <p style="margin-bottom:6px;">Brainstorming · SIPOC · Matriz SWOT · Folha de Verificação · Gráfico de Tendência · Pareto · Priorização GUT</p>
-
-          <h3 style="font-size:15px; margin-top:18px;">Observar</h3>
-          <p style="margin-bottom:6px;">Fluxograma · Diagrama de Espaguete · 5W2H · É / Não É · Estratificação · Histograma · Gráfico de Gantt</p>
-
-          <h3 style="font-size:15px; margin-top:18px;">Analisar</h3>
-          <p style="margin-bottom:6px;">Brainwriting · Técnica de Grupo Nominal · Diagrama de Afinidade · Ishikawa · Diagrama de Relações · 5 Porquês · Diagrama de Dispersão</p>
-
-          <h3 style="font-size:15px; margin-top:18px;">Planejar</h3>
-          <p style="margin-bottom:6px;">Diagrama de Árvore · Matriz de Decisão · Esforço × Impacto · Campo de Força · Matriz RACI</p>
-
-          <h3 style="font-size:15px; margin-top:18px;">Padronizar</h3>
-          <p style="margin-bottom:6px;">Poka-Yoke · Lição de Ponto Único (OPL) · Matriz de Polivalência</p>
-
-          <p style="margin-top:14px; padding:14px 16px; background:var(--color-bg-alt); border-radius:8px; font-weight:600;">+ Guia 30: MASP — o método que aplica as ferramentas num caso só, etapa por etapa, indicando o guia de cada uma.</p>
+          <p class="section-copy">Organizadas pelas cinco etapas do método: Identificar, Observar, Analisar, Planejar e Padronizar.</p>
         </div>
+        <img src="../assets/caixa-ferramentas-qualidade-infografico.webp" alt="Kit Ferramentas da Qualidade — 29 guias de bolso mais o guia final de MASP, organizados pelas etapas Identificar, Observar, Analisar, Planejar e Padronizar" style="max-width:560px;width:100%;margin:36px auto 0;border-radius:18px;box-shadow:var(--shadow);display:block">
 
-        <div class="detail-block">
-          <h2>Para quem é</h2>
-          <div class="pb-grid pb-grid-4">
-            <div class="pb-card">
-              <div class="icon">F</div>
-              <h3>Quem faz o curso Ferramentas da Qualidade</h3>
-              <p>Um material de apoio para consultar enquanto aplica o que está aprendendo.</p>
+        <div style="max-width:780px;margin:40px auto 0">
+          <h3 style="font-size:1.05rem;color:var(--purple-800)">Identificar</h3>
+          <p class="muted">Brainstorming · SIPOC · Matriz SWOT · Folha de Verificação · Gráfico de Tendência · Pareto · Priorização GUT</p>
+
+          <h3 style="font-size:1.05rem;color:var(--purple-800);margin-top:22px">Observar</h3>
+          <p class="muted">Fluxograma · Diagrama de Espaguete · 5W2H · É / Não É · Estratificação · Histograma · Gráfico de Gantt</p>
+
+          <h3 style="font-size:1.05rem;color:var(--purple-800);margin-top:22px">Analisar</h3>
+          <p class="muted">Brainwriting · Técnica de Grupo Nominal · Diagrama de Afinidade · Ishikawa · Diagrama de Relações · 5 Porquês · Diagrama de Dispersão</p>
+
+          <h3 style="font-size:1.05rem;color:var(--purple-800);margin-top:22px">Planejar</h3>
+          <p class="muted">Diagrama de Árvore · Matriz de Decisão · Esforço × Impacto · Campo de Força · Matriz RACI</p>
+
+          <h3 style="font-size:1.05rem;color:var(--purple-800);margin-top:22px">Padronizar</h3>
+          <p class="muted">Poka-Yoke · Lição de Ponto Único (OPL) · Matriz de Polivalência</p>
+
+          <div class="retention-box" style="margin-top:22px">
+            <p class="muted" style="margin:0"><strong style="color:var(--ink)">+ Guia 30 — MASP:</strong> o método que aplica as 29 ferramentas num caso só, etapa por etapa, indicando o guia de cada uma.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ANTES E DEPOIS -->
+    <section class="section">
+      <div class="wrap">
+        <div class="center"><h2>A diferença no dia a dia</h2></div>
+        <table class="ex-table">
+          <tr><th>Sem a Caixa de Ferramentas</th><th>Com a Caixa de Ferramentas</th></tr>
+          <tr><td>Você escolhe a ferramenta errada, ou nenhuma</td><td>Você sabe exatamente qual ferramenta usar em cada etapa</td></tr>
+          <tr><td>A ferramenta fica só na teoria do curso</td><td>Você aplica na prática, com passo a passo e formulário</td></tr>
+          <tr><td>A causa raiz fica por adivinhação</td><td>A causa raiz fica registrada, com evidência</td></tr>
+          <tr><td>Cada problema vira uma reunião sem método</td><td>Cada problema segue o mesmo caminho: identificar, observar, analisar, planejar, padronizar</td></tr>
+          <tr><td>Você refaz tudo do zero a cada novo caso</td><td>Você reaplica o mesmo guia, caso após caso</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <!-- PARA QUEM É -->
+    <section class="section fit-section" style="background:#fafbfe">
+      <div class="wrap center">
+        <h2>Esta Caixa de Ferramentas foi feita para você se...</h2>
+        <div class="fit-grid">
+          <div class="fit-card yes" style="text-align:left">
+            <div class="fit-head">
+              <div class="fit-icon">✓</div>
+              <div><h3 style="margin:0">É para você se você é…</h3></div>
             </div>
-            <div class="pb-card">
-              <div class="icon">Q</div>
-              <h3>Profissionais de qualidade</h3>
-              <p>Que precisam de um guia rápido para aplicar a ferramenta certa em cada etapa do problema.</p>
+            <div class="fit-list">
+              <div class="fit-item"><span class="fit-mark">✓</span><div><b>Aluno do curso Ferramentas da Qualidade</b> que quer aplicar o que está aprendendo no dia a dia</div></div>
+              <div class="fit-item"><span class="fit-mark">✓</span><div><b>Profissional de qualidade</b> que lida com reclamações, não conformidades e problemas recorrentes</div></div>
+              <div class="fit-item"><span class="fit-mark">✓</span><div><b>Auditor interno</b> que precisa indicar a ferramenta certa em cada etapa da análise</div></div>
+              <div class="fit-item"><span class="fit-mark">✓</span><div><b>Gestor ou líder de equipe</b> que quer resolver problemas com método, não no improviso</div></div>
             </div>
-            <div class="pb-card">
-              <div class="icon">A</div>
-              <h3>Auditores internos</h3>
-              <p>Que acompanham tratativas de não conformidade e precisam indicar as ferramentas certas.</p>
+          </div>
+
+          <div class="fit-card no" style="text-align:left">
+            <div class="fit-head">
+              <div class="fit-icon">—</div>
+              <div><h3 style="margin:0">Não é para você se…</h3></div>
             </div>
-            <div class="pb-card">
-              <div class="icon">G</div>
-              <h3>Gestores e líderes de equipe</h3>
-              <p>Que lidam com problemas no dia a dia e precisam de um método prático, sem complicação.</p>
+            <div class="fit-list">
+              <div class="fit-item"><span class="fit-mark">—</span><div>Procura um <b>software ou planilha automatizada</b>: os guias são PDFs de consulta e aplicação manual</div></div>
+              <div class="fit-item"><span class="fit-mark">—</span><div>Procura <b>substituir uma consultoria</b> ou a análise específica da sua empresa</div></div>
+              <div class="fit-item"><span class="fit-mark">—</span><div>Já domina as 29 ferramentas e <b>não precisa de um guia de consulta rápida</b></div></div>
             </div>
           </div>
         </div>
+        <div class="retention-box" style="max-width:780px;margin:24px auto 0;text-align:left">
+          <p class="muted" style="margin:0"><strong style="color:var(--ink)">O que esta Caixa de Ferramentas não faz:</strong> não resolve o problema sozinha — ela organiza o caminho para você aplicar a ferramenta certa em cada etapa. Não substitui a análise específica da sua empresa nem uma consultoria especializada.</p>
+        </div>
+      </div>
+    </section>
 
-        <div class="detail-block">
-          <h2>Quem criou</h2>
-          <div class="authority" style="gap:24px;">
-            <div class="authority-photo" style="aspect-ratio:1/1;"><img src="../assets/prof-ronaldo-veloso.png" alt="Prof. Ronaldo Veloso"></div>
+    <!-- QUEM CRIOU -->
+    <section class="section mentor-section">
+      <div class="wrap mentor-grid">
+        <div class="mentor-photo-wrap">
+          <img src="../assets/prof-ronaldo-veloso.png" alt="Prof. Ronaldo Veloso" class="mentor-photo" />
+          <div class="mentor-year">
+            <strong>1992</strong>
+            <span>início dessa trajetória</span>
+          </div>
+        </div>
+        <div class="mentor-copy">
+          <div class="kicker">Quem criou a Caixa de Ferramentas</div>
+          <h2>Prof. Ronaldo Veloso</h2>
+          <p class="section-copy" style="font-size:1.08rem">
+            Engenheiro, pós-graduado em Engenharia da Qualidade, Master in Business Administration in Sustainable
+            Business Management e auditor qualificado em mais de 10 normas de sistemas de gestão. Tem mais de 35
+            anos de experiência e é professor de gestão desde 1994, em cursos de graduação e pós-graduação.
+          </p>
+          <div class="mentor-highlight">
+            <strong>Está entre os 1.000 primeiros auditores líderes ISO 9001 formados no Brasil, em 1992.</strong>
+          </div>
+          <div class="mentor-points">
+            <div class="mentor-point"><i>✓</i><div><strong>Auditor líder certificado em ISO 9001, 14001, 45001, 37001 e 27001</strong></div></div>
+            <div class="mentor-point"><i>✓</i><div><strong>Também instrutor na Udemy</strong><br><span class="muted">Com cursos próprios de ISO e gestão da qualidade.</span></div></div>
+            <div class="mentor-point"><i>✓</i><div><strong>Consultoria para empresas como Fiat, Jeep (Stellantis) e Petrobras</strong></div></div>
+          </div>
+          <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-purple btn-lg js-checkout">Quero minha Caixa de Ferramentas →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section">
+      <div class="wrap">
+        <div class="offer">
+          <div class="offer-grid">
             <div>
-              <h3 style="margin-bottom:8px;">Prof. Ronaldo Veloso</h3>
-              <p>Engenheiro, pós-graduado em Engenharia da Qualidade, Master in Business Administration in Sustainable Business Management e auditor qualificado em mais de 10 normas de sistemas de gestão. Tem mais de 35 anos de experiência e é professor de gestão desde 1994, em cursos de graduação e pós-graduação. Está entre os 1.000 primeiros auditores líderes ISO 9001 formados no Brasil, em 1992.</p>
-              <ul class="credential-list">
-                <li>Auditor líder certificado em ISO 9001, 14001, 45001, 37001 e 27001</li>
-                <li>Também instrutor na Udemy, com cursos próprios de ISO e gestão da qualidade</li>
-                <li>Consultoria para empresas como Fiat, Jeep (Stellantis) e Petrobras</li>
-              </ul>
+              <span class="eyebrow"><span class="dot"></span> Caixa de Ferramentas</span>
+              <h2 style="margin-top:18px">Caixa de Ferramentas da Qualidade — 29 + 1</h2>
+              <div class="offer-list">
+                <span>✓ <b>30 guias em PDF</b> — 29 ferramentas + o guia MASP</span>
+                <span>✓ <b>Passo a passo, caso real e formulário</b> em cada guia</span>
+                <span>✓ <b>Organizados nas 5 etapas do MASP</b></span>
+                <span>✓ Acesso imediato, direto no celular</span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-label">Caixa completa</div>
+              <div class="price">R$ 44,90</div>
+              <div class="price-note">Pagamento único, via Pix, cartão de crédito ou boleto.</div>
+              <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-primary btn-lg js-checkout">Quero minha Caixa de Ferramentas →</a>
+              <p class="price-note" style="margin-top:14px">Garantia de 7 dias — reembolso total se não for pra você.</p>
             </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="detail-block">
-          <h2>Perguntas frequentes</h2>
-          <div class="faq-accordion">
-            <details>
-              <summary>Como recebo a Caixa de Ferramentas?</summary>
-              <p class="answer">O download em PDF é liberado automaticamente assim que o pagamento é confirmado.</p>
-            </details>
-            <details>
-              <summary>Como funciona o pagamento?</summary>
-              <p class="answer">Cartão de crédito, Pix ou boleto bancário, através da plataforma de checkout.</p>
-            </details>
-            <details>
-              <summary>Posso pedir reembolso?</summary>
-              <p class="answer">Sim, você tem direito à devolução em até 7 dias corridos após a compra.</p>
-            </details>
-            <details>
-              <summary>Preciso fazer o curso Ferramentas da Qualidade antes?</summary>
-              <p class="answer">Não é obrigatório. O material foi pensado para complementar quem já está no curso, mas cada guia traz o passo a passo completo e pode ser usado de forma independente.</p>
-            </details>
-            <details>
-              <summary>Os guias substituem a norma oficial ou uma consultoria?</summary>
-              <p class="answer">Não. Os guias orientam a aplicação prática de cada ferramenta, mas não substituem a consulta a normas oficiais nem uma análise específica da sua organização.</p>
-            </details>
-            <details>
-              <summary>Meus dados estão seguros?</summary>
-              <p class="answer">Sim. O site utiliza criptografia SSL e está em conformidade com a LGPD.</p>
-            </details>
-          </div>
+    <!-- FAQ -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Dúvidas frequentes</div>
+        <h2>Antes de decidir</h2>
+        <div class="faq">
+          <details>
+            <summary>Como recebo a Caixa de Ferramentas?</summary>
+            <p>O download em PDF é liberado automaticamente assim que o pagamento é confirmado.</p>
+          </details>
+          <details>
+            <summary>Como funciona o pagamento?</summary>
+            <p>Cartão de crédito, Pix ou boleto bancário, através da plataforma de checkout.</p>
+          </details>
+          <details>
+            <summary>Posso pedir reembolso?</summary>
+            <p>Sim, você tem direito à devolução em até 7 dias corridos após a compra.</p>
+          </details>
+          <details>
+            <summary>Preciso fazer o curso Ferramentas da Qualidade antes?</summary>
+            <p>Não é obrigatório. O material foi pensado para complementar quem já está no curso, mas cada guia traz o passo a passo completo e pode ser usado de forma independente.</p>
+          </details>
+          <details>
+            <summary>Os guias substituem a norma oficial ou uma consultoria?</summary>
+            <p>Não. Os guias orientam a aplicação prática de cada ferramenta, mas não substituem a consulta a normas oficiais nem uma análise específica da sua organização.</p>
+          </details>
+          <details>
+            <summary>Meus dados estão seguros?</summary>
+            <p>Sim. O site utiliza criptografia SSL e está em conformidade com a LGPD.</p>
+          </details>
         </div>
       </div>
+    </section>
 
-      <aside class="purchase-card" id="comprar">
-        <h3 style="margin-bottom:8px;">Garantir minha Caixa de Ferramentas</h3>
-        <p style="font-family:var(--font-heading); font-weight:800; font-size:36px; color:var(--color-primary-dark); margin-bottom:2px;">R$ 44,90</p>
-        <p class="price-note" style="margin-bottom:16px;">Pagamento único, via Pix, cartão de crédito ou boleto</p>
-        <ul>
-          <li>30 guias em PDF, liberados imediatamente</li>
-          <li>29 ferramentas, na ordem das etapas do MASP</li>
-          <li>Passo a passo, caso real e formulário em cada guia</li>
-          <li>Guia final aplicando todas num caso completo</li>
-        </ul>
-        <a class="btn btn-primary" href="https://payfast.greenn.com.br/213693/offer/OxXOGH">Quero minha Caixa de Ferramentas</a>
-        <p class="guarantee-note">Garantia de 7 dias — reembolso total se não for pra você.</p>
-      </aside>
+    <section class="section final-cta">
+      <div class="wrap">
+        <h2>Pare de improvisar. Comece a resolver com método.</h2>
+        <p class="section-copy">A Caixa de Ferramentas da Qualidade está a um clique: 29 guias de bolso, na ordem do MASP, mais o guia que aplica todos juntos num caso completo.</p>
+        <div class="final-actions">
+          <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-purple btn-lg js-checkout">Quero minha Caixa de Ferramentas →</a>
+        </div>
+        <p class="muted" style="max-width:700px;margin:30px auto 0;font-size:.85rem">
+          Material autoral de apoio ao estudo e à aplicação prática. Não substitui a norma oficial nem uma consultoria especializada.
+        </p>
+      </div>
+    </section>
+  </main>
 
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <div class="brand">
+          <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
+        </div>
+        <small>Caixa de Ferramentas da Qualidade</small>
+      </div>
+      <small>Material de apoio independente, elaborado pela Doutor Gestão. Não substitui a norma oficial nem uma consultoria especializada.<br>Site desenvolvido por <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#4F3DE8;font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:10px;color:#fff;vertical-align:middle;line-height:1;">V</span> Vanessa Sousa · (31) 99472-5779</small>
+    </div>
+  </footer>
+
+  <div class="sticky-buy">
+    <div class="sticky-copy">
+      <strong>Caixa de Ferramentas da Qualidade</strong>
+      <span>29 ferramentas + MASP · 30 guias · R$ 44,90</span>
+    </div>
+    <div class="sticky-actions">
+      <a href="https://payfast.greenn.com.br/213693/offer/OxXOGH" class="btn btn-primary js-checkout">Quero agora</a>
     </div>
   </div>
-</section>
-
-<footer class="site-footer">
-  <div class="container">
-    <div class="footer-logo-feature">
-      <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
-    </div>
-    <div class="footer-grid">
-      <div>
-        <p style="font-size:13px;">Formação e consultoria em sistemas de gestão, ESG e certificações internacionais. Belo Horizonte – MG.</p>
-      </div>
-      <div>
-        <h4>Institucional</h4>
-        <ul>
-          <li><a href="../resultados/">Resultados</a></li>
-          <li><a href="../quem-somos/">Quem Somos</a></li>
-          <li><a href="../faq/">FAQ</a></li>
-          <li><a href="../artigos/">Artigos</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Legal</h4>
-        <ul>
-          <li><a href="/politica-de-cookie/">Política de Cookies</a></li>
-          <li><a href="/politica-de-privacidade/">Política de Privacidade</a></li>
-          <li><a href="/termos-e-condicoes/">Termos e Condições</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© Doutor Gestão. Todos os direitos reservados.</span>
-      <span>professor.ronaldo@doutorgestao.com.br</span>
-      <span>Site desenvolvido por <span style="display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;border-radius:50%;background:#4F3DE8;font-family:'Fraunces',serif;font-style:italic;font-weight:600;font-size:10px;color:#fff;vertical-align:middle;line-height:1;">V</span> Vanessa Sousa · (31) 99472-5779</span>
-    </div>
-  </div>
-</footer>
-
-<a class="whatsapp-float" href="https://wa.me/5531996150785?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20Caixa%20de%20Ferramentas%20da%20Qualidade." target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.29-1.39a9.9 9.9 0 0 0 4.75 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.5 2 12.04 2zm5.83 14.16c-.24.68-1.39 1.3-1.93 1.38-.5.08-1.13.11-1.82-.12-.42-.13-.96-.31-1.65-.6-2.91-1.26-4.81-4.18-4.96-4.38-.15-.2-1.19-1.58-1.19-3.01s.75-2.13 1.02-2.42c.26-.29.58-.36.77-.36.2 0 .39 0 .56.01.18.01.42-.07.65.5.24.58.82 2.01.89 2.16.07.15.12.32.02.52-.09.2-.14.32-.28.5-.14.17-.29.38-.42.51-.14.14-.29.29-.12.57.16.29.72 1.19 1.55 1.93 1.07.95 1.97 1.25 2.26 1.39.29.14.46.12.63-.07.17-.2.71-.83.9-1.11.19-.29.38-.24.63-.14.26.09 1.63.77 1.91.91.29.14.48.21.55.33.07.12.07.68-.17 1.36z"/></svg>
-</a>
 
 </body>
 </html>
