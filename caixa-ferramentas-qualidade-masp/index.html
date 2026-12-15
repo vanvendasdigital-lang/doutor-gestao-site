@@ -68,19 +68,27 @@
     .ex-table th{background:var(--purple-800);color:white;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.82rem}
     .client-pill{display:inline-block;padding:9px 15px;border-radius:999px;background:white;border:1px solid #e3e8f4;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.82rem;color:var(--purple-800);margin:0 8px 8px 0}
     .pay-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:var(--lavender);font-family:'Montserrat',sans-serif;font-weight:700;font-size:.78rem;color:var(--purple-800);margin:0 6px 6px 0}
+    .client-logos{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;max-width:920px;margin:30px auto 0}
+    .client-logo{display:flex;align-items:center;justify-content:center;height:62px;padding:10px 22px;background:white;border:1px solid #e3e8f4;border-radius:12px}
+    .client-logo img{max-height:34px;max-width:140px;width:auto;height:auto;object-fit:contain;display:block}
+    .client-logo.dark{background:var(--purple-900)}
+    .amostra-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:920px;margin:30px auto 0}
+    .amostra-grid figure{margin:0}
+    .amostra-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .amostra-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
     @media(max-width:640px){.ex-table{font-size:.86rem}}
+    @media(max-width:720px){.amostra-grid{grid-template-columns:repeat(2,1fr)}}
   </style>
 </head>
 <body>
 
   <!--
     PENDENTE antes de publicar (ver lista completa na resposta ao briefing):
-    - capa-do-kit.jpg, mosaico-31-guias.jpg, 6 paginas de amostra, imagem-compartilhamento-1200x630.jpg,
-      foto-prof-ronaldo.jpg, logos-clientes (16), logo-doutor-gestao.png -> salvar em
-      ../assets/kit-ferramentas-qualidade-masp/ com esses nomes exatos.
     - 3 a 6 depoimentos reais do curso Ferramentas da Qualidade.
     - IDs de GA4, Meta Pixel, TikTok Pixel e Microsoft Clarity.
     - CNPJ e razao social da Doutor Gestao, para o rodape.
+    - Resolver conflito entre a Politica de Privacidade atual (diz que o site nao usa pixels/cookies
+      de rastreamento) e a instalacao de pixels pedida no briefing, antes de ligar qualquer pixel.
   -->
 
   <header class="topbar">
@@ -121,8 +129,7 @@
         </div>
 
         <div class="hero-visual">
-          <!-- PENDENTE: trocar por ../assets/kit-ferramentas-qualidade-masp/mosaico-31-guias.jpg -->
-          <img src="../assets/caixa-ferramentas-qualidade-infografico.webp" alt="Kit Ferramentas da Qualidade e MASP — 29 guias de bolso mais o guia final de MASP" style="width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);display:block">
+          <img src="../assets/kit-ferramentas-qualidade-masp/mosaico-31-guias.jpg" alt="Mosaico com as capas dos 31 guias do Kit Ferramentas da Qualidade e MASP" style="width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);display:block">
         </div>
       </div>
     </section>
@@ -206,17 +213,17 @@
         <div class="ex-table-wrap">
         <table class="ex-table">
           <tr><th>Etapa</th><th>Ciclo PDCA</th><th>O que você faz</th><th>Ferramentas / guias</th></tr>
-          <tr><td>1. Identificação do problema</td><td>P — Planejar</td><td>Define o problema com clareza, mostra sua importância e nomeia o responsável.</td><td>Pareto, Gráfico de Tendência, Folha de Verificação <span class="muted">(grupo Identificar)</span></td></tr>
-          <tr><td>2. Observação</td><td>P — Planejar</td><td>Investiga o problema no local: quando, onde, como e com quem ocorre.</td><td>Estratificação, 5W2H <span class="muted">(grupo Observar)</span></td></tr>
-          <tr><td>3. Análise</td><td>P — Planejar</td><td>Descobre a causa raiz, não só o sintoma.</td><td>Brainstorming, Ishikawa, 5 Porquês <span class="muted">(grupo Analisar)</span></td></tr>
-          <tr><td>4. Plano de ação</td><td>P — Planejar</td><td>Monta a estratégia para bloquear as causas fundamentais.</td><td>5W2H, cronograma <span class="muted">(grupo Planejar)</span></td></tr>
-          <tr><td>5. Ação</td><td>D — Executar</td><td>Põe o plano em prática, treina as pessoas envolvidas e registra o que foi feito.</td><td>Aplicado no guia 30, caso completo</td></tr>
-          <tr><td>6. Verificação</td><td>C — Verificar</td><td>Confirma se o bloqueio funcionou, comparando os resultados de antes e depois.</td><td>Aplicado no guia 30</td></tr>
-          <tr><td>7. Padronização</td><td>A — Agir</td><td>Evita que o problema volte: revisa procedimentos, treina a equipe e acompanha o novo padrão.</td><td>Poka-Yoke, OPL, Matriz de Polivalência <span class="muted">(grupo Padronizar)</span></td></tr>
-          <tr style="background:rgba(255,155,25,.08)"><td><strong>8. Conclusão</strong></td><td>A — Agir</td><td>Registra o que se aprendeu, lista o que ficou em aberto e planeja os próximos passos.</td><td>Aplicado no guia 30</td></tr>
+          <tr><td>1. Identificação do problema</td><td>P — Planejar</td><td>Define o problema com clareza, mostra sua importância e nomeia o responsável.</td><td>Guias 01 a 07</td></tr>
+          <tr><td>2. Observação</td><td>P — Planejar</td><td>Investiga o problema no local: quando, onde, como e com quem ocorre.</td><td>Guias 08 a 14</td></tr>
+          <tr><td>3. Análise</td><td>P — Planejar</td><td>Descobre a causa raiz, não só o sintoma.</td><td>Guias 15 a 21</td></tr>
+          <tr><td>4. Plano de ação</td><td>P — Planejar</td><td>Monta a estratégia para bloquear as causas fundamentais.</td><td>Guias 22 a 26 <span class="muted">(+10, +14)</span></td></tr>
+          <tr><td>5. Ação</td><td>D — Fazer</td><td>Põe o plano em prática, treina as pessoas envolvidas e registra o que foi feito.</td><td>Acompanha com os guias 14, 26 e 28</td></tr>
+          <tr><td>6. Verificação</td><td>C — Checar</td><td>Confirma se o bloqueio funcionou, comparando os resultados de antes e depois. Se não bloqueou, volta à Observação.</td><td>As mesmas medidas da etapa 2 <span class="muted">(sem guia próprio)</span></td></tr>
+          <tr><td>7. Padronização</td><td>A — Agir</td><td>Evita que o problema volte: revisa procedimentos, treina a equipe e acompanha o novo padrão.</td><td>Guias 27, 28 e 29 <span class="muted">(+08)</span></td></tr>
+          <tr style="background:rgba(255,155,25,.08)"><td><strong>8. Conclusão</strong></td><td>A — Agir</td><td>Registra o que se aprendeu, lista o que ficou em aberto e planeja os próximos passos.</td><td>Guias 06 e 01 + o que sobrou</td></tr>
         </table>
         </div>
-        <p class="muted">Guias em PDF, para consultar no celular ou no computador.</p>
+        <p class="muted">A seta da Verificação para a Observação é a parte mais importante do método: se o bloqueio não funcionou, a equipe não tenta outra solução no chute — ela volta a observar o problema e refaz a análise. Guias em PDF, para consultar no celular ou no computador.</p>
       </div>
     </section>
 
@@ -253,9 +260,31 @@
         <div class="kicker">Veja por dentro</div>
         <h2>O miolo de verdade, antes de comprar</h2>
         <p class="section-copy">Páginas reais dos guias 06 (Pareto), 10 (5W2H), 18 (Ishikawa), 27 (Poka-Yoke), 29 (Matriz de Polivalência) e 30 (MASP).</p>
-        <!-- PENDENTE: galeria com as 6 imagens de ../assets/kit-ferramentas-qualidade-masp/amostras/ -->
-        <div class="retention-box" style="max-width:680px;margin:24px auto 0">
-          <p class="muted" style="margin:0">Galeria de amostras em preparação — assim que as imagens forem enviadas, entram aqui.</p>
+        <div class="amostra-grid">
+          <figure>
+            <img src="../assets/kit-ferramentas-qualidade-masp/amostras/amostra-1-guia-06.jpg" alt="Página de amostra do Guia de Bolso 06 — Pareto" loading="lazy">
+            <figcaption>Guia 06 — Pareto</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/kit-ferramentas-qualidade-masp/amostras/amostra-6-guia-10.jpg" alt="Página de amostra do Guia de Bolso 10 — 5W2H" loading="lazy">
+            <figcaption>Guia 10 — 5W2H</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/kit-ferramentas-qualidade-masp/amostras/amostra-3-guia-18.jpg" alt="Página de amostra do Guia de Bolso 18 — Ishikawa" loading="lazy">
+            <figcaption>Guia 18 — Ishikawa</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/kit-ferramentas-qualidade-masp/amostras/amostra-4-guia-27.jpg" alt="Página de amostra do Guia de Bolso 27 — Poka-Yoke" loading="lazy">
+            <figcaption>Guia 27 — Poka-Yoke</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/kit-ferramentas-qualidade-masp/amostras/amostra-5-guia-29.jpg" alt="Página de amostra do Guia de Bolso 29 — Matriz de Polivalência" loading="lazy">
+            <figcaption>Guia 29 — Matriz de Polivalência</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/kit-ferramentas-qualidade-masp/amostras/amostra-2-guia-30.jpg" alt="Página de amostra do Guia de Bolso 30 — MASP, o mapa do kit" loading="lazy">
+            <figcaption>Guia 30 — MASP</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -317,8 +346,7 @@
     <section class="section mentor-section">
       <div class="wrap mentor-grid">
         <div class="mentor-photo-wrap">
-          <!-- PENDENTE: trocar por ../assets/kit-ferramentas-qualidade-masp/foto-prof-ronaldo.jpg (mais leve) -->
-          <img src="../assets/prof-ronaldo-veloso.png" alt="Prof. Ronaldo" class="mentor-photo" loading="lazy" />
+          <img src="../assets/kit-ferramentas-qualidade-masp/foto-prof-ronaldo.jpg" alt="Prof. Ronaldo" class="mentor-photo" loading="lazy" />
           <div class="mentor-year">
             <strong>1992</strong>
             <span>início dessa trajetória</span>
@@ -350,25 +378,23 @@
       <div class="wrap center">
         <div class="kicker">Confiança de quem já contratou</div>
         <h2>Algumas empresas atendidas pelo Prof. Ronaldo</h2>
-        <!-- PENDENTE: trocar os nomes abaixo pelos 16 logos de ../assets/kit-ferramentas-qualidade-masp/logos-clientes/ -->
-        <div style="max-width:820px;margin:30px auto 0;text-align:center">
-          <span class="client-pill">Fiat Automóveis – Stellantis</span>
-          <span class="client-pill">Petrobras – BR Distribuidora</span>
-          <span class="client-pill">SENAI – Horto</span>
-          <span class="client-pill">SENAI – IEL</span>
-          <span class="client-pill">IHM powered by Stefanini</span>
-          <span class="client-pill">Alsco Toalheiro Brasil</span>
-          <span class="client-pill">Transultra (hoje Ultracargo)</span>
-          <span class="client-pill">Comercial Cometa</span>
-          <span class="client-pill">Formtap-Interni</span>
-          <span class="client-pill">Metalsider</span>
-          <span class="client-pill">Lonax</span>
-          <span class="client-pill">Vilma Alimentos</span>
-          <span class="client-pill">BRB – Borracha Reciclada Brasileira</span>
-          <span class="client-pill">Quantum Web</span>
-          <span class="client-pill">Rede Montagens</span>
-          <span class="client-pill">Tenpro</span>
-          <span class="client-pill">Trilha Estruturas Metálicas</span>
+        <div class="client-logos">
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-fiat.png" alt="Fiat Automóveis – Stellantis" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-petrobras-br.png" alt="Petrobras – BR Distribuidora" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-senai.png" alt="SENAI – Horto e IEL" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-stefanini.png" alt="IHM powered by Stefanini" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-alsco.png" alt="Alsco Toalheiro Brasil" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-ultracargo-fundo-escuro.png" alt="Transultra (hoje Ultracargo)" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-comercial-cometa.png" alt="Comercial Cometa" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-formtap-fundo-escuro.png" alt="Formtap-Interni" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-metalsider.png" alt="Metalsider" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-lonax-fundo-escuro.png" alt="Lonax" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-vilma.png" alt="Vilma Alimentos" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-brb-fundo-escuro.png" alt="BRB – Borracha Reciclada Brasileira" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-quantum-web.png" alt="Quantum Web" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-rede-montagens.png" alt="Rede Montagens" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-tenpro.png" alt="Tenpro" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-trilha.png" alt="Trilha Estruturas Metálicas" loading="lazy"></span>
         </div>
         <p class="muted" style="max-width:780px;margin:18px auto 0">
           AeC, Contax, CSI Engenharia, Degraus, Elo Contact Center, IHM Engenharia, Injeplastic, Jeep (Stellantis),
