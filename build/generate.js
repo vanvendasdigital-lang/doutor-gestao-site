@@ -661,7 +661,6 @@ const PRODUCT_PATHS = [
   { path: 'amostra-iso-37001/', date: '2026-10-03' },
   { path: 'amostra-iso-37301/', date: '2026-10-02' },
   { path: 'amostra-sgi-9001-14001-45001/', date: '2026-10-26' },
-  { path: 'caixa-ferramentas-qualidade-masp/', date: '2026-12-15' },
   { path: 'colecao-curso-iso-45001/', date: '2026-10-13' },
   { path: 'colecao-curso-iso-9001-2015/', date: '2026-10-30' },
   { path: 'colecao-iso-14001-2026/', date: '2026-10-29' },
@@ -680,6 +679,7 @@ const PRODUCT_PATHS = [
   { path: 'kit-auditoria-interna-iso-9001-2026/', date: '2026-10-15' },
   { path: 'kit-auditor-iso-45001/', date: '2026-10-23' },
   { path: 'kit-ferramentas-qualidade-8d/', date: '2026-12-17' },
+  { path: 'kit-ferramentas-qualidade-masp/', date: '2026-12-17' },
   { path: 'laboratorio-decisoes-antissuborno/', date: '2026-10-13' },
 ];
 

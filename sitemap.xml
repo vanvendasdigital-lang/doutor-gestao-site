@@ -55,12 +55,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/caixa-ferramentas-qualidade-masp/</loc>
-    <lastmod>2026-12-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://doutorgestao.com.br/colecao-curso-iso-45001/</loc>
     <lastmod>2026-10-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -164,6 +158,12 @@
   </url>
   <url>
     <loc>https://doutorgestao.com.br/kit-ferramentas-qualidade-8d/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/kit-ferramentas-qualidade-masp/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

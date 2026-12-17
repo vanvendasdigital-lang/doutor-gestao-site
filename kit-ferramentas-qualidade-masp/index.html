@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="description" content="29 guias de bolso em PDF, um por ferramenta da qualidade, na ordem do MASP, com passo a passo, caso real e formulário. R$ 44,90, acesso imediato." />
   <title>Ferramentas da Qualidade e MASP em PDF: 29 guias | Doutor Gestão</title>
-  <link rel="canonical" href="https://doutorgestao.com.br/caixa-ferramentas-qualidade-masp/" />
+  <link rel="canonical" href="https://doutorgestao.com.br/kit-ferramentas-qualidade-masp/" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/colecao.css">
@@ -14,7 +14,7 @@
   <meta property="og:title" content="Kit Ferramentas da Qualidade e MASP · 29 + 1">
   <meta property="og:description" content="29 guias de bolso em PDF, um por ferramenta da qualidade, na ordem do MASP, com passo a passo, caso real e formulário. R$ 44,90, acesso imediato.">
   <meta property="og:image" content="https://doutorgestao.com.br/assets/kit-ferramentas-qualidade-masp/imagem-compartilhamento-1200x630.jpg">
-  <meta property="og:url" content="https://doutorgestao.com.br/caixa-ferramentas-qualidade-masp/">
+  <meta property="og:url" content="https://doutorgestao.com.br/kit-ferramentas-qualidade-masp/">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">
@@ -29,7 +29,7 @@
       "@type": "Offer",
       "price": "44.90",
       "priceCurrency": "BRL",
-      "url": "https://doutorgestao.com.br/caixa-ferramentas-qualidade-masp/",
+      "url": "https://doutorgestao.com.br/kit-ferramentas-qualidade-masp/",
       "availability": "https://schema.org/InStock"
     }
   }
@@ -76,6 +76,8 @@
     .amostra-grid figure{margin:0}
     .amostra-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
     .amostra-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
+    .video-wrap{position:relative;width:100%;max-width:880px;margin:0 auto;padding-top:56.25%;border-radius:18px;overflow:hidden;box-shadow:var(--shadow);isolation:isolate;z-index:0}
+    .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
     @media(max-width:640px){.ex-table{font-size:.86rem}}
     @media(max-width:720px){.amostra-grid{grid-template-columns:repeat(2,1fr)}}
   </style>
@@ -89,6 +91,9 @@
     - CNPJ e razao social da Doutor Gestao, para o rodape.
     - Resolver conflito entre a Politica de Privacidade atual (diz que o site nao usa pixels/cookies
       de rastreamento) e a instalacao de pixels pedida no briefing, antes de ligar qualquer pixel.
+    - Pagina movida de /caixa-ferramentas-qualidade-masp/ para /kit-ferramentas-qualidade-masp/ em
+      17/12/2026, com redirect 301 configurado no netlify.toml. Video de vendas (1:54) incorporado
+      no hero, ao lado do titulo, com botao de compra logo abaixo, a pedido do Prof. Ronaldo.
   -->
 
   <header class="topbar">
@@ -129,10 +134,29 @@
         </div>
 
         <div class="hero-visual">
-          <img src="../assets/kit-ferramentas-qualidade-masp/mosaico-31-guias.jpg" alt="Mosaico com as capas dos 31 guias do Kit Ferramentas da Qualidade e MASP" style="width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);display:block">
+          <div class="video-wrap" id="videoFacade" role="button" tabindex="0" aria-label="Assistir ao vídeo: Kit Ferramentas da Qualidade e MASP · 29 + 1 — o MASP na prática, guia por guia" style="cursor:pointer;background:#000 url('https://i.ytimg.com/vi/SvYZKCLe-q0/maxresdefault.jpg') center/cover no-repeat">
+            <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
+              <span style="width:76px;height:54px;background:rgba(20,26,46,.85);border-radius:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.4)">
+                <span style="width:0;height:0;border-top:13px solid transparent;border-bottom:13px solid transparent;border-left:22px solid white;margin-left:4px"></span>
+              </span>
+            </span>
+          </div>
+          <div style="margin-top:16px;text-align:center">
+            <a href="https://payfast.greenn.com.br/213697?ch_id=143014" class="btn btn-primary btn-lg js-checkout">Quero o kit por R$ 44,90 <span class="arrow">→</span></a>
+          </div>
         </div>
       </div>
     </section>
+    <script>
+      (function(){
+        var el = document.getElementById('videoFacade');
+        function playVideo(){
+          el.outerHTML = '<div class="video-wrap"><iframe src="https://www.youtube.com/embed/SvYZKCLe-q0?autoplay=1" title="Kit Ferramentas da Qualidade e MASP · 29 + 1 — o MASP na prática, guia por guia" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
+        }
+        el.addEventListener('click', playVideo);
+        el.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' ') playVideo(); });
+      })();
+    </script>
 
     <!-- UMA PALAVRA ANTES -->
     <section class="section">
