@@ -58,3 +58,10 @@
   to = "/sitemap.xml"
   status = 301
   force = true
+
+# Kit 8D renomeado para "Kit Ferramentas da Qualidade e 8D" em 17/12/2026.
+[[redirects]]
+  from = "/kit-8d-na-pratica/*"
+  to = "/kit-ferramentas-qualidade-8d/:splat"
+  status = 301
+  force = true

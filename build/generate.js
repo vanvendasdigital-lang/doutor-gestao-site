@@ -679,7 +679,7 @@ const PRODUCT_PATHS = [
   { path: 'kit-auditoria-interna-iso-45001/', date: '2026-10-23' },
   { path: 'kit-auditoria-interna-iso-9001-2026/', date: '2026-10-15' },
   { path: 'kit-auditor-iso-45001/', date: '2026-10-23' },
-  { path: 'kit-8d-na-pratica/', date: '2026-12-15' },
+  { path: 'kit-ferramentas-qualidade-8d/', date: '2026-12-17' },
   { path: 'laboratorio-decisoes-antissuborno/', date: '2026-10-13' },
 ];
 
