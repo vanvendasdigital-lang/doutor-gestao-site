@@ -84,6 +84,8 @@ $products = @(
   @{ path = "kit-auditor-iso-45001/"; date = "2026-10-23" }
   @{ path = "kit-ferramentas-qualidade-8d/"; date = "2026-12-17" }
   @{ path = "kit-ferramentas-qualidade-masp/"; date = "2026-12-17" }
+  @{ path = "kit-ferramentas-qualidade-masp-e-8d/"; date = "2026-12-17" }
+  @{ path = "kit-nr1-riscos-psicossociais-pgr/"; date = "2026-12-17" }
   @{ path = "laboratorio-decisoes-antissuborno/"; date = "2026-10-13" }
 )
 foreach ($p in $products) {
