@@ -45,7 +45,8 @@
       { "@type": "Question", "name": "Os e-books substituem a NR-1 ou uma consultoria?", "acceptedAnswer": { "@type": "Answer", "text": "Não. São uma orientação prática, com revisão técnica de um Técnico em Segurança do Trabalho, para ajudar a aplicar a norma na rotina da empresa — não substituem a NR-1 nem as demais normas regulamentadoras." } },
       { "@type": "Question", "name": "Preciso de um técnico ou engenheiro de segurança do trabalho mesmo assim?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. O kit ajuda você a organizar o processo e preencher os documentos do PGR; a responsabilidade técnica pelo programa continua sendo de um profissional habilitado." } },
       { "@type": "Question", "name": "O caso é real?", "acceptedAnswer": { "@type": "Answer", "text": "A empresa (Plastimax) e as pessoas são fictícias. O caso é didático, baseado na experiência dos autores em segurança do trabalho e auditoria." } },
-      { "@type": "Question", "name": "Vou ter ajuda se tiver dúvida?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Você tira dúvidas sobre os guias com o Prof. Ronaldo, pelo e-mail professor.ronaldo@doutorgestao.com.br ou pela área de membros." } },
+      { "@type": "Question", "name": "Posso tirar dúvidas com alguém?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. As dúvidas sobre o conteúdo são respondidas pelo Prof. Ronaldo e pelo técnico em Segurança do Trabalho Paulo Finamor, pela área de membros ou pelo e-mail professor.ronaldo@doutorgestao.com.br." } },
+      { "@type": "Question", "name": "O kit substitui a NR-1?", "acceptedAnswer": { "@type": "Answer", "text": "Não. Os e-books são uma orientação prática para aplicar a NR-1 na rotina; em caso de dúvida, vale sempre o texto oficial da norma." } },
       { "@type": "Question", "name": "O kit tem certificado?", "acceptedAnswer": { "@type": "Answer", "text": "Não, o kit é material de consulta, não um curso. Ao concluir o kit, incluindo a avaliação, você recebe uma Declaração de Leitura e Aprovação, com 10 h e QR code de verificação." } },
       { "@type": "Question", "name": "Consigo ler no celular?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Os guias são PDFs em formato A5, que abrem bem no celular e podem ser impressos." } },
       { "@type": "Question", "name": "Posso pedir reembolso?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Você tem 7 dias corridos após a compra para pedir o reembolso total." } }
@@ -98,22 +99,16 @@
 
   <!--
     PENDENTE antes de divulgar:
-    - IDs de GA4, Meta Pixel, TikTok Pixel e Microsoft Clarity.
+    - IDs de TikTok Pixel e Microsoft Clarity (GA4 e Meta Pixel ja instalados via tracking.js).
     - CNPJ e razao social da Doutor Gestao, para o rodape.
     - Favicon do site (ainda nao existe em nenhuma pagina).
-    - Resolver o conflito ja levantado nas paginas do kit MASP/8D entre a Politica de Privacidade atual
-      (diz que o site nao usa pixels/cookies de rastreamento) e a instalacao de pixels pedida no briefing
-      de 17/12/2026 ("Correcoes para a Vanessa - paginas de vendas e Greenn").
-    - Pagina criada em 17/12/2026 a partir do documento "Correcoes para a Vanessa" (prioridade 1: pagina
-      fora do ar) e do PDF de amostra gratis do kit, ja que o Word/PDF de "briefing versao 3" citado pelo
-      Prof. Ronaldo nao foi localizado no Drive. Copy baseado em conteudo real do proprio kit (amostra
-      gratis, capas e declaracao), sem textos inventados.
-    - Video de vendas (https://youtu.be/dAgySTT1AvA) estava PRIVADO na ultima mensagem do Prof. Ronaldo;
-      ele publica assim que esta pagina estiver no ar. AVISAR o Prof. Ronaldo assim que publicar, para
-      ele liberar o video e revisar a pagina.
-    - Preco e link de checkout confirmados pelo proprio material do kit (amostra gratis em PDF, que ja
-      cita R$ 67,00 e o link .../offer/HGEqVd) e pelo item 2 do documento "Correcoes para a Vanessa", que
-      substitui o link simples citado no item 1 do mesmo documento.
+    - Atualizada em 19/12/2026 conforme o "Briefing pagina de vendas - Kit NR-1 Riscos Psicossociais_2.pdf"
+      (versao 5, substitui a versao 4): pagina sem video (removido o facade/iframe ate o Prof. Ronaldo
+      regravar e enviar o link do YouTube - AVISAR a Vanessa quando o link chegar), bloco "Leve os dois
+      kits" linkando para o novo combo /combo-kit-nr1-e-analise-critica-pgr/, e FAQ "Posso tirar duvidas
+      com alguem?" atualizada para citar o Prof. Ronaldo e o Paulo Finamor.
+    - Checkout mantido com os parametros de order bump/UTM do item 2 do documento "Correcoes para a
+      Vanessa" (ch_id=143014 + utm), que inclui a mesma oferta HGEqVd citada no briefing v5.
   -->
 
   <header class="topbar">
@@ -154,29 +149,13 @@
         </div>
 
         <div class="hero-visual">
-          <div class="video-wrap" id="videoFacade" role="button" tabindex="0" aria-label="Assistir ao vídeo: Kit NR-1 · Riscos Psicossociais no PGR · 20 + 1" style="cursor:pointer;background:#000 url('https://i.ytimg.com/vi/dAgySTT1AvA/maxresdefault.jpg') center/cover no-repeat">
-            <span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center">
-              <span style="width:76px;height:54px;background:rgba(20,26,46,.85);border-radius:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 30px rgba(0,0,0,.4)">
-                <span style="width:0;height:0;border-top:13px solid transparent;border-bottom:13px solid transparent;border-left:22px solid white;margin-left:4px"></span>
-              </span>
-            </span>
-          </div>
+          <img src="../assets/kit-nr1-riscos-psicossociais-pgr/capa-guia-00.jpg" alt="Capa do Kit NR-1 · Riscos Psicossociais no PGR · 20 + 1" loading="lazy" style="width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);display:block">
           <div style="margin-top:16px;text-align:center">
             <a href="https://payfast.greenn.com.br/214350/offer/HGEqVd?ch_id=143014&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-nr1" class="btn btn-primary btn-lg js-checkout">Quero o kit por R$ 67,00 <span class="arrow">→</span></a>
           </div>
         </div>
       </div>
     </section>
-    <script>
-      (function(){
-        var el = document.getElementById('videoFacade');
-        function playVideo(){
-          el.outerHTML = '<div class="video-wrap"><iframe src="https://www.youtube.com/embed/dAgySTT1AvA?autoplay=1" title="Kit NR-1 · Riscos Psicossociais no PGR · 20 + 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>';
-        }
-        el.addEventListener('click', playVideo);
-        el.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' ') playVideo(); });
-      })();
-    </script>
 
     <!-- DORES -->
     <section class="section" style="background:#fafbfe">
@@ -413,6 +392,26 @@
       </div>
     </section>
 
+    <!-- LEVE OS DOIS KITS -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <h2>Vai revisar o PGR inteiro? Leve os dois kits.</h2>
+        <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap;max-width:900px;margin:30px auto 0;background:white;border:1px solid #e3e8f4;border-radius:18px;padding:28px">
+          <img src="../assets/combo-kit-nr1-e-analise-critica-pgr/imagem-produto-512.jpg" alt="Combo Kit NR-1 + Kit Análise Crítica do PGR" style="width:220px;max-width:100%;border-radius:12px;box-shadow:var(--shadow);display:block">
+          <div style="flex:1 1 320px;text-align:left">
+            <p class="section-copy" style="margin:0">
+              O Kit NR-1 mostra como incluir os riscos psicossociais no PGR. O Kit Análise Crítica do PGR mostra
+              como conferir o PGR inteiro, item a item, até o relatório. Juntos, saem por R$ 94,00 — R$ 40,00 a
+              menos do que comprar separado.
+            </p>
+            <div style="margin-top:18px">
+              <a href="/combo-kit-nr1-e-analise-critica-pgr/" class="btn btn-purple">Ver o combo dos 2 kits →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- OFERTA -->
     <section class="section">
       <div class="wrap">
@@ -455,7 +454,7 @@
     <section class="section" style="background:#fafbfe">
       <div class="wrap center">
         <div class="retention-box" style="max-width:680px;margin:0 auto">
-          <p class="muted" style="margin:0"><strong style="color:var(--ink)">Dúvidas sobre os guias?</strong> Fale com o Prof. Ronaldo pelo e-mail <a href="mailto:professor.ronaldo@doutorgestao.com.br" style="color:var(--purple-700);text-decoration:underline">professor.ronaldo@doutorgestao.com.br</a> ou pela área de membros.</p>
+          <p class="muted" style="margin:0"><strong style="color:var(--ink)">Dúvidas sobre os guias?</strong> As dúvidas sobre o conteúdo são respondidas pelo Prof. Ronaldo e pelo técnico em Segurança do Trabalho Paulo Finamor, pela área de membros ou pelo e-mail <a href="mailto:professor.ronaldo@doutorgestao.com.br" style="color:var(--purple-700);text-decoration:underline">professor.ronaldo@doutorgestao.com.br</a>.</p>
         </div>
       </div>
     </section>
@@ -491,8 +490,12 @@
             <p>A empresa (Plastimax) e as pessoas são fictícias. O caso é didático, baseado na experiência dos autores em segurança do trabalho e auditoria.</p>
           </details>
           <details>
-            <summary>Vou ter ajuda se tiver dúvida?</summary>
-            <p>Sim. Você tira dúvidas sobre os guias com o Prof. Ronaldo, pelo e-mail professor.ronaldo@doutorgestao.com.br ou pela área de membros.</p>
+            <summary>Posso tirar dúvidas com alguém?</summary>
+            <p>Sim. As dúvidas sobre o conteúdo são respondidas pelo Prof. Ronaldo e pelo técnico em Segurança do Trabalho Paulo Finamor, pela área de membros ou pelo e-mail professor.ronaldo@doutorgestao.com.br.</p>
+          </details>
+          <details>
+            <summary>O kit substitui a NR-1?</summary>
+            <p>Não. Os e-books são uma orientação prática para aplicar a NR-1 na rotina; em caso de dúvida, vale sempre o texto oficial da norma.</p>
           </details>
           <details>
             <summary>O kit tem certificado?</summary>
