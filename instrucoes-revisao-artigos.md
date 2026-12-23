@@ -1241,13 +1241,6 @@ Chamada discreta para produto: só nos artigos que têm a instrução "CHAMADA D
 - Alterações obrigatórias:
   - Corrija palavras em espanhol e erros: "Esto", "reformulaçâo", "armando", "todos as expectativas", "divisas".
 
-### 29. Criatividade para Resolver Problema
-- Endereço: https://doutorgestao.com.br/criatividade-para-resolver-problema/
-- Prioridade: Baixa
-- Alterações obrigatórias:
-  - Corrija "Espacios", "consideración", "Móveis móveis", "Essas iterações ajudará". Retire "foi comprovada" sem fonte.
-  - CHAMADA DISCRETA PARA PRODUTO: logo antes do convite final do artigo, acrescente um parágrafo curto, só com esta frase: Se quiser saber mais, temos este material aqui: <a class="cta-produto-artigo" href="https://doutorgestao.com.br/kit-ferramentas-qualidade-masp/?origem=artigo&artigo=criatividade-para-resolver-problema">Kit Ferramentas da Qualidade e MASP</a>. Sem preço, sem urgência, sem exclamação; não repita a chamada em outro ponto do texto.
-
 ### 30. Pensamento Crítico: Questione e Encontre Soluções
 - Endereço: https://doutorgestao.com.br/pensamento-critico-questione-e-encontre-solucoes/
 - Prioridade: Baixa
