@@ -72,9 +72,13 @@
     .disc-card{background:#fafbfe;border:1px solid #e3e8f4;border-radius:14px;padding:16px 18px}
     .disc-card h3{font-size:.96rem;color:var(--purple-800);margin:0 0 6px}
     .disc-card p{margin:0;font-size:.84rem;color:var(--ink)}
+    .declaracao-grid{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;max-width:900px;margin:30px auto 0}
+    .declaracao-grid figure{margin:0;max-width:400px;flex:1 1 320px}
+    .declaracao-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .declaracao-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
     @media(max-width:640px){.ex-table{font-size:.86rem}}
     @media(max-width:980px){.disc-grid{grid-template-columns:repeat(3,1fr)}}
-    @media(max-width:560px){.disc-grid{grid-template-columns:1fr}}
+    @media(max-width:560px){.disc-grid{grid-template-columns:1fr}.declaracao-grid figure{flex-basis:100%}}
   </style>
 </head>
 <body>
@@ -87,7 +91,9 @@
     - Pagina criada em 23/12/2026 a partir do "Paginas-de-Vendas-16-Kits-Vanessa.pdf" (um dos 6 kits com texto
       completo direto no PDF, sem briefing Word separado no Drive). Sem video - os links do YouTube virao
       depois do Prof. Ronaldo; AVISAR quando chegarem, para inserir.
-    - Este kit ainda nao tem amostra gratis em PDF: secao "Veja por dentro" omitida ate o material existir.
+    - Amostra gratis adicionada em 23/12/2026, confirmada pronta pelo Prof. Ronaldo. O material em Drive e um unico
+      PDF com a amostra completa do Guia 04 (nao ha imagens avulsas numeradas) + a imagem de frente da Declaracao;
+      por isso a secao "Veja por dentro" tem o botao de download mas nao uma galeria de imagens.
     - Nao ha combo para este kit ainda (endereco nao definido na Greenn) - nenhuma mencao a combo nesta pagina,
       por instrucao explicita do briefing.
     - As "5 etapas" e os titulos dos 21 guias foram lidos diretamente da capa oficial do kit
@@ -196,8 +202,42 @@
       </div>
     </section>
 
-    <!-- PARA QUEM É -->
+    <!-- VEJA POR DENTRO -->
+    <section class="section">
+      <div class="wrap center">
+        <div class="kicker">Veja por dentro</div>
+        <h2>O miolo de verdade, antes de comprar</h2>
+        <p class="section-copy" style="text-align:left;max-width:780px;margin:18px auto 0">
+          Baixe o Guia 04 completo — Empilhadeiras — com a cena do CD Atlas, os tipos de empilhadeira e o cuidado de
+          cada um, o caso resolvido, os erros mais comuns e a página "Sua vez" para preencher com a sua empresa.
+        </p>
+        <div style="margin-top:26px">
+          <a href="../assets/kit-nr11-empilhadeiras-pontes-armazenagem/amostras/amostra-gratis-kit-nr11-empilhadeiras-pontes-e-armazenagem.pdf" class="btn btn-purple" target="_blank" rel="noopener">Baixar amostra grátis (PDF) →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVALIAÇÃO + DECLARAÇÃO -->
     <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Novidade</div>
+        <h2>Avaliação e Declaração de Leitura e Aprovação</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          O kit não tem certificado: sendo aprovado(a) na avaliação de leitura com 20 questões e gabarito comentado,
+          você recebe uma Declaração de Leitura e Aprovação, com carga horária de 10 horas, e a revisão técnica de
+          Paulo Finamor, Técnico em Segurança do Trabalho, MTE/MG 010695-0.
+        </p>
+        <div class="declaracao-grid">
+          <figure>
+            <img src="../assets/kit-nr11-empilhadeiras-pontes-armazenagem/amostras/declaracao-frente.jpg" alt="Declaração de Leitura e Aprovação do Kit NR-11 (nome fictício)" loading="lazy">
+            <figcaption>Declaração de Leitura e Aprovação (nome fictício)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARA QUEM É -->
+    <section class="section">
       <div class="wrap center">
         <h2>Para quem é</h2>
         <p class="section-copy" style="max-width:780px;margin:18px auto 0">
@@ -340,7 +380,6 @@
               <div style="margin:10px 0">
                 <span class="pay-chip">Pix</span>
                 <span class="pay-chip">Cartão de crédito</span>
-                <span class="pay-chip">Boleto</span>
               </div>
               <a href="https://payfast.greenn.com.br/216446?ch_id=143014&b_id_1=216438&b_offer_1=dnK6Ac&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-nr11" class="btn btn-primary btn-lg js-checkout">Quero o kit por R$ 67,00 →</a>
               <p class="price-note" style="margin-top:14px"><strong style="color:var(--purple-800)">Garantia de 7 dias:</strong> se o kit não for para você, peça o reembolso total dentro do prazo.</p>

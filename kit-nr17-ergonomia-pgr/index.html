@@ -60,6 +60,16 @@
 
   <style>
     .pay-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:var(--lavender);font-family:'Montserrat',sans-serif;font-weight:700;font-size:.78rem;color:var(--purple-800);margin:0 6px 6px 0}
+    .amostra-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1000px;margin:30px auto 0}
+    .amostra-grid figure{margin:0}
+    .amostra-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .amostra-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
+    .declaracao-grid{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;max-width:900px;margin:30px auto 0}
+    .declaracao-grid figure{margin:0;max-width:400px;flex:1 1 320px}
+    .declaracao-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .declaracao-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
+    @media(max-width:720px){.amostra-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.declaracao-grid figure{flex-basis:100%}}
   </style>
 </head>
 <body>
@@ -72,8 +82,10 @@
     - Pagina criada em 23/12/2026 a partir do "Paginas-de-Vendas-16-Kits-Vanessa.pdf" (um dos 6 kits com
       texto completo direto no briefing, sem Word separado no Drive). Sem video: os links do YouTube virao
       do Prof. Ronaldo depois - AVISAR a Vanessa quando chegarem, para adicionar o hero em video.
-      Sem amostra gratis ainda (o briefing confirma que este kit nao tem amostra pronta) - secao "Amostras"
-      omitida do fluxo de 10 secoes ate existir material.
+      Amostra gratis adicionada em 23/12/2026, confirmada pronta pelo Prof. Ronaldo: PDF do Guia 03 completo
+      (Amostra-Gratis-Kit-NR17-Ergonomia-no-PGR.pdf, pasta Amostras do Drive). Essa pasta so tinha o PDF, sem
+      imagens separadas de capa/cena/declaracao — por isso a secao "Veja por dentro" ficou com texto + botao de
+      download, sem grade de imagens.
     - Imagem usada: Capa-Curso-Kit-NR17.jpg (unica imagem listada no briefing, reaproveitada no hero e no
       compartilhamento OG).
   -->
@@ -157,6 +169,22 @@
         </div>
         <div style="margin-top:28px">
           <a href="https://payfast.greenn.com.br/216444?ch_id=143014&b_id_1=214350&b_offer_1=eilLx2&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-nr17" class="btn btn-primary btn-lg js-checkout">Quero os 22 arquivos →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VEJA POR DENTRO -->
+    <section class="section">
+      <div class="wrap center">
+        <div class="kicker">Veja por dentro</div>
+        <h2>O miolo de verdade, antes de comprar</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          Baixe grátis o Guia 03 completo — AEP Passo a Passo: a cena na Doce Serra Alimentos, as cinco áreas da
+          NR-17 que a AEP percorre, a ficha de verificação, o caso resolvido com 12 situações de trabalho e a
+          página "Sua vez" para preencher com a sua empresa.
+        </p>
+        <div style="margin-top:26px">
+          <a href="../assets/kit-nr17-ergonomia-pgr/amostras/amostra-gratis-kit-nr17-ergonomia-no-pgr.pdf" class="btn btn-purple" target="_blank" rel="noopener">Baixar amostra grátis (PDF) →</a>
         </div>
       </div>
     </section>
@@ -265,11 +293,10 @@
             <div class="price-card">
               <div class="price-label">Kit completo</div>
               <div class="price">R$ 67,00</div>
-              <div class="price-note">Pagamento único, em até 2x no cartão com tarifa de parcelamento, via Pix, cartão de crédito ou boleto.</div>
+              <div class="price-note">Pagamento único, em até 2x no cartão com tarifa de parcelamento, via Pix ou cartão de crédito.</div>
               <div style="margin:10px 0">
                 <span class="pay-chip">Pix</span>
                 <span class="pay-chip">Cartão de crédito</span>
-                <span class="pay-chip">Boleto</span>
               </div>
               <a href="https://payfast.greenn.com.br/216444?ch_id=143014&b_id_1=214350&b_offer_1=eilLx2&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-nr17" class="btn btn-primary btn-lg js-checkout">Quero o kit por R$ 67,00 →</a>
               <p class="price-note" style="margin-top:14px"><strong style="color:var(--purple-800)">Garantia de 7 dias:</strong> se o kit não for para você, peça o reembolso total dentro do prazo.</p>
