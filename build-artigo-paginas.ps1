@@ -40,8 +40,11 @@ function Get-CoverClass([string]$slug) {
 
 function Get-BodyHtml($item) {
   if ($item.fullContent) {
+    # fullContent e conteudo confiavel (escrito pela equipe, nunca por usuarios), por isso
+    # os paragrafos NAO sao html-escapados: isso permite links inline, como o <a class="cta-produto-artigo">
+    # da chamada discreta para produto (ver instrucoes-revisao-artigos.md).
     $paragraphs = $item.fullContent -split "`n`n" | Where-Object { $_.Trim() -ne '' }
-    $html = ($paragraphs | ForEach-Object { "<p>$(Html-Attr $_.Trim())</p>" }) -join "`n      "
+    $html = ($paragraphs | ForEach-Object { "<p>$($_.Trim())</p>" }) -join "`n      "
     return $html
   }
   return "<p>$(Html-Attr $item.excerpt)</p>"
