@@ -1,5 +1,5 @@
 [build]
-  command = "node build/generate.js"
+  command = "node build/generate.js && node build/inject-canonical.js"
   publish = "."
 
 [[headers]]
@@ -72,3 +72,427 @@
   to = "/kit-ferramentas-qualidade-masp/:splat"
   status = 301
   force = true
+
+# ---- Enderecos antigos do relatorio do Search Console de 23/12/2026 ----
+
+# Artigos que ficaram com endereco de lixeira do WordPress.
+[[redirects]]
+  from = "/__trashed-10"
+  to = "/como-vencer-mudancas-e-imprevistos/"
+  status = 301
+
+[[redirects]]
+  from = "/__trashed-135"
+  to = "/a-bussola-e-o-farol-auditoria-interna/"
+  status = 301
+
+[[redirects]]
+  from = "/__trashed-esg-na-cadeia-de-suprimentos-sustentaveis"
+  to = "/esg-na-cadeia-de-suprimentos-sustentaveis/"
+  status = 301
+
+
+# Cursos e aulas do WordPress antigo.
+[[redirects]]
+  from = "/pagina-de-cursos/8d-simplificado-sem-desculpa-ver-e-agir/*"
+  to = "/kit-ferramentas-qualidade-8d/"
+  status = 301
+
+[[redirects]]
+  from = "/pagina-de-cursos/interpretacoo-e-formacao-de-auditor-interno-iso-90012015-pratico/*"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+[[redirects]]
+  from = "/pagina-de-cursos/interpretacao-aplicacao-com-foco-em-auditoria-iso-90012015/*"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+[[redirects]]
+  from = "/pagina-de-cursos"
+  to = "/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "/produto/iniciacao-rapida-a-iso-90012015-em-desenvolvimento-em-fase-de-teste"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+[[redirects]]
+  from = "/produto/curso-de-interpretacao-iso-9001-2015"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+[[redirects]]
+  from = "/produto/iso-90012015-implantacao-sgq"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+
+# Paginas e artigos antigos com substituto.
+[[redirects]]
+  from = "/auditoria-iso-9001-sem-travas-curso-pratico-doutor-gestao"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+[[redirects]]
+  from = "/auditoria-interna-iso-9001"
+  to = "/curso-auditor-interno-iso-9001-2015/"
+  status = 301
+
+[[redirects]]
+  from = "/masp-8-etapas-para-solucao-de-problemas"
+  to = "/kit-ferramentas-qualidade-masp/"
+  status = 301
+
+[[redirects]]
+  from = "/ferramentas-das-qualidade-gut-e-rei"
+  to = "/kit-ferramentas-qualidade-masp/"
+  status = 301
+
+[[redirects]]
+  from = "/esg-baseada-na-norma-abnt-pr-2030"
+  to = "/abnt-pr-2030-um-guia-essencial-de-esg-no-brasil/"
+  status = 301
+
+[[redirects]]
+  from = "/esg-importancia"
+  to = "/artigos/categoria/esg-e-sustentabilidade/"
+  status = 301
+
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/page/21"
+  to = "/artigos/"
+  status = 301
+
+
+# Categorias com acento quebrado no endereco.
+[[redirects]]
+  from = "/artigos/categoria/educa-o-e-treinamentos"
+  to = "/artigos/categoria/educacao-e-treinamentos/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/categoria/gest-o-da-qualidade"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/categoria/seguran-a-do-trabalho"
+  to = "/artigos/categoria/seguranca-do-trabalho/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/categoria/engenharia-e-inova-o"
+  to = "/artigos/categoria/engenharia-e-inovacao/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/categoria/seguran-a-e-meio-ambiente"
+  to = "/artigos/categoria/seguranca-e-meio-ambiente/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/categoria/ciberseguran-a-e-informa-o"
+  to = "/artigos/categoria/ciberseguranca-e-informacao/"
+  status = 301
+
+[[redirects]]
+  from = "/artigos/categoria/gest-o-e-lideran-a"
+  to = "/artigos/categoria/gestao-e-lideranca/"
+  status = 301
+
+
+# Categorias do WordPress antigo.
+[[redirects]]
+  from = "/ciberseguranca-e-informacao/*"
+  to = "/artigos/categoria/ciberseguranca-e-informacao/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/ciberseguranca-e-informacao/*"
+  to = "/artigos/categoria/ciberseguranca-e-informacao/"
+  status = 301
+
+[[redirects]]
+  from = "/seguranca-e-meio-ambiente/*"
+  to = "/artigos/categoria/seguranca-e-meio-ambiente/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/seguranca-e-meio-ambiente/*"
+  to = "/artigos/categoria/seguranca-e-meio-ambiente/"
+  status = 301
+
+[[redirects]]
+  from = "/esg-e-sustentabilidade/*"
+  to = "/artigos/categoria/esg-e-sustentabilidade/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/esg-e-sustentabilidade/*"
+  to = "/artigos/categoria/esg-e-sustentabilidade/"
+  status = 301
+
+[[redirects]]
+  from = "/conformidade/*"
+  to = "/artigos/categoria/conformidade/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/conformidade/*"
+  to = "/artigos/categoria/conformidade/"
+  status = 301
+
+[[redirects]]
+  from = "/qualidade-e-melhoria/*"
+  to = "/artigos/categoria/qualidade-e-melhoria/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/qualidade-e-melhoria/*"
+  to = "/artigos/categoria/qualidade-e-melhoria/"
+  status = 301
+
+[[redirects]]
+  from = "/desenvolvimento-profissional/*"
+  to = "/artigos/categoria/desenvolvimento-profissional/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/desenvolvimento-profissional/*"
+  to = "/artigos/categoria/desenvolvimento-profissional/"
+  status = 301
+
+[[redirects]]
+  from = "/engenharia-e-inovacao/*"
+  to = "/artigos/categoria/engenharia-e-inovacao/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/engenharia-e-inovacao/*"
+  to = "/artigos/categoria/engenharia-e-inovacao/"
+  status = 301
+
+[[redirects]]
+  from = "/gestao-da-qualidade/*"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/gestao-da-qualidade/*"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/educacao-e-treinamentos/*"
+  to = "/artigos/categoria/educacao-e-treinamentos/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/educacao-e-treinamentos/*"
+  to = "/artigos/categoria/educacao-e-treinamentos/"
+  status = 301
+
+[[redirects]]
+  from = "/gestao-e-lideranca/*"
+  to = "/artigos/categoria/gestao-e-lideranca/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/gestao-e-lideranca/*"
+  to = "/artigos/categoria/gestao-e-lideranca/"
+  status = 301
+
+[[redirects]]
+  from = "/seguranca-do-trabalho/*"
+  to = "/artigos/categoria/seguranca-do-trabalho/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/seguranca-do-trabalho/*"
+  to = "/artigos/categoria/seguranca-do-trabalho/"
+  status = 301
+
+[[redirects]]
+  from = "/gestao-e-qualidade/*"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/gestao-e-qualidade/*"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/qualidade-e-normas/*"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/qualidade-e-normas/*"
+  to = "/artigos/categoria/gestao-da-qualidade/"
+  status = 301
+
+[[redirects]]
+  from = "/carreira-e-trabalho/*"
+  to = "/artigos/categoria/desenvolvimento-profissional/"
+  status = 301
+
+[[redirects]]
+  from = "/categoria/carreira-e-trabalho/*"
+  to = "/artigos/categoria/desenvolvimento-profissional/"
+  status = 301
+
+
+# Loja antiga (NuvemShop). So passa a valer quando loja.doutorgestao.com.br
+# for adicionado como dominio deste projeto na Netlify.
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/ebook-nbr-iso-37301-2021-compliance"
+  to = "https://doutorgestao.com.br/ebook-iso-37301-compliance/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/ebook-nbr-iso-37301-2021-compliance"
+  to = "https://doutorgestao.com.br/ebook-iso-37301-compliance/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-nbr-iso-373012021-1vqiq"
+  to = "https://doutorgestao.com.br/ebook-iso-37301-compliance/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-nbr-iso-373012021-1vqiq"
+  to = "https://doutorgestao.com.br/ebook-iso-37301-compliance/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-nbr-iso-370012025-7gx0e"
+  to = "https://doutorgestao.com.br/ebook-iso-37001-antissuborno/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-nbr-iso-370012025-7gx0e"
+  to = "https://doutorgestao.com.br/ebook-iso-37001-antissuborno/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/ebook-sgi-iso-9001-iso-14001"
+  to = "https://doutorgestao.com.br/colecao-sgi-9001-14001-45001/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/ebook-sgi-iso-9001-iso-14001"
+  to = "https://doutorgestao.com.br/colecao-sgi-9001-14001-45001/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-sgi-iso-90012015-iso-140012026-1x500"
+  to = "https://doutorgestao.com.br/colecao-sgi-9001-14001-45001/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-sgi-iso-90012015-iso-140012026-1x500"
+  to = "https://doutorgestao.com.br/colecao-sgi-9001-14001-45001/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-sgi-iso-90012015-iso-140012026-e-iso-450012024-yxj3y"
+  to = "https://doutorgestao.com.br/colecao-sgi-9001-14001-45001/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-sgi-iso-90012015-iso-140012026-e-iso-450012024-yxj3y"
+  to = "https://doutorgestao.com.br/colecao-sgi-9001-14001-45001/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-iso-140012026-1yxmx"
+  to = "https://doutorgestao.com.br/colecao-iso-14001-2026/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-iso-140012026-1yxmx"
+  to = "https://doutorgestao.com.br/colecao-iso-14001-2026/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-nbr-iso-450012024-gaepr"
+  to = "https://doutorgestao.com.br/curso-iso-45001-2024-interpretacao-aplicacao/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-nbr-iso-450012024-gaepr"
+  to = "https://doutorgestao.com.br/curso-iso-45001-2024-interpretacao-aplicacao/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-iso-450012024-ql9jg"
+  to = "https://doutorgestao.com.br/curso-iso-45001-2024-interpretacao-aplicacao/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-iso-450012024-ql9jg"
+  to = "https://doutorgestao.com.br/curso-iso-45001-2024-interpretacao-aplicacao/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-estacao-8d"
+  to = "https://doutorgestao.com.br/kit-ferramentas-qualidade-8d/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-estacao-8d"
+  to = "https://doutorgestao.com.br/kit-ferramentas-qualidade-8d/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos/e-book-pratico-estacao-8d-ubnsy"
+  to = "https://doutorgestao.com.br/kit-ferramentas-qualidade-8d/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos/e-book-pratico-estacao-8d-ubnsy"
+  to = "https://doutorgestao.com.br/kit-ferramentas-qualidade-8d/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/produtos"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/produtos"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/ebooks"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/iso-e-qualidade/*"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
+
+[[redirects]]
+  from = "https://loja.doutorgestao.com.br/pt/iso-e-qualidade/*"
+  to = "https://doutorgestao.com.br/cursos/"
+  status = 301
