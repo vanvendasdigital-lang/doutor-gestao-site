@@ -4,6 +4,7 @@
   var CONSENT_KEY = 'dg_cookie_consent';
   var GA4_ID = 'G-P6B2BVSD23';
   var META_PIXEL_ID = '486929645320102';
+  var CLARITY_ID = 'zvj1ryc9n6';
 
   function getConsent() {
     try { return localStorage.getItem(CONSENT_KEY); } catch (e) { return null; }
@@ -41,9 +42,22 @@
     window.fbq('track', 'PageView');
   }
 
+  function loadClarity() {
+    if (window.dgClarityLoaded) return;
+    window.dgClarityLoaded = true;
+    /* eslint-disable */
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", CLARITY_ID);
+    /* eslint-enable */
+  }
+
   function activateTracking() {
     loadGA4();
     loadMetaPixel();
+    loadClarity();
   }
 
   function applyUtmToCheckoutLinks() {
@@ -72,8 +86,8 @@
       'justify-content:center;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.4;' +
       'box-shadow:0 -4px 20px rgba(0,0,0,.25)';
     el.innerHTML =
-      '<span style="max-width:620px">Usamos cookies para medir visitas e anúncios (Google Analytics ' +
-      'e Meta Pixel). Você pode aceitar ou recusar. Veja a <a href="/politica-de-cookie/" ' +
+      '<span style="max-width:620px">Usamos cookies para medir visitas e anúncios (Google Analytics, ' +
+      'Microsoft Clarity e Meta Pixel). Você pode aceitar ou recusar. Veja a <a href="/politica-de-cookie/" ' +
       'style="color:#9fb4ff;text-decoration:underline">Política de Cookies</a>.</span>' +
       '<span style="display:flex;gap:8px;flex-shrink:0">' +
       '<button id="dg-cookie-reject" type="button" style="padding:9px 16px;border-radius:8px;' +
