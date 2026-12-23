@@ -496,3 +496,12 @@
   from = "https://loja.doutorgestao.com.br/pt/iso-e-qualidade/*"
   to = "https://doutorgestao.com.br/cursos/"
   status = 301
+
+# Kit Auditor ISO 45001 de R$ 147,00 em pausa desde 23/12/2026. A pagina
+# continua no repositorio; para reativar, apague esta regra e devolva o
+# endereco a lista PRODUCT_PATHS de build/generate.js. 302 = temporario.
+[[redirects]]
+  from = "/kit-auditor-iso-45001"
+  to = "/kit-auditoria-interna-iso-45001/"
+  status = 302
+  force = true

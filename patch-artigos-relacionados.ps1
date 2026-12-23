@@ -25,7 +25,7 @@ $PRODUCTS = @{
   ebook9001transicao = @{ title = "E-book ISO 9001:2015 para 2026";              url = "colecao-iso-9001-2026/" }
   kit14001           = @{ title = "Kit Auditor ISO 14001:2026";                  url = "kit-auditoria-interna-iso-14001-2026/" }
   ebook14001         = @{ title = "E-book Atualização ISO 14001:2026";           url = "colecao-iso-14001-2026/" }
-  kit45001           = @{ title = "Kit Auditor ISO 45001";                       url = "kit-auditor-iso-45001/" }
+  kit45001           = @{ title = "Kit Auditor ISO 45001";                       url = "kit-auditoria-interna-iso-45001/" }
   curso45001         = @{ title = "Curso ISO 45001 — Interpretação e Aplicação"; url = "colecao-curso-iso-45001/" }
   ebook37001         = @{ title = "E-book ISO 37001:2025";                       url = "colecao-iso-37001-2025/" }
   ebook37301         = @{ title = "E-book ISO 37301:2021";                       url = "colecao-iso-37301-2021/" }
