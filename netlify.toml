@@ -81,3 +81,12 @@
   to = "/kit-auditoria-interna-iso-9001-2026/:splat"
   status = 301
   force = true
+
+# Artigo duplicado "ISO 14001: Certificacao e Mudanca Cultura" (mesmo
+# titulo/data/tema do artigo canonico abaixo) removido do catalogo em
+# 23/12/2026 a pedido do Prof. — redireciona pra versao canonica.
+[[redirects]]
+  from = "/iso-14001-certificacao-e-mudanca-cultura/*"
+  to = "/iso-14001-certificacao-e-mudanca-cultural/:splat"
+  status = 301
+  force = true
