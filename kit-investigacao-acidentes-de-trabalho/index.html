@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Aprenda a investigar acidentes de trabalho da CAT à causa de sistema: 22 guias de bolso, cinco casos resolvidos e seis planilhas. Por Prof. Ronaldo." />
+  <title>Investigação de Acidentes de Trabalho | Doutor Gestão</title>
+  <link rel="canonical" href="https://doutorgestao.com.br/kit-investigacao-acidentes-de-trabalho/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/colecao.css">
+
+  <meta property="og:type" content="product">
+  <meta property="og:title" content="Kit Investigação de Acidentes de Trabalho · Da CAT à Causa de Sistema · 20 + 1">
+  <meta property="og:description" content="Aprenda a investigar acidentes de trabalho da CAT à causa de sistema: 22 guias de bolso, cinco casos resolvidos e seis planilhas. R$ 67,00.">
+  <meta property="og:image" content="https://doutorgestao.com.br/assets/kit-investigacao-acidentes-de-trabalho/imagem-compartilhamento-1200x630.jpg">
+  <meta property="og:url" content="https://doutorgestao.com.br/kit-investigacao-acidentes-de-trabalho/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    "name": "Kit Investigação de Acidentes de Trabalho · Da CAT à Causa de Sistema · 20 + 1",
+    "description": "22 guias de bolso em PDF (Guia 00, 20 guias práticos e o e-book + 1 com cinco relatórios completos), cinco casos resolvidos do começo ao fim e seis planilhas em Excel.",
+    "image": "https://doutorgestao.com.br/assets/kit-investigacao-acidentes-de-trabalho/capa-kit-investigacao-acidentes.jpg",
+    "brand": { "@type": "Organization", "name": "Doutor Gestão", "sameAs": "https://doutorgestao.com.br/" },
+    "offers": {
+      "@type": "Offer",
+      "price": "67.00",
+      "priceCurrency": "BRL",
+      "url": "https://doutorgestao.com.br/kit-investigacao-acidentes-de-trabalho/",
+      "availability": "https://schema.org/InStock"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "Como recebo?", "acceptedAnswer": { "@type": "Answer", "text": "Pela área de membros, com acesso por 1 ano." } },
+      { "@type": "Question", "name": "Posso pedir reembolso?", "acceptedAnswer": { "@type": "Answer", "text": "Sim. Você tem 7 dias corridos após a compra para pedir o reembolso total." } },
+      { "@type": "Question", "name": "Tem certificado?", "acceptedAnswer": { "@type": "Answer", "text": "O kit não é um curso de formação. Ao concluir, você recebe a Declaração de Leitura e Aprovação." } },
+      { "@type": "Question", "name": "O kit substitui a norma ou os profissionais habilitados?", "acceptedAnswer": { "@type": "Answer", "text": "Não. É uma orientação prática. Em caso de dúvida, vale sempre o texto oficial da norma." } },
+      { "@type": "Question", "name": "Com quem tiro dúvidas sobre o conteúdo?", "acceptedAnswer": { "@type": "Answer", "text": "Pelo e-mail professor.ronaldo@doutorgestao.com.br." } }
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ronaldo Veloso",
+    "alternateName": "Prof. Ronaldo",
+    "jobTitle": "Engenheiro, auditor e professor de gestão",
+    "sameAs": ["https://www.instagram.com/prof.ronaldoveloso", "https://doutorgestao.com.br/"]
+  }
+  </script>
+
+  <style>
+    .ex-table-wrap{width:100%;overflow-x:auto}
+    .ex-table{width:100%;border-collapse:collapse;margin:18px 0;font-size:.92rem;min-width:560px}
+    .ex-table th,.ex-table td{border:1px solid #e3e8f4;padding:11px 13px;text-align:left;vertical-align:top}
+    .ex-table th{background:var(--purple-800);color:white;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.82rem}
+    .pay-chip{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;background:var(--lavender);font-family:'Montserrat',sans-serif;font-weight:700;font-size:.78rem;color:var(--purple-800);margin:0 6px 6px 0}
+    .client-logos{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;align-items:center;max-width:920px;margin:30px auto 0}
+    .client-logo{display:flex;align-items:center;justify-content:center;height:62px;padding:10px 22px;background:white;border:1px solid #e3e8f4;border-radius:12px}
+    .client-logo img{max-height:34px;max-width:140px;width:auto;height:auto;object-fit:contain;display:block}
+    .client-logo.dark{background:var(--purple-900)}
+    @media(max-width:640px){.ex-table{font-size:.86rem}}
+  </style>
+</head>
+<body>
+
+  <!--
+    PENDENTE antes de divulgar:
+    - IDs de GA4, Meta Pixel, TikTok Pixel e Microsoft Clarity (ja instalados os que existem via tracking.js).
+    - CNPJ e razao social da Doutor Gestao, para o rodape.
+    - Favicon do site (ainda nao existe em nenhuma pagina).
+    - Pagina criada em 23/12/2026 a partir do "Paginas-de-Vendas-16-Kits-Vanessa.pdf" (parte 4 - textos das
+      6 paginas sem briefing). Sem video: o Prof. Ronaldo vai encaminhar os links do YouTube depois.
+    - Sem amostra gratis ainda (secao "Amostras" omitida do roteiro de 10 secoes, conforme instrucao do
+      briefing para os 6 kits sem briefing completo).
+    - Checkout: https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes
+      (copiado exatamente da parte 1 do briefing).
+  -->
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#inicio" class="brand" aria-label="Doutor Gestão">
+        <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
+      </a>
+      <div class="top-actions">
+        <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary js-checkout">Quero o kit</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow"><span class="dot"></span> KIT INVESTIGAÇÃO DE ACIDENTES DE TRABALHO · 20 + 1</span>
+          <h1 style="max-width:720px">O acidente se repete <span>quando a investigação para na primeira resposta</span></h1>
+          <p class="lead" style="max-width:680px">
+            Aprenda a investigar o que feriu, por que aconteceu e onde o sistema falhou.
+          </p>
+
+          <div class="proof-row">
+            <span class="proof-pill">22 guias de bolso</span>
+            <span class="proof-pill">5 casos resolvidos</span>
+            <span class="proof-pill">6 planilhas em Excel</span>
+            <span class="proof-pill">Método 8D adaptado</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary btn-lg js-checkout">Quero o kit completo <span class="arrow">→</span></a>
+          </div>
+          <p class="micro">Pagamento único · Acesso imediato por 1 ano · Garantia de 7 dias</p>
+        </div>
+
+        <div class="hero-visual">
+          <img src="../assets/kit-investigacao-acidentes-de-trabalho/capa-kit-investigacao-acidentes.jpg" alt="Capa do Kit Investigação de Acidentes de Trabalho · Da CAT à Causa de Sistema · 20 + 1" loading="lazy" style="width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);display:block">
+          <div style="margin-top:16px;text-align:center">
+            <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary btn-lg js-checkout">Quero o kit completo <span class="arrow">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- O PROBLEMA -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Investigação de acidentes de trabalho</div>
+        <h2>O problema</h2>
+        <p class="section-copy" style="text-align:left;max-width:780px;margin:18px auto 0">
+          O acidente aconteceu, a CAT foi enviada, a equipe foi "reciclada". Meses depois, ele se repete, no mesmo
+          setor ou na unidade ao lado. Quase sempre, a investigação parou na primeira resposta.
+        </p>
+        <p class="section-copy" style="text-align:left;max-width:780px">
+          O <strong>Kit Investigação de Acidentes de Trabalho</strong> ensina a investigar o que feriu, por que
+          aconteceu e onde o sistema falhou, com um método só: o <strong>8D adaptado à investigação de acidentes
+          de trabalho</strong>. Você começa pelo socorro, descreve os fatos, protege todos os expostos, chega às
+          causas com evidência, age em cada uma e prova que funcionou.
+        </p>
+        <div style="margin-top:28px">
+          <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-purple btn-lg js-checkout">Começar a investigação →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- O QUE VOCÊ RECEBE -->
+    <section class="section dark">
+      <div class="wrap center">
+        <div class="kicker" style="color:var(--gold-2)">O que você recebe</div>
+        <h2>Kit Investigação de Acidentes de Trabalho · Da CAT à Causa de Sistema · 20 + 1</h2>
+        <div class="checklist" style="max-width:780px;margin:34px auto 0;text-align:left">
+          <div class="check"><i>✓</i><div><strong style="color:white">22 guias de bolso em PDF</strong><br><span class="muted" style="color:#c6cde2">O Guia 00, que mostra como usar o kit, 20 guias práticos na ordem da investigação e o e-book + 1, com cinco relatórios completos.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Cinco casos resolvidos do começo ao fim</strong><br><span class="muted" style="color:#c6cde2">Atropelamento por empilhadeira, braço puxado por esteira, queimadura com produto químico, queda de escada de um terceirizado e queda de carga sem vítima.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Em cada guia prático</strong><br><span class="muted" style="color:#c6cde2">Uma cena do trabalho, o passo a passo, o formulário da fase, o caso preenchido, os erros mais comuns, um exercício com resposta comentada e um checklist para levar ao local.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Seis planilhas em Excel, com dez abas cada</strong><br><span class="muted" style="color:#c6cde2">Uma em branco, para a sua empresa, e cinco preenchidas, uma para cada caso.</span></div></div>
+          <div class="check"><i>✓</i><div><strong style="color:white">Avaliação + Declaração</strong><br><span class="muted" style="color:#c6cde2">Avaliação de leitura com 20 questões e gabarito comentado. Ao concluir o kit, você recebe a Declaração de Leitura e Aprovação.</span></div></div>
+        </div>
+        <div style="margin-top:28px">
+          <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary btn-lg js-checkout">Quero os 22 arquivos →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- O DIFERENCIAL -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">O diferencial</div>
+        <h2>A pergunta que costuma ficar para o fim</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          A <strong>Matriz de Abrangência</strong>, proposta pelo Prof. Ronaldo, faz a pergunta que costuma ficar
+          para o fim: onde mais isso pode acontecer? E o quadro <strong>"Onde o sistema falhou?"</strong> leva a
+          investigação até a regra que deixou o acidente passar.
+        </p>
+      </div>
+    </section>
+
+    <!-- PARA QUEM É -->
+    <section class="section">
+      <div class="wrap center">
+        <h2>Para quem é</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          Técnicos e engenheiros de segurança, consultores de SST, membros da CIPA, gestores e auditores internos,
+          em empresas com ou sem ISO 45001.
+        </p>
+      </div>
+    </section>
+
+    <!-- O QUE ESTE KIT NÃO É -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <h2>O que este kit não é</h2>
+        <p class="muted" style="max-width:780px;margin:18px auto 0">
+          Não é exigência de nenhuma NR nem garantia de conformidade. A NR-1 pede a análise dos acidentes; o método
+          é escolha da empresa. O kit não substitui a CAT, as normas, a orientação jurídica nem os profissionais
+          legalmente habilitados.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOBRE OS AUTORES -->
+    <section class="section mentor-section">
+      <div class="wrap mentor-grid">
+        <div class="mentor-photo-wrap">
+          <img src="../assets/kit-ferramentas-qualidade-masp/foto-prof-ronaldo.jpg" alt="Prof. Ronaldo" class="mentor-photo" loading="lazy" />
+          <div class="mentor-year">
+            <strong>1992</strong>
+            <span>início dessa trajetória</span>
+          </div>
+        </div>
+        <div class="mentor-copy">
+          <div class="kicker">Revisão técnica e autor</div>
+          <h2>Prof. Ronaldo</h2>
+          <p class="section-copy" style="font-size:1.08rem">
+            Engenheiro, pós-graduado em Engenharia da Qualidade, Master in Business Administration in Sustainable
+            Business Management e auditor em mais de 10 normas de sistemas de gestão. Mais de 35 anos de experiência;
+            entre os 1.000 primeiros auditores líderes ISO 9001 formados no Brasil, em 1992.
+          </p>
+          <div class="mentor-highlight">
+            <strong>Mais de 400 mil pessoas atendidas em treinamentos, consultorias, coaching e auditorias, em mais de 450 empresas.</strong>
+          </div>
+          <div class="mentor-points">
+            <div class="mentor-point"><i>✓</i><div><strong>Revisão técnica de Paulo Finamor</strong><br><span class="muted">Técnico em Segurança do Trabalho, MTE/MG 010695-0, parceiro do Prof. Ronaldo em vários projetos de implementação de sistemas de gestão e das NRs.</span></div></div>
+            <div class="mentor-point"><i>✓</i><div><strong>Reconhecido no meio empresarial</strong><br><span class="muted">Atuou como consultor, auditor e instrutor em empresas como Petrobras–BR Distribuidora, Fiat-Stellantis, Jeep-Stellantis, SENAI, BRB e Elo.</span></div></div>
+          </div>
+          <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-purple btn-lg js-checkout">Quero o kit por R$ 67,00 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Quem já fez</div>
+        <h2>O que dizem os alunos do curso de ISO 45001 do Prof. Ronaldo</h2>
+        <div class="value-grid">
+          <article class="card" style="text-align:left">
+            <div style="color:var(--gold);margin-bottom:14px;letter-spacing:2px">★★★★★</div>
+            <p style="font-style:italic;color:var(--ink)">"Muito bom! Para quem já tem vivência com a norma e também para quem nunca ouviu falar, o professor é ótimo, didática excelente, ótimos exemplos práticos, estou satisfeita e recomendo a aquisição do curso!"</p>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:16px">
+              <div style="width:36px;height:36px;border-radius:50%;background:var(--purple-700);color:white;display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px">MC</div>
+              <div><strong style="display:block;font-size:14px">Maria da Conceição</strong><span class="muted" style="font-size:12.5px">Avaliação do curso NBR ISO 45001:2024 — Interpretação e Implementação, na Udemy</span></div>
+            </div>
+          </article>
+          <article class="card" style="text-align:left">
+            <div style="color:var(--gold);margin-bottom:14px;letter-spacing:2px">★★★★★</div>
+            <p style="font-style:italic;color:var(--ink)">"Didática excelente! O instrutor consegue passar o conteúdo de forma clara, objetiva e com exemplos práticos das situações que a norma exige."</p>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:16px">
+              <div style="width:36px;height:36px;border-radius:50%;background:var(--purple-700);color:white;display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px">R</div>
+              <div><strong style="display:block;font-size:14px">Reure</strong><span class="muted" style="font-size:12.5px">Avaliação do curso NBR ISO 45001:2024 — Interpretação e Implementação, na Udemy</span></div>
+            </div>
+          </article>
+          <article class="card" style="text-align:left">
+            <div style="color:var(--gold);margin-bottom:14px;letter-spacing:2px">★★★★★</div>
+            <p style="font-style:italic;color:var(--ink)">"Informações claras e objetivas, requisitos com várias explicações, muitos formulários para adequações do nosso próprio sistema. Achei excelente!"</p>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:16px">
+              <div style="width:36px;height:36px;border-radius:50%;background:var(--purple-700);color:white;display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px">SH</div>
+              <div><strong style="display:block;font-size:14px">Silvia Helena</strong><span class="muted" style="font-size:12.5px">Avaliação do curso NBR ISO 45001:2024 — Interpretação e Implementação, na Udemy</span></div>
+            </div>
+          </article>
+          <article class="card" style="text-align:left">
+            <div style="color:var(--gold);margin-bottom:14px;letter-spacing:2px">★★★★★</div>
+            <p style="font-style:italic;color:var(--ink)">"Curso mais completo que já fiz a respeito da 45001, muito bom!"</p>
+            <div style="display:flex;align-items:center;gap:10px;margin-top:16px">
+              <div style="width:36px;height:36px;border-radius:50%;background:var(--purple-700);color:white;display:grid;place-items:center;font-family:'Montserrat',sans-serif;font-weight:700;font-size:13px">G</div>
+              <div><strong style="display:block;font-size:14px">Gabriel</strong><span class="muted" style="font-size:12.5px">Avaliação do curso NBR ISO 45001:2024 — Interpretação e Implementação, na Udemy</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EMPRESAS ATENDIDAS -->
+    <section class="section">
+      <div class="wrap center">
+        <div class="kicker">Confiança de quem já contratou</div>
+        <h2>Algumas empresas atendidas pelo Prof. Ronaldo</h2>
+        <div class="client-logos">
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-fiat.png" alt="Fiat Automóveis – Stellantis" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-petrobras-br.png" alt="Petrobras – BR Distribuidora" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-senai.png" alt="SENAI" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-stefanini.png" alt="IHM powered by Stefanini" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-alsco.png" alt="Alsco Toalheiro Brasil" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-ultracargo-fundo-escuro.png" alt="Transultra (hoje Ultracargo)" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-comercial-cometa.png" alt="Comercial Cometa" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-formtap-fundo-escuro.png" alt="Formtap-Interni" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-metalsider.png" alt="Metalsider" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-lonax-fundo-escuro.png" alt="Lonax" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-vilma.png" alt="Vilma Alimentos" loading="lazy"></span>
+          <span class="client-logo dark"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-brb-fundo-escuro.png" alt="BRB – Borracha Reciclada Brasileira" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-quantum-web.png" alt="Quantum Web" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-rede-montagens.png" alt="Rede Montagens" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-tenpro.png" alt="Tenpro" loading="lazy"></span>
+          <span class="client-logo"><img src="../assets/kit-ferramentas-qualidade-masp/logos-clientes/logo-trilha.png" alt="Trilha Estruturas Metálicas" loading="lazy"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="section">
+      <div class="wrap">
+        <div class="offer">
+          <div class="offer-grid">
+            <div>
+              <span class="eyebrow"><span class="dot"></span> Kit completo</span>
+              <h2 style="margin-top:18px">Kit Investigação de Acidentes de Trabalho · Da CAT à Causa de Sistema · 20 + 1</h2>
+              <div class="offer-list">
+                <span>✓ <b>22 guias</b> de bolso — Guia 00, 20 guias práticos e o e-book + 1 com cinco relatórios completos</span>
+                <span>✓ <b>5 casos resolvidos</b> do começo ao fim</span>
+                <span>✓ <b>6 planilhas</b> em Excel, com dez abas cada</span>
+                <span>✓ <b>Avaliação + Declaração</b> — 20 questões, gabarito comentado, Declaração de Leitura e Aprovação</span>
+                <span>✓ <b>Acesso por 1 ano</b> na área de membros</span>
+                <span>✓ <b>Garantia de 7 dias</b></span>
+              </div>
+            </div>
+
+            <div class="price-card">
+              <div class="price-label">Kit completo</div>
+              <div class="price">R$ 67,00</div>
+              <div class="price-note">Pagamento único, à vista ou em até 2x no cartão, com tarifa de parcelamento, via Pix, cartão de crédito ou boleto.</div>
+              <div style="margin:10px 0">
+                <span class="pay-chip">Pix</span>
+                <span class="pay-chip">Cartão de crédito</span>
+                <span class="pay-chip">Boleto</span>
+              </div>
+              <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary btn-lg js-checkout">Quero o kit por R$ 67,00 →</a>
+              <p class="price-note" style="margin-top:14px"><strong style="color:var(--purple-800)">Garantia de 7 dias:</strong> se o kit não for para você, peça o reembolso total dentro do prazo.</p>
+              <p class="price-note" style="margin-top:6px;font-size:.78rem">Pagamento seguro pela Greenn · Valor atual; pode ser reajustado.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPORTE -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="retention-box" style="max-width:680px;margin:0 auto">
+          <p class="muted" style="margin:0"><strong style="color:var(--ink)">Dúvidas sobre os guias?</strong> Pelo e-mail <a href="mailto:professor.ronaldo@doutorgestao.com.br" style="color:var(--purple-700);text-decoration:underline">professor.ronaldo@doutorgestao.com.br</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="wrap center">
+        <div class="kicker">Perguntas frequentes</div>
+        <h2>Antes de decidir</h2>
+        <div class="faq">
+          <details>
+            <summary>Como recebo?</summary>
+            <p>Pela área de membros, com acesso por 1 ano.</p>
+          </details>
+          <details>
+            <summary>Posso pedir reembolso?</summary>
+            <p>Sim. Você tem 7 dias corridos após a compra para pedir o reembolso total.</p>
+          </details>
+          <details>
+            <summary>Tem certificado?</summary>
+            <p>O kit não é um curso de formação. Ao concluir, você recebe a Declaração de Leitura e Aprovação.</p>
+          </details>
+          <details>
+            <summary>O kit substitui a norma ou os profissionais habilitados?</summary>
+            <p>Não. É uma orientação prática. Em caso de dúvida, vale sempre o texto oficial da norma.</p>
+          </details>
+          <details>
+            <summary>Com quem tiro dúvidas sobre o conteúdo?</summary>
+            <p>Pelo e-mail professor.ronaldo@doutorgestao.com.br.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section final-cta">
+      <div class="wrap">
+        <h2>O acidente se repete quando a investigação para na primeira resposta.</h2>
+        <p class="section-copy">22 guias + 5 casos resolvidos + 6 planilhas + avaliação com Declaração por R$ 67,00.</p>
+        <p class="section-copy" style="font-weight:700;color:var(--ink)">R$ 67,00 · pagamento único · garantia de 7 dias</p>
+        <div class="final-actions">
+          <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-purple btn-lg js-checkout">Quero o Kit Investigação de Acidentes →</a>
+        </div>
+        <p class="muted" style="max-width:700px;margin:30px auto 0;font-size:.85rem">
+          Os e-books não substituem a NR-1 nem as demais normas regulamentadoras. São uma orientação prática para
+          aplicá-las na rotina da empresa. Em caso de dúvida, vale sempre o texto oficial da norma.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div>
+        <div class="brand">
+          <img src="../assets/doutor-gestao-banner.png" alt="Doutor Gestão">
+        </div>
+        <small>Kit Investigação de Acidentes de Trabalho · Da CAT à Causa de Sistema · 20 + 1</small>
+      </div>
+      <small>
+        Material de apoio independente, elaborado pela Doutor Gestão, com revisão técnica de Paulo Finamor (Técnico
+        em Segurança do Trabalho, MTE/MG 010695-0). Não substitui a norma oficial nem uma consultoria especializada.<br>
+        Contato: <a href="mailto:professor.ronaldo@doutorgestao.com.br" style="color:#cfd6ea">professor.ronaldo@doutorgestao.com.br</a> · Instagram <a href="https://www.instagram.com/prof.ronaldoveloso" style="color:#cfd6ea" target="_blank" rel="noopener">@prof.ronaldoveloso</a><br>
+        <a href="/politica-de-privacidade/" style="color:#cfd6ea">Política de Privacidade</a> · <a href="/termos-e-condicoes/" style="color:#cfd6ea">Termos de Uso</a> · <a href="/politica-de-cookie/" style="color:#cfd6ea">Política de Cookies</a>
+      </small>
+    </div>
+  </footer>
+
+  <div class="sticky-buy">
+    <div class="sticky-copy">
+      <strong>Kit · R$ 67,00</strong>
+      <span>22 guias + 6 planilhas · acesso por 1 ano</span>
+    </div>
+    <div class="sticky-actions">
+      <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary js-checkout">Quero o kit</a>
+    </div>
+  </div>
+
+  <script src="/assets/tracking.js" defer></script>
+</body>
+</html>
