@@ -72,3 +72,12 @@
   to = "/kit-ferramentas-qualidade-masp/:splat"
   status = 301
   force = true
+
+# Artigo "Auditoria Interna ISO 9001: 3 Travas" despublicado em 23/12/2026 -
+# estava vazio no site (so a frase de abertura), sem rascunho do Prof. para
+# revisar. Redireciona para o kit que o artigo promoveria.
+[[redirects]]
+  from = "/auditoria-interna-iso-9001-2/*"
+  to = "/kit-auditoria-interna-iso-9001-2026/:splat"
+  status = 301
+  force = true
