@@ -44,7 +44,12 @@ function Get-BodyHtml($item) {
     # os paragrafos NAO sao html-escapados: isso permite links inline, como o <a class="cta-produto-artigo">
     # da chamada discreta para produto (ver instrucoes-revisao-artigos.md).
     $paragraphs = $item.fullContent -split "`n`n" | Where-Object { $_.Trim() -ne '' }
-    $html = ($paragraphs | ForEach-Object { "<p>$($_.Trim())</p>" }) -join "`n      "
+    $html = ($paragraphs | ForEach-Object {
+      $t = $_.Trim()
+      # Blocos ja em HTML de bloco (titulos, listas) nao sao envolvidos em <p>,
+      # para evitar aninhar elemento de bloco dentro de <p> (HTML invalido).
+      if ($t -match '^<(h2|h3|ul|ol|blockquote)[ >]') { $t } else { "<p>$t</p>" }
+    }) -join "`n      "
     return $html
   }
   return "<p>$(Html-Attr $item.excerpt)</p>"
@@ -126,7 +131,7 @@ foreach ($item in $items) {
     <p class="breadcrumb"><a href="../index.html">Home</a> / <a href="../artigos/">Artigos</a></p>
     <span class="eyebrow"><span class="dot"></span> $(Html-Attr $item.category)</span>
     <h1 style="max-width:800px;margin-top:14px;font-size:clamp(1.9rem,4vw,2.8rem)">$(Html-Attr $item.title)</h1>
-    <p class="article-meta" style="color:#b9c2db">$($item.date)</p>
+    <p class="article-meta" style="color:#b9c2db">$($item.date)$(if ($item.updatedDate) { " &middot; Atualizado em $($item.updatedDate)" })</p>
   </div>
 </section>
 

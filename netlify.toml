@@ -523,3 +523,24 @@
   to = "/kit-auditoria-interna-iso-45001/"
   status = 302
   force = true
+
+# Revisao de artigos de 12/2026: a PR 2030 tem 7 passos, nao 8 - os dois
+# artigos mudaram de titulo e de endereco.
+[[redirects]]
+  from = "/como-aplicar-os-8-passos-da-abnt-pr-2030/*"
+  to = "/como-aplicar-os-7-passos-da-abnt-pr-2030/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/esg-na-pratica-os-8-passos-da-abnt-pr-2030/*"
+  to = "/esg-na-pratica-os-7-passos-da-abnt-pr-2030/:splat"
+  status = 301
+  force = true
+
+# Artigo duplicado "Ataques de IoT" removido da listagem em 12/2026.
+[[redirects]]
+  from = "/ataques-de-iot-o-perigo-dos-dispositivos-2/*"
+  to = "/ataques-de-iot-o-perigo-dos-dispositivos/:splat"
+  status = 301
+  force = true
