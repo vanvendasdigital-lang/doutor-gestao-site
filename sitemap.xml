@@ -55,6 +55,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://doutorgestao.com.br/biblioteca-de-nrs-18-kits/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://doutorgestao.com.br/colecao-curso-iso-45001/</loc>
     <lastmod>2026-10-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -97,8 +103,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://doutorgestao.com.br/combo-alto-risco-nr20-nr33-nr35/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://doutorgestao.com.br/combo-kit-nr1-e-analise-critica-pgr/</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/combo-maquinas-e-eletricidade-nr10-nr12/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/combo-obra-nr18-nr24/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/combo-saude-e-agentes-nr7-nr9-nr15/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
