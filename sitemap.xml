@@ -193,12 +193,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/kit-auditor-iso-45001/</loc>
-    <lastmod>2026-10-23</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://doutorgestao.com.br/kit-ferramentas-qualidade-8d/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -326,81 +320,75 @@
   </url>
   <url>
     <loc>https://doutorgestao.com.br/artigos/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/educa-o-e-treinamentos/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://doutorgestao.com.br/artigos/categoria/ciberseguranca-e-informacao/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/desenvolvimento-profissional/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/gest-o-da-qualidade/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/seguran-a-do-trabalho/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://doutorgestao.com.br/artigos/categoria/seguranca-e-meio-ambiente/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://doutorgestao.com.br/artigos/categoria/esg-e-sustentabilidade/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/qualidade-e-melhoria/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/engenharia-e-inova-o/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/seguran-a-e-meio-ambiente/</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/ciberseguran-a-e-informa-o/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://doutorgestao.com.br/artigos/categoria/conformidade/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/artigos/categoria/gest-o-e-lideran-a/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <loc>https://doutorgestao.com.br/artigos/categoria/qualidade-e-melhoria/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/auditoria-interna-iso-9001-2/</loc>
-    <lastmod>2026-02-05</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://doutorgestao.com.br/artigos/categoria/desenvolvimento-profissional/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/artigos/categoria/engenharia-e-inovacao/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/artigos/categoria/gestao-da-qualidade/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/artigos/categoria/gestao-e-lideranca/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/artigos/categoria/educacao-e-treinamentos/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://doutorgestao.com.br/artigos/categoria/seguranca-do-trabalho/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://doutorgestao.com.br/a-estrada-da-mudanca-uma-historia-de-transformacao-interior/</loc>
@@ -619,12 +607,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/iso-14001-certificacao-e-mudanca-cultura/</loc>
-    <lastmod>2025-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://doutorgestao.com.br/responsabilidade-ambiental-e-iso-14001/</loc>
     <lastmod>2025-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -781,7 +763,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/__trashed-135/</loc>
+    <loc>https://doutorgestao.com.br/a-bussola-e-o-farol-auditoria-interna/</loc>
     <lastmod>2025-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -835,7 +817,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/__trashed-esg-na-cadeia-de-suprimentos-sustentaveis/</loc>
+    <loc>https://doutorgestao.com.br/esg-na-cadeia-de-suprimentos-sustentaveis/</loc>
     <lastmod>2025-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -853,13 +835,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/como-aplicar-os-8-passos-da-abnt-pr-2030/</loc>
+    <loc>https://doutorgestao.com.br/como-aplicar-os-7-passos-da-abnt-pr-2030/</loc>
     <lastmod>2025-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/esg-na-pratica-os-8-passos-da-abnt-pr-2030/</loc>
+    <loc>https://doutorgestao.com.br/esg-na-pratica-os-7-passos-da-abnt-pr-2030/</loc>
     <lastmod>2025-10-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -1219,12 +1201,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/ataques-de-iot-o-perigo-dos-dispositivos-2/</loc>
-    <lastmod>2025-10-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://doutorgestao.com.br/phishing-como-nao-cair-em-e-mails-falsos/</loc>
     <lastmod>2025-10-07</lastmod>
     <changefreq>monthly</changefreq>
@@ -1537,7 +1513,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://doutorgestao.com.br/__trashed-10/</loc>
+    <loc>https://doutorgestao.com.br/como-vencer-mudancas-e-imprevistos/</loc>
     <lastmod>2025-10-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
