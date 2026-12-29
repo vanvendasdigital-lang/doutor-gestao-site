@@ -253,6 +253,7 @@ ${relatedHtml}
   });
 </script>
 
+  <script src="/assets/tracking.js" defer></script>
 </body>
 </html>
 `;
