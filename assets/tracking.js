@@ -75,6 +75,39 @@
     });
   }
 
+  // Visitante que chegou a pagina de vendas por um artigo do blog:
+  // leva a origem ate o checkout da Greenn (utm so no link de checkout, nao no GA4).
+  function applyArticleOrigin() {
+    var params = new URLSearchParams(location.search);
+    var origem = params.get('origem');
+    var artigo = params.get('artigo') || '';
+    if (origem === 'artigo') {
+      try { sessionStorage.setItem('dg_artigo', artigo || '(sem-nome)'); } catch (e) {}
+    }
+    var salvo = null;
+    try { salvo = sessionStorage.getItem('dg_artigo'); } catch (e) {}
+    if (!salvo) return;
+    document.querySelectorAll('a[href*="payfast.greenn.com.br"]').forEach(function (a) {
+      var u = new URL(a.href);
+      u.searchParams.set('utm_source', 'site');
+      u.searchParams.set('utm_medium', 'artigo');
+      u.searchParams.set('utm_content', salvo);
+      a.href = u.toString();
+    });
+  }
+
+  // Clique na chamada do produto dentro do artigo: evento no GA4.
+  function trackArticleCtaClicks() {
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a.cta-produto-artigo') : null;
+      if (!a || typeof window.gtag !== 'function') return;
+      window.gtag('event', 'clique_produto_artigo', {
+        artigo: location.pathname,
+        produto: new URL(a.href).pathname
+      });
+    });
+  }
+
   function renderBanner() {
     if (document.getElementById('dg-cookie-banner')) return;
     var el = document.createElement('div');
@@ -110,6 +143,8 @@
 
   function init() {
     applyUtmToCheckoutLinks();
+    applyArticleOrigin();
+    trackArticleCtaClicks();
     var consent = getConsent();
     if (consent === 'accepted') {
       activateTracking();
