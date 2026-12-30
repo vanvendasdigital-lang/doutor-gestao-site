@@ -64,6 +64,11 @@
     .client-logo{display:flex;align-items:center;justify-content:center;height:62px;padding:10px 22px;background:white;border:1px solid #e3e8f4;border-radius:12px}
     .client-logo img{max-height:34px;max-width:140px;width:auto;height:auto;object-fit:contain;display:block}
     .client-logo.dark{background:var(--purple-900)}
+    .declaracao-grid{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;max-width:900px;margin:30px auto 0}
+    .declaracao-grid figure{margin:0;max-width:400px;flex:1 1 320px}
+    .declaracao-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .declaracao-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
+    @media(max-width:560px){.declaracao-grid figure{flex-basis:100%}}
   </style>
 </head>
 <body>
@@ -89,8 +94,13 @@
       que este kit nao e" fundidas no formato de cartoes, secao "Kits relacionados" (NR-35, NR-24, NR-6)
       criada sem UTM, FAQ "Posso editar os modelos?" adicionada, e o botao de amostra trocado para "Ver a
       amostra gratis" (secao "Baixe uma amostra gratis", que ja fazia esse papel, mais o botao do hero).
-      Amostra em PDF substituida pela versao nova. Imagem de Declaracao (frente/verso) continua sem usar nesta
-      pagina, por nao existir arquivo em assets/kit-nr18-pgr-da-obra/ — pendente de envio pelo Prof. Ronaldo.
+      Amostra em PDF substituida pela versao nova.
+    - Imagem da Declaracao incluida em 30/12/2026 (pedido do Prof. Ronaldo, nome ficticio "Jose Alberto Dantas"):
+      a pasta do Drive so tinha o modelo em branco (Declaracao-Kit-NR18-Frente.jpg / -Verso.jpg, pasta
+      1ZOtd3P7hjJN3H8IA3Z9GbjHJe4fzM7QI), sem nome nem data preenchidos. Nome e data (22/12/2026) inseridos sobre
+      o modelo em branco e as duas paginas combinadas em assets/kit-nr18-pgr-da-obra/amostras/6-declaracao.jpg,
+      no mesmo padrao usado pelas demais paginas (ex.: NR-24). Nova secao "Avaliacao + Declaracao" criada para
+      exibir essa imagem, igual as demais paginas.
   -->
 
   <header class="topbar">
@@ -199,8 +209,28 @@
       </div>
     </section>
 
-    <!-- POR QUE VALE A PENA -->
+    <!-- AVALIAÇÃO + DECLARAÇÃO -->
     <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Novidade</div>
+        <h2>Avaliação e Declaração de Leitura e Aprovação</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          Ao final do kit, uma avaliação de 20 questões com gabarito comentado testa o que você aprendeu. O kit
+          não tem certificado: sendo aprovado(a), você recebe uma <strong>Declaração de Leitura e Aprovação</strong>,
+          com carga horária de 10 horas, e a revisão técnica de Paulo Finamor, Técnico em Segurança do Trabalho,
+          MTE/MG 010695-0.
+        </p>
+        <div class="declaracao-grid">
+          <figure>
+            <img src="../assets/kit-nr18-pgr-da-obra/amostras/6-declaracao.jpg" alt="Declaração de Leitura e Aprovação do Kit NR-18 (nome fictício)" loading="lazy">
+            <figcaption>Declaração de Leitura e Aprovação (nome fictício)</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- POR QUE VALE A PENA -->
+    <section class="section">
       <div class="wrap center">
         <div class="kicker">Por que vale a pena</div>
         <h2>Vantagens deste kit</h2>
