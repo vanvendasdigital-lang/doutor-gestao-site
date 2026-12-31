@@ -705,6 +705,7 @@ const PRODUCT_PATHS = [
   { path: 'kit-nr-24-condicoes-sanitarias/', date: '2026-12-23' },
   { path: 'kit-nr33-espaco-confinado/', date: '2026-12-23' },
   { path: 'kit-nr35-trabalho-em-altura/', date: '2026-12-23' },
+  { path: 'kit-satisfacao-do-cliente/', date: '2026-12-30' },
   { path: 'laboratorio-decisoes-antissuborno/', date: '2026-10-13' },
 ];
 
