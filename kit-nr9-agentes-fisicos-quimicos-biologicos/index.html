@@ -76,6 +76,11 @@
     @media(max-width:860px){.disc-grid{grid-template-columns:repeat(2,1fr)}}
     @media(max-width:560px){.disc-grid{grid-template-columns:1fr}}
     @media(max-width:640px){.ex-table{font-size:.86rem}}
+    .declaracao-grid{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;max-width:900px;margin:30px auto 0}
+    .declaracao-grid figure{margin:0;max-width:400px;flex:1 1 320px}
+    .declaracao-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .declaracao-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
+    @media(max-width:560px){.declaracao-grid figure{flex-basis:100%}}
   </style>
 </head>
 <body>
@@ -209,6 +214,27 @@
       </div>
     </section>
 
+    <!-- AVALIAÇÃO + DECLARAÇÃO -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Novidade</div>
+        <h2>Avaliação e Declaração de Leitura e Aprovação</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          Ao final do kit, uma avaliação de 20 questões, com mínimo de 70% de acertos, testa o que você aprendeu —
+          e você recebe o gabarito comentado. O kit não tem certificado: sendo aprovado(a), você recebe uma
+          <strong>Declaração de Leitura e Aprovação</strong>, com carga horária de 10 horas, e a revisão técnica de
+          Paulo Finamor, Técnico em Segurança do Trabalho, MTE/MG 010695-0. No verso, a lista completa dos 22
+          e-books que compõem o kit.
+        </p>
+        <div class="declaracao-grid">
+          <figure>
+            <img src="../assets/kit-nr9-agentes-fisicos-quimicos-biologicos/declaracao-frente-verso-simulacao.jpg" alt="Declaração de Leitura e Aprovação do Kit NR-9, frente e verso (nome fictício)" loading="lazy">
+            <figcaption>Declaração de Leitura e Aprovação · exemplo com nome fictício</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- AMOSTRA GRÁTIS -->
     <section class="section" style="background:#fafbfe">
       <div class="wrap center">
@@ -257,7 +283,7 @@
           <div class="fit-card no" style="text-align:left">
             <div class="fit-head">
               <div class="fit-icon">—</div>
-              <div><h3 style="margin:0">O que este kit não é</h3></div>
+              <div><h3 style="margin:0">Para quem não é</h3></div>
             </div>
             <div class="fit-list">
               <div class="fit-item"><span class="fit-mark">—</span><div>Procura a medição ou o laudo — o kit ensina a pedir, conferir e usar</div></div>

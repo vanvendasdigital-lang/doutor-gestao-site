@@ -68,7 +68,12 @@
     .client-logo{display:flex;align-items:center;justify-content:center;height:62px;padding:10px 22px;background:white;border:1px solid #e3e8f4;border-radius:12px}
     .client-logo img{max-height:34px;max-width:140px;width:auto;height:auto;object-fit:contain;display:block}
     .client-logo.dark{background:var(--purple-900)}
+    .declaracao-grid{display:flex;flex-wrap:wrap;gap:22px;justify-content:center;max-width:900px;margin:30px auto 0}
+    .declaracao-grid figure{margin:0;max-width:400px;flex:1 1 320px}
+    .declaracao-grid img{width:100%;height:auto;border-radius:10px;border:1px solid #e3e8f4;box-shadow:var(--shadow);display:block}
+    .declaracao-grid figcaption{margin-top:8px;font-size:.8rem;color:var(--muted);text-align:center}
     @media(max-width:640px){.ex-table{font-size:.86rem}}
+    @media(max-width:560px){.declaracao-grid figure{flex-basis:100%}}
   </style>
 </head>
 <body>
@@ -179,6 +184,27 @@
         </div>
         <div style="margin-top:28px">
           <a href="https://payfast.greenn.com.br/216817?ch_id=143014&b_id_1=216445&b_offer_1=ePIJX1&utm_source=site&utm_medium=pagina-de-vendas&utm_campaign=kit-investigacao-acidentes" class="btn btn-primary btn-lg js-checkout">Quero os 22 arquivos →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVALIAÇÃO + DECLARAÇÃO -->
+    <section class="section" style="background:#fafbfe">
+      <div class="wrap center">
+        <div class="kicker">Novidade</div>
+        <h2>Avaliação e Declaração de Leitura e Aprovação</h2>
+        <p class="section-copy" style="max-width:780px;margin:18px auto 0">
+          Ao final do kit, uma avaliação de 20 questões, com mínimo de 70% de acertos, testa o que você aprendeu —
+          e você recebe o gabarito comentado. O kit não tem certificado: sendo aprovado(a), você recebe uma
+          <strong>Declaração de Leitura e Aprovação</strong>, com carga horária de 10 horas, e a revisão técnica de
+          Paulo Finamor, Técnico em Segurança do Trabalho, MTE/MG 010695-0. No verso, a lista completa dos 22
+          e-books que compõem o kit.
+        </p>
+        <div class="declaracao-grid">
+          <figure>
+            <img src="../assets/kit-investigacao-acidentes-de-trabalho/declaracao-frente-verso-simulacao.jpg" alt="Declaração de Leitura e Aprovação do Kit Investigação de Acidentes de Trabalho, frente e verso (nome fictício)" loading="lazy">
+            <figcaption>Declaração de Leitura e Aprovação · exemplo com nome fictício</figcaption>
+          </figure>
         </div>
       </div>
     </section>
