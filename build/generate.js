@@ -688,6 +688,7 @@ const PRODUCT_PATHS = [
   { path: 'kit-ferramentas-qualidade-8d/', date: '2026-12-17' },
   { path: 'kit-ferramentas-qualidade-masp/', date: '2026-12-17' },
   { path: 'kit-ferramentas-qualidade-masp-e-8d/', date: '2026-12-17' },
+  { path: 'kit-implementacao-iso-9001-2026/', date: '2027-01-01' },
   { path: 'kit-investigacao-acidentes-de-trabalho/', date: '2026-12-23' },
   { path: 'kit-nr1-riscos-psicossociais-pgr/', date: '2026-12-23' },
   { path: 'kit-nr5-cipa-assedio/', date: '2026-12-23' },
