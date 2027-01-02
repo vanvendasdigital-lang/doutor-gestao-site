@@ -681,6 +681,7 @@ const PRODUCT_PATHS = [
   { path: 'ebook-iso-37001-antissuborno/', date: '2026-10-23' },
   { path: 'ebook-iso-37301-compliance/', date: '2026-10-23' },
   { path: 'ebook-iso-9001-2026-transicao/', date: '2026-10-29' },
+  { path: 'ebook-plot-twist/', date: '2027-01-01' },
   { path: 'kit-analise-critica-pgr/', date: '2026-12-19' },
   { path: 'kit-auditoria-interna-iso-14001-2026/', date: '2026-10-29' },
   { path: 'kit-auditoria-interna-iso-45001/', date: '2026-10-23' },
