@@ -3041,14 +3041,14 @@
     ]
   },
   {
-    "title": "5 Porquês ou diagrama de Ishikawa: qual usar e quando",
-    "excerpt": "Entenda a diferença entre os 5 Porquês e o diagrama de Ishikawa, quando usar cada um e veja um exemplo completo com o caso do banho frio.",
+    "title": "5 Porquês ou diagrama de Ishikawa: qual usar?",
+    "excerpt": "Não sabe se usa os 5 Porquês ou o diagrama de Ishikawa? Veja quando usar cada um, a ordem certa para usar os dois e um exemplo completo.",
     "link": "/5-porques-ou-diagrama-de-ishikawa/",
     "date": "02 jan 2027",
     "dateSort": "2027-01-02",
     "category": "Gestão da Qualidade",
     "image": "/assets/capas-artigos/203-5-porques-ou-diagrama-de-ishikawa.jpg",
-    "fullContent": "5 Porquês ou diagrama de Ishikawa: qual usar e quando\n\nO hóspede reclama que o chuveiro está frio. Trocam o chuveiro. Duas semanas depois, outro hóspede reclama do mesmo jeito, num chuveiro novo. A diferença entre resolver de verdade e só trocar uma peça está em duas ferramentas: o diagrama de Ishikawa e os 5 Porquês.\n\n<h2>O que é o diagrama de Ishikawa</h2>\n\nÉ um mapa visual, em formato de espinha de peixe, que organiza possíveis causas em seis categorias (os 6M): Método, Máquina, Mão de obra, Material, Medida e Meio ambiente. Serve para levantar hipóteses antes de investigar.\n\n<h2>O que são os 5 Porquês</h2>\n\nÉ perguntar por quê várias vezes seguidas, cada resposta puxando a próxima pergunta, até chegar a algo que a empresa consegue mudar. Serve para aprofundar uma hipótese, não para levantar todas elas.\n\n<h2>Como usar as duas juntas: o caso do banho frio</h2>\n\nUma pousada recebeu 9 reclamações de água fria em quartos diferentes. O Ishikawa ajudou a levantar hipóteses nas seis categorias; os 5 Porquês aprofundaram a mais forte, até achar a causa real: a fiação do fim do circuito perdia tensão quando vários chuveiros ligavam ao mesmo tempo, no horário de pico.\n\n<h2>Quando usar cada um</h2>\n\nUse o Ishikawa quando a equipe tem várias suspeitas e nenhuma prova ainda. Use os 5 Porquês quando já existe uma hipótese forte. Use as duas juntas quando o problema é recorrente e a primeira correção não resolveu de vez.",
+    "fullContent": "5 Porquês ou diagrama de Ishikawa: qual usar?\n\nDepende de quantas pistas você tem. Não sabe por onde começar? Use o Ishikawa. Já tem um caminho com prova? Use os 5 Porquês. Em muitos casos, você usa os dois, nessa ordem.\n\n<h2>O que cada ferramenta faz</h2>\n\nO Ishikawa abre o leque: levanta várias causas possíveis, em seis grupos (os 6M). Os 5 Porquês descem até o fundo: aprofundam uma causa até chegar a algo que a empresa pode mudar.\n\n<h2>Exemplo: o banho frio da pousada</h2>\n\nUma pousada recebeu 12 reclamações de banho frio em julho. A certeza da sala era trocar o aquecedor. O Ishikawa levantou seis hipóteses, e só duas tinham prova: a lavanderia usava água quente no horário do banho, e ninguém media a água nos quartos. Os 5 Porquês mostraram a causa de sistema: a pousada muda a rotina sem conferir o efeito nos outros serviços.\n\n<h2>Qual usar em cada situação</h2>\n\nUse o Ishikawa quando o problema é novo, a equipe tem opiniões diferentes ou várias áreas participam. Use os 5 Porquês quando já existe uma causa com prova. Use os dois, nessa ordem, quando o problema já voltou depois de uma ação.",
     "relatedProducts": [
       {
         "title": "Plot Twist: a Causa Não Era Essa",
@@ -3057,14 +3057,14 @@
     ]
   },
   {
-    "title": "Correção e ação corretiva: qual é a diferença",
-    "excerpt": "Veja a diferença entre contenção, correção e ação corretiva, com um exemplo completo e um teste rápido para saber se o seu plano evita que o problema volte.",
+    "title": "Correção e ação corretiva: qual é a diferença?",
+    "excerpt": "Correção conserta o que saiu errado. Ação corretiva muda a causa para não voltar. Veja exemplos, um caso completo e um exercício com respostas.",
     "link": "/correcao-e-acao-corretiva-qual-e-a-diferenca/",
     "date": "02 jan 2027",
     "dateSort": "2027-01-02",
     "category": "Gestão da Qualidade",
     "image": "/assets/capas-artigos/204-correcao-e-acao-corretiva-qual-e-a-diferenca.jpg",
-    "fullContent": "Correção e ação corretiva: qual é a diferença\n\nO diploma saiu com o nome errado. A secretaria corrige o diploma e entrega outro ao aluno. Resolvido para aquele aluno, mas, se ninguém olhar por que o nome saiu errado, o próximo diploma pode ter o mesmo problema.\n\n<h2>Contenção, correção e ação corretiva</h2>\n\nContenção segura o problema imediatamente, para ele não se espalhar. Correção conserta o que já saiu errado, para aquele caso específico. Ação corretiva muda a causa, para o problema não se repetir em outros casos.\n\n<h2>O caso do diploma com o nome errado</h2>\n\nUm certificado saiu com o nome errado porque o campo de gênero da matrícula ficou em branco, e o sistema ajustou a terminação do nome sozinho. A contenção suspendeu a emissão automática; a correção emitiu um novo certificado; a ação corretiva tornou o campo de gênero obrigatório e removeu o ajuste automático do sistema.\n\n<h2>Teste rápido</h2>\n\nReembolsar um cliente é correção. Revisar o processo que causou o erro é ação corretiva. Isolar uma área após um vazamento, enquanto a causa é investigada, é contenção.",
+    "fullContent": "Correção e ação corretiva: qual é a diferença?\n\nCorreção conserta o que saiu errado. Ação corretiva muda a causa, para o erro não voltar. Trocar o produto com defeito é correção. Mudar o que deixou o defeito acontecer é ação corretiva. Existe ainda um terceiro tipo, a contenção, que segura o problema enquanto você investiga.\n\n<h2>Exemplo: o certificado com o nome errado</h2>\n\nUma escola de idiomas entregou 200 certificados, e 14 saíram com o nome errado. A certeza da sala era falta de atenção da secretária. Ao separar os certificados por tipo de matrícula, a equipe viu que o erro só acontecia quando alguém lia a letra do aluno e digitava de novo. A causa de sistema: a escola nunca definiu de onde sai o nome que vai para os documentos, nem quem confere.\n\n<h2>O plano, separado por tipo</h2>\n\nContenção: suspender a entrega dos certificados ainda não conferidos. Correção: imprimir de novo os 14 certificados. Ação corretiva: usar o cadastro digitado pelo próprio aluno e fazer o aluno confirmar o nome antes da impressão.\n\n<h2>O que a ISO 9001 pede</h2>\n\nO requisito 10.2 pede que a empresa reaja ao problema, procure a causa, olhe se ele pode acontecer em outro lugar, aja, atualize o sistema se for preciso e guarde o registro de tudo.",
     "relatedProducts": [
       {
         "title": "Plot Twist: a Causa Não Era Essa",
@@ -3073,14 +3073,14 @@
     ]
   },
   {
-    "title": "Como responder a um relatório de não conformidade (RNC)",
-    "excerpt": "Veja como responder a um RNC com contenção, correção e ação corretiva, com prova em cada etapa. Modelo de texto e os erros que enfraquecem a resposta.",
+    "title": "Como responder a um relatório de não conformidade",
+    "excerpt": "Recebeu um relatório de não conformidade? Veja 7 passos, uma resposta fraca e uma forte lado a lado e um modelo de texto para copiar.",
     "link": "/como-responder-relatorio-de-nao-conformidade/",
     "date": "02 jan 2027",
     "dateSort": "2027-01-02",
     "category": "Gestão da Qualidade",
     "image": "/assets/capas-artigos/205-como-responder-relatorio-de-nao-conformidade.jpg",
-    "fullContent": "Como responder a um relatório de não conformidade (RNC)\n\nO cliente manda o RNC: parafusos fora de especificação. A resposta sai em duas horas, genérica, e o cliente devolve pedindo mais detalhes. Uma resposta fraca custa mais tempo do que uma resposta bem-feita.\n\n<h2>O que o cliente espera ver em um RNC</h2>\n\nO que foi feito para conter o problema agora; o que foi feito para corrigir o caso específico; por que aconteceu, com prova; o que vai mudar para não voltar a acontecer.\n\n<h2>O caso do lote de parafusos fora de especificação</h2>\n\nUm lote veio fora da tolerância porque o certificado do fornecedor novo usava uma norma diferente da combinada no pedido, e a recepção não conferiu isso. A resposta forte detalhou data, número de lote, norma e responsável em cada etapa, em vez de frases genéricas como \"foi um erro humano\" ou \"o fornecedor foi orientado\".\n\n<h2>E se o prazo não der para investigar a fundo?</h2>\n\nResponda a contenção e a correção dentro do prazo, e informe uma nova data para a causa e a ação corretiva. Um RNC parcial, com prazo claro, é mais forte do que um RNC completo e atrasado.",
+    "fullContent": "Como responder a um relatório de não conformidade\n\nChegou o e-mail: o cliente abriu um relatório de não conformidade, o famoso RNC. Quem abriu quer saber três coisas: o problema está controlado, vocês acharam a causa, e ele vai acontecer de novo?\n\n<h2>Como responder em 7 passos</h2>\n\nLeia o que foi pedido; confirme o recebimento e o prazo; segure o problema; conserte; investigue a causa (por que aconteceu e por que ninguém viu); defina a ação corretiva; mostre que funcionou.\n\n<h2>Exemplo: a caixa que veio com 96 parafusos</h2>\n\nUm cliente recebeu caixas com 96 parafusos em vez de 100. A certeza da sala era erro de contagem do operador. A causa real: o parafuso do lote novo pesava mais, e a balança continuou calibrada para o peso antigo, avisando \"100 peças\" cedo demais.\n\n<h2>Resposta fraca e resposta forte</h2>\n\nA resposta forte não é longa, é específica: em vez de \"operador orientado\", diz exatamente o que mudou, com prova em cada etapa. O artigo traz um modelo de texto pronto para copiar e adaptar.",
     "relatedProducts": [
       {
         "title": "Plot Twist: a Causa Não Era Essa",
