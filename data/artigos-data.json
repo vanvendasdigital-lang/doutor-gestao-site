@@ -3023,5 +3023,53 @@
         "url": "kit-implementacao-iso-9001-2026/"
       }
     ]
+  },
+  {
+    "title": "Planilha de aspectos e impactos ambientais: como preencher, com exemplos",
+    "excerpt": "Baixe a planilha de aspectos e impactos ambientais em Excel, com 15 exemplos preenchidos, e veja como preencher cada coluna.",
+    "link": "/planilha-de-aspectos-e-impactos-ambientais/",
+    "date": "02 jan 2027",
+    "dateSort": "2027-01-02",
+    "category": "Segurança e Meio Ambiente",
+    "image": "/assets/capas-artigos/202-planilha-de-aspectos-e-impactos-ambientais.jpg",
+    "fullContent": "Planilha de aspectos e impactos ambientais: como preencher, com exemplos\n\nPara preencher a planilha de aspectos e impactos ambientais, escreva em cada linha uma atividade, o aspecto (o que a empresa usa, solta ou faz) e o impacto (o que isso muda no meio ambiente). Depois, use um critério para escolher os que pesam mais e diga o que falta fazer.\n\n<h2>Exemplo: 32 linhas, e o galão perto do ralo não estava lá</h2>\n\nO caso é fictício. Uma gráfica de caixas de papelão, com 18 pessoas, fez a sua primeira lista em uma tarde e saíram 32 linhas, mas faltava o galão de solvente perto do ralo. A lista feita em uma mesa só enxerga o escritório. Eles refizeram o caminho a pé, e a nova lista ficou com 15 linhas, menor e mais útil.\n\n<h2>Como preencher, em três partes</h2>\n\nAchar o aspecto e o impacto andando pela empresa; escolher o que pesa mais com três notas, de severidade, frequência e abrangência, multiplicadas entre si; e cuidar, escrevendo o que falta fazer, quem cuida e até quando.\n\n<h2>O que a ISO 14001:2026 pede</h2>\n\nO item 6.1.2 pede que fiquem escritos os aspectos e os impactos ligados a eles, os critérios usados para escolher e os aspectos significativos. O formato, como planilha, é opcional.",
+    "relatedProducts": [
+      {
+        "title": "Kit Implementação ISO 14001:2026",
+        "url": "kit-implementacao-iso-14001-2026-iniciantes/"
+      }
+    ]
+  },
+  {
+    "title": "Aspecto e impacto ambiental: qual é a diferença, com 10 exemplos",
+    "excerpt": "Aspecto é a causa, impacto é o efeito. Veja 10 exemplos de ramos diferentes, um teste rápido e uma planilha em Excel para baixar.",
+    "link": "/aspecto-e-impacto-ambiental-diferenca/",
+    "date": "02 jan 2027",
+    "dateSort": "2027-01-02",
+    "category": "Segurança e Meio Ambiente",
+    "image": "/assets/capas-artigos/203-aspecto-e-impacto-ambiental-diferenca.jpg",
+    "fullContent": "Aspecto e impacto ambiental: qual é a diferença, com 10 exemplos\n\nAspecto ambiental é o que a empresa usa, solta ou faz e que mexe com o meio ambiente. Impacto ambiental é o que muda no meio ambiente por causa disso. O aspecto é a causa, o impacto é o efeito.\n\n<h2>Exemplo: a pousada que só escreveu impactos</h2>\n\nO caso é fictício. Uma pousada ao lado de um rio escreveu só impactos na sua lista, como \"poluição da água\", e ninguém sabia por onde começar a mudar isso. Ao trocar por aspectos, como \"mangueira aberta\", cada linha ganhou alguém que podia agir.\n\n<h2>10 exemplos de aspecto e impacto</h2>\n\nDe restaurante a escola, dez ramos diferentes mostram a mesma lógica: óleo de fritura jogado na pia é aspecto, poluição da água é impacto. O plantio de árvores também entra: impacto pode ser bom.\n\n<h2>O que a ISO 14001:2026 pede</h2>\n\nO item 6.1.2 pede que a empresa descubra os seus aspectos e os impactos ligados a eles, valendo os que ela controla e os que pode influenciar, como a escolha de um fornecedor.",
+    "relatedProducts": [
+      {
+        "title": "Kit Implementação ISO 14001:2026",
+        "url": "kit-implementacao-iso-14001-2026-iniciantes/"
+      }
+    ]
+  },
+  {
+    "title": "Política ambiental: o que a ISO 14001:2026 pede, com modelo em Word",
+    "excerpt": "Veja o que a ISO 14001:2026 pede na política ambiental, leia um exemplo comentado e baixe um modelo em Word para adaptar à sua empresa.",
+    "link": "/politica-ambiental-iso-14001-2026/",
+    "date": "02 jan 2027",
+    "dateSort": "2027-01-02",
+    "category": "Segurança e Meio Ambiente",
+    "image": "/assets/capas-artigos/204-politica-ambiental-iso-14001-2026.jpg",
+    "fullContent": "Política ambiental: o que a ISO 14001:2026 pede, com modelo em Word\n\nA política ambiental é um texto curto em que a direção diz o que a empresa promete ao meio ambiente. A ISO 14001:2026 pede que ela combine com a empresa, sirva de base para os objetivos e traga compromissos de proteger o meio ambiente, assumir algo específico, cumprir as obrigações e melhorar sempre.\n\n<h2>Exemplo: a confecção que prometeu cuidar do mar</h2>\n\nO caso é fictício. Uma confecção de uniformes, a 500 quilômetros do litoral, tinha um quadro bonito prometendo cuidar dos oceanos, mas ninguém sabia o que isso mudava no dia a dia. A nova política trocou a frase por algo específico: cortar o tecido com menos sobra e dar novo uso aos retalhos.\n\n<h2>O que a norma pede: cinco partes</h2>\n\nO item 5.2 pede que a política diga quem a empresa é, prometa proteger o meio ambiente e prevenir a poluição, traga um compromisso só seu, prometa cumprir as obrigações e prometa melhorar sempre.\n\n<h2>Depois de escrever, três obrigações</h2>\n\nTer a política escrita, contar para a equipe e deixar à disposição de quem tem interesse.",
+    "relatedProducts": [
+      {
+        "title": "Kit Implementação ISO 14001:2026",
+        "url": "kit-implementacao-iso-14001-2026-iniciantes/"
+      }
+    ]
   }
 ]
